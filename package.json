@@ -17,7 +17,8 @@
     "timing": "python training.py --timing",
     "experiments": "python experiments.py",
     "storage": "python storage.py",
-    "storage-profile": "python storage.py --profile"
+    "storage-profile": "python storage.py --profile",
+    "build:pages": "tsc --noEmit && vite build --base=/project-refinery/ --outDir dist-pages && node offline.js dist-pages"
   },
   "repository": {
     "type": "git",

@@ -91,3 +91,11 @@ Open **Factory → Final report** to compare the practice and final scores for o
 Use **Settings → Check offline files** before disconnecting. Connect and choose **Repair missing files** if needed. After an update, close all Refinery tabs and reopen online. Learning Progress can export a portable copy of your answers and Academy submissions.
 
 See [the evaluation record](QUALIFICATION.md) and [release checklist](RELEASE.md). Final scoring is closed. Physical device verification and release approval remain pending.
+
+## GitHub Pages
+
+Pages uses the GitHub Actions source. After release approval, use **Actions → Publish Refinery to GitHub Pages → Run workflow** on **main**. The first manual run publishes the site at https://harrisonxaph.github.io/project-refinery/ if the repository has Pages access. Treat the site as public. The workflow uploads only the compiled app. It never runs the closed model evaluation.
+
+Automatic publishing is off by default. To enable it for future pushes to main, set the repository Actions variable `PAGES_AUTO_DEPLOY` to `true` under **Settings → Secrets and variables → Actions → Variables**. Remove that variable to return to manual publishing.
+
+In Safari open the published URL, choose **Share → Add to Home Screen**, then open Refinery from the new icon online. Use **Settings → Check offline files** before disconnecting. Browser storage may differ between the private preview, Safari and the installed app. Export learning before switching and import it once in the destination. Run only trusted Python. GitHub Pages project sites under the same hostname share a browser origin.

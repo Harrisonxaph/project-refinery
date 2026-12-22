@@ -68,3 +68,6 @@ Production build, 51 Vitest cases, 28 Python tests and 13 Chromium suites passed
 Built from merged PR #12. The frozen linear candidate was evaluated once on 200 later deliveries. MAE was 5.12 minutes, RMSE 6.43 minutes and R² 0.944. See QUALIFICATION.md. The offline report teaches the limit of that claim and uses separate practice examples.
 
 Production build, 51 Vitest cases, 32 Python tests and 14 Chromium suites passed. WebKit passed simulated phone and tablet checks with the server stopped. An additional Chromium upgrade test preserved M12 learning and experiment records and removed the previous cache. Reviewed simulated screenshots. Release is on hold for physical iPhone, iPad Pro, VoiceOver and owner approval. See RELEASE.md.
+
+## Pages preparation after PR #13
+Added a project-path build, Home Screen manifest and icons, scoped offline caching and a manual GitHub Pages workflow with optional automatic publishing. Both builds and 51 Vitest cases passed. Local offline checks passed on the Pages path in Chromium and Linux WebKit and at the root in Chromium, including Python and SQL execution. No deployment or physical iOS installation was performed.
