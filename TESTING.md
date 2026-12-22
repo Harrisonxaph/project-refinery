@@ -12,3 +12,6 @@ Run the same unit suites and production preview, then `python tests/explorer.py`
 
 ## M3 checks
 Regenerate with `npm run cleaning`. Run the full unit suites and production browser checks above plus `python tests/station.py`. Check the six fault logs, counts, replay, undo, baseline reset, training-only median, disabled missing fit, export, prediction gate, learning persistence and offline navigation. The NumPy reference checks all 16 feasible fits to nine decimal places. Verify in the screenshots that small changes remain readable in the table even if the bars look identical.
+
+## M4 checks
+Install pinned Python requirements. Run `npm run transform` and check for fixture drift. Run the existing suites plus `python tests/transformation.py` against the production preview. Vitest compares every live value to Python at 11 decimal places and indicators exactly. Generation requires Polars and Pandas maximum absolute difference ≤ 1e-12 with identical column order. Python checks state replay, immutable validation, constant and unknown cases and score reproduction to nine places. Browser tests cover the isolated comparison, offline first visit after caching, assessment, reset, history and export.

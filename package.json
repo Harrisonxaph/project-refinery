@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build && node offline.js",
     "preview": "vite preview",
     "data": "python generate.py",
-    "cleaning": "python cleaning.py"
+    "cleaning": "python cleaning.py",
+    "transform": "python transform.py"
   },
   "repository": {
     "type": "git",

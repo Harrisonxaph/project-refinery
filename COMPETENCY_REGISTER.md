@@ -15,3 +15,5 @@ M1 tracks partition recognition, duplicate identification, weighting and leakage
 Station 4 records file ingestion recognition. Predicting the effect of numeric ID conversion earns at most recognition. Writing and verifying an independent parser remains unassessed.
 
 Station 5 tracks cleaning recognition. Credit requires both a correct retained-count prediction and correct identification of the statistic fitting population. This does not assess writing an imputer, finding real faults or independent implementation.
+
+Station 6 tracks recognition of extrapolation under min–max scaling. A correct prediction credits recognition only. Constant handling, encoding and independent implementation remain unassessed.

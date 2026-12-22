@@ -10,3 +10,8 @@ Use Papa Parse for quoted CSV with browser-native JSON and UTF-8 decoding. Expli
 
 ## M3
 Use the known injection log to isolate repair choice from detection quality. The experiment assumes verified faults and unit metadata. It cannot infer real-world outliers or label errors. Compare against clean training using the existing fixed regression model. Keep the flag out of the model to avoid changing the feature set. Missing input blocks fitting explicitly. Limit median fitting to unmarked training measurements. No target imputation.
+
+## M4
+Use the small fixture for legible vector plots and inexpensive browser calculations. Fit population standard deviation with ddof=0. Use a divisor of one when spread is zero. Apply without clipping out-of-range values. Vehicle columns follow sorted training names. All-zero unknowns keep a stable width but give the model no learned effect for a new category. Both indicators are included to show the full encoding. With an intercept they are redundant, so individual coefficients cannot be uniquely interpreted.
+
+Keep the regression and validation sample fixed. Affine rescaling with an intercept should leave predictions approximately unchanged. Encoding adds information and may change errors in either direction. Isolate the chosen variable in the comparison table.

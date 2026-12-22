@@ -40,3 +40,8 @@ Source seed 42, 1,400 training deliveries, 400 validation deliveries, 200 sealed
 |Mixed units|Store metres in km|Divide confirmed metre readings by 1,000|
 
 The trace log stores one-based affected occurrence positions, IDs and source and damaged field values. Output values follow log order. Drop produces an empty affected-value list. Flag attaches metadata excluded from fitting. Missing distances cannot pass unchanged to LinearRegression. Their flag-only metrics are null. No learned repair uses validation or final rows.
+
+## M4 · Transformation contract
+Use the seed 42 small fixture. Fit only on 140 clean training deliveries. Replay on 40 validation deliveries. The last 20 are excluded from fitting, display and scoring. A separate hypothetical 60 km Bike probe inherits other inputs from one validation example for conversion checks only. Constant practice sets every distance to 8 km and suppresses scoring.
+
+The reference carries ordered IDs, kilometres and vehicle names. Each scale has two trials. The unencoded trial stores the expected distance vector. The encoded trial adds the expected binary matrix under flags. Both carry a training offset, width, ordered vocabulary, maximum Pandas/Polars difference and validation metrics. Model inputs are kg, traffic, stops, transformed km and optionally Truck and Van indicators.

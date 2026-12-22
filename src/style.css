@@ -523,7 +523,29 @@ figure svg {
   }
 }
 @media (max-width: 740px) {
-  .toolbar button:first-of-type {
+  .toolbar .station-links {
+    order: 1;
+    display: flex;
+    gap: 6px;
+  }
+  .toolbar .station-links button {
+    flex: 1;
+    order: 0;
+    width: auto;
+  }
+  .vect-controls {
+    gap: 6px;
+  }
+}
+.station-links {
+  display: flex;
+  gap: 6px;
+}
+@media (min-width: 741px) and (max-width: 1050px) {
+  .toolbar {
+    flex-wrap: wrap;
+  }
+  .toolbar .station-links {
     order: 1;
     width: 100%;
   }
