@@ -18,3 +18,6 @@ Keep the regression and validation sample fixed. Affine rescaling with an interc
 
 ## M5
 Use predefined SQL with visible text and adjustable parameters. Keeping the partition predicate fixed prevents accidental cross-partition joins. Execute on-device with one WebAssembly worker. Accept the larger offline cache footprint for real SQL execution. Generate Pandas references separately and check them with native DuckDB. Filter null keys from the right before Pandas merge to reproduce SQL equality without losing unmatched left rows.
+
+## M6
+Introduce the sine and cosine columns together to preserve a full clock position. Compare whole groups with paired ablations instead of ranking unrelated runs. Restrict feature creation to reviewed formulas over departure-time inputs. Reject unknown groups in Python and JavaScript. This guards these fixed examples and does not infer the provenance of arbitrary data.

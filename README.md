@@ -35,3 +35,8 @@ Open SQL Lab on the Factory toolbar. Filter by distance, group deliveries by veh
 Run `npm ci` and reinstall requirements before regeneration with `npm run sql`. Production caching includes an approximately 38 MB uncompressed WebAssembly module. Allow the first online load to finish before disconnecting. No remote database or API key is required.
 
 [Phone](evidence/sql-390.png) · [Tablet](evidence/sql-820.png) · [Desktop](evidence/sql-1440.png)
+
+## M6 · Feature Engineering Workshop
+Open **Features** from the Factory toolbar. Select a training delivery and inspect its clock coordinates and congestion exposure. Toggle either feature group to compare two models that differ only by that group. Try actual speed to see why prediction time matters. Use Experiment to explore midnight, then Challenge to make a prediction.
+
+Run `npm run features` to regenerate the recorded comparisons. [Phone](evidence/features-390.png) · [Tablet](evidence/features-820.png) · [Desktop](evidence/features-1440.png)

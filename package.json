@@ -10,7 +10,8 @@
     "data": "python generate.py",
     "cleaning": "python cleaning.py",
     "transform": "python transform.py",
-    "sql": "python sql_lab.py"
+    "sql": "python sql_lab.py",
+    "features": "python features.py"
   },
   "repository": {
     "type": "git",

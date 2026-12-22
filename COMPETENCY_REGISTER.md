@@ -19,3 +19,5 @@ Station 5 tracks cleaning recognition. Credit requires both a correct retained-c
 Station 6 tracks recognition of extrapolation under min–max scaling. A correct prediction credits recognition only. Constant handling, encoding and independent implementation remain unassessed.
 
 Station 7 tracks recognition of join multiplication. A correct predicted count does not establish independent SQL implementation, null diagnosis or understanding of partition isolation.
+
+Station 8 records recognition of the interaction effect on this fixed sample. A correct directional prediction does not establish the ability to construct a periodic feature, detect leakage generally or implement a feature independently.

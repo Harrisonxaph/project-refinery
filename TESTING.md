@@ -18,3 +18,6 @@ Install pinned Python requirements. Run `npm run transform` and check for fixtur
 
 ## M5 checks
 Run `npm run sql`, the unit suites, production build and existing browser checks. Against the production preview run `python tests/sql_browser.py` and `python tests/sql_recovery.py`. The first compares all 30 live queries against Pandas offline. Strings, nulls, key sets, row counts and ordering must agree. Numeric tolerance is 1e-10 absolute. Native tests add a non-training delivery and an extra lookup key to check both partition guards. The recovery test deletes only the SQL binary from a fresh browser profile, checks core access and retry, reconnects and verifies a second offline launch.
+
+## M6 checks
+Run `npm run features`, verify fixture stability and run both unit suites. Add `python tests/workshop.py` to production browser verification. Compare all 24 clock probes to NumPy at 12 decimal places and all four fits to independent least squares at nine places. Verify every pairing holds the other feature fixed, target changes cannot affect the matrix, blocked choices leave the trial unchanged, the active column follows the switch, and saved trials restore offline.

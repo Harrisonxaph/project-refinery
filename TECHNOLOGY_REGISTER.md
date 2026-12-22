@@ -26,3 +26,5 @@ M3 uses Python random.Random.sample for reproducible positions, statistics.media
 M4 uses JavaScript fit and transform for interactive values and SVG for the plot. Python NumPy calculates training statistics, Pandas builds the reference matrix and Polars independently evaluates expressions with the same parameters. Scikit-learn generates the paired regression scores offline.
 
 M5 SQL runs in DuckDB-Wasm. JavaScript counts repeated IDs and checks result agreement. Python Pandas performs equivalent selection, aggregation and merge operations offline. Native DuckDB checks the generated fixtures before publication.
+
+M6 uses JavaScript Math.sin, Math.cos and multiplication for live previews. Python Pandas selects a fresh table, NumPy computes circular coordinates, and Scikit-learn LinearRegression fits four recorded models. NumPy least squares provides an independent numerical check.
