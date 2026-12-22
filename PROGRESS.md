@@ -21,3 +21,8 @@ Production build, 15 Vitest cases, seven Python tests and all three Chromium sui
 Built from merged PR #3. Live vectors, standard and min–max scaling, training-only vehicle encoding, constant and unseen probes, paired validation comparisons and Python inspection are available from Factory. Scaling alone left validation MAE unchanged at five decimals. Adding vehicle indicators changed MAE from 6.25792 to 6.40461 minutes on this sample. Maximum Pandas vs Polars difference was 2.22 × 10⁻¹⁶.
 
 Build, 22 Vitest tests, nine Python tests and all four Chromium suites passed. Reviewed screenshots and separated the scale and encoding comparisons. Axe reported no violations on the tested initial transformation screens. Physical Apple hardware and VoiceOver remain unverified. M5 is planned.
+
+## M5 · SQL and Database Engine
+Built from merged PR #4. SQL Lab executes 30 predefined queries locally. All matched recorded Pandas output. The duplicate route scenario expands 12 rows to 16. A null-key inner join keeps 11. An injected lookup from a different partition is excluded.
+
+Production build, 24 Vitest cases, 12 Python tests, five Chromium lesson suites and the isolated cache-recovery check passed. Reviewed simulated layouts at 390, 820 and 1440 pixels. Axe reported no violations on the tested SQL join screens. Corrected missing-engine recovery and mobile toolbar spacing. The engine requires approximately 38 MB uncached. Physical iOS and VoiceOver remain unverified. M6 is planned.

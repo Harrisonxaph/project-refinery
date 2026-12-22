@@ -15,3 +15,6 @@ Regenerate with `npm run cleaning`. Run the full unit suites and production brow
 
 ## M4 checks
 Install pinned Python requirements. Run `npm run transform` and check for fixture drift. Run the existing suites plus `python tests/transformation.py` against the production preview. Vitest compares every live value to Python at 11 decimal places and indicators exactly. Generation requires Polars and Pandas maximum absolute difference ≤ 1e-12 with identical column order. Python checks state replay, immutable validation, constant and unknown cases and score reproduction to nine places. Browser tests cover the isolated comparison, offline first visit after caching, assessment, reset, history and export.
+
+## M5 checks
+Run `npm run sql`, the unit suites, production build and existing browser checks. Against the production preview run `python tests/sql_browser.py` and `python tests/sql_recovery.py`. The first compares all 30 live queries against Pandas offline. Strings, nulls, key sets, row counts and ordering must agree. Numeric tolerance is 1e-10 absolute. Native tests add a non-training delivery and an extra lookup key to check both partition guards. The recovery test deletes only the SQL binary from a fresh browser profile, checks core access and retry, reconnects and verifies a second offline launch.

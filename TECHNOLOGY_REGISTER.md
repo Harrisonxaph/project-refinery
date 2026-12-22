@@ -9,8 +9,8 @@
 |Scikit-learn|LinearRegression.fit, predict and regression metrics|Recorded benchmark|
 |NumPy|Numerical operations, independent least squares check|Python tests and dependencies|
 |Polars|Efficient tabular processing|M4 Python expression parity|
-|SQL|Database query language|Planned|
-|DuckDB|Analytical database execution|Planned|
+|SQL|Database query language|M5 controlled queries|
+|DuckDB|Analytical database execution|M5 live WebAssembly and native Python checks|
 |PyArrow|Columnar processing|Planned|
 |Parquet|Storage format|Planned|
 |Plotly|Interactive visualisation|Candidate|
@@ -24,3 +24,5 @@ M2 uses File.arrayBuffer, TextDecoder, Papa.parse and JSON.parse live in browser
 M3 uses Python random.Random.sample for reproducible positions, statistics.median for training-only fitting and the M1 Pandas and Scikit-learn benchmark. JavaScript selects recorded results and computes displayed differences. NumPy verifies the regression scores independently.
 
 M4 uses JavaScript fit and transform for interactive values and SVG for the plot. Python NumPy calculates training statistics, Pandas builds the reference matrix and Polars independently evaluates expressions with the same parameters. Scikit-learn generates the paired regression scores offline.
+
+M5 SQL runs in DuckDB-Wasm. JavaScript counts repeated IDs and checks result agreement. Python Pandas performs equivalent selection, aggregation and merge operations offline. Native DuckDB checks the generated fixtures before publication.
