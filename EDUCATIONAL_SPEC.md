@@ -30,3 +30,13 @@ Predict the direction of the rainy-day error when training underrepresents rain.
 
 ## M8 lesson
 Compare a constant training mean with estimates that vary by parcel. Inspect a linear coefficient or trace tree questions to a leaf. Predict whether a lower training error transfers to later routes. Compare the validation scatter and MAE gap at two depths. Restore a shallower tree and explain the trade-off. Independently implement the training mean and score it on unseen deliveries without using validation answers to fit.
+
+## Entry experience and ongoing lesson design
+Assume no physics or formal statistics. Start with a prediction that a person can make by hand. Two illustrative past durations of 20 and 40 give an average of 30. A held-back 32-minute job gives an absolute miss of 2. Repeating the shorter job shifts the average to about 26.67. The miniature exercise is unscored and separate from every measured regression trace.
+
+Introduce supervised learning as learning from examples with answers. Name a feature only after showing a clue. Name the target after showing the answer. Teach generalisation by checking unfamiliar cases. Define a mistake in minutes before comparing MAE. Explain why repeating data changes influence and why judging the result requires more than a single case.
+
+Every station should support a learner who reads only the principle, first action and Observe view. A beginner should be able to explain what changed, why it can affect a guess and how to check it. Use domain details only to make the AI idea concrete. For example, a clock illustrates repeated patterns. Trigonometric calculations belong in optional maths and code. The Reference Library routes questions to experiments without enforcing an order.
+
+## M9 exercise
+Compare the original examples with repeated examples once. Predict whether that one result warrants a general conclusion. Repeat ten times and count how often the direction changes. Try mixed-up answers to understand why each example needs its own correct label. Check how two changes can point in opposite directions, then implement a paired difference independently.

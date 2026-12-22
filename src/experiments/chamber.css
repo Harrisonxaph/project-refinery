@@ -1,0 +1,74 @@
+.pair-controls {
+  display: flex;
+  gap: 14px;
+  align-items: end;
+  flex-wrap: wrap;
+  background: #10161d;
+  padding: 14px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+.pair-controls label,
+.pair-controls .actions {
+  margin: 0;
+}
+.pair-controls select {
+  display: block;
+  margin-top: 6px;
+}
+.pair-controls [aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.pair-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 28px;
+}
+.pair-grid > div {
+  min-width: 0;
+}
+.chamber h2 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+.chamber .actions {
+  flex-wrap: wrap;
+  margin-block: 10px;
+}
+.chamber .pair-controls .actions {
+  margin: 6px 0 0;
+}
+.chamber code,
+.chamber details,
+.chamber details button {
+  margin: 10px 0;
+}
+.chamber code {
+  word-break: break-word;
+}
+.chamber .more {
+  color: var(--gold);
+}
+.chamber [role="alert"] {
+  color: #ffaca4;
+}
+.chamber table {
+  font-size: 13px;
+}
+.chamber th,
+.chamber td {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 850px) {
+  .pair-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .chamber table {
+    font-size: 12px;
+  }
+  .pair-controls {
+    gap: 8px;
+  }
+}

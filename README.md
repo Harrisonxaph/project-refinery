@@ -1,6 +1,14 @@
 # Project Refinery
 Interactive AI Data Engineering Laboratory · Academy application 02
 
+## Start here · How does AI learn from examples?
+
+Open **Start here** on the Factory screen. A model learns a guess from two completed jobs. Check it against a third job, then give it a repeated example. Watch the guess change. No physics, statistics or Python setup is needed to begin.
+
+Each station introduces one AI question and a first action. Open **Words you’ll see** for unfamiliar terms. Use the Reference Library to choose a question and jump to its experiment. Explore the maths or line-by-line Python when you want more detail.
+
+[First model on a phone](evidence/first-model.png)
+
 Explore one question in M1. If a training delivery appears twice, will removing the copy make predictions better? Inspect a delivery, make a prediction under Challenge, switch the operation and compare real validation errors. Save a snapshot in Experiment Lab. Reset restores the 2,000-delivery bypass without clearing history.
 
 ![Factory at desktop width](evidence/1440.png)
@@ -50,3 +58,10 @@ Run `npm run quality` to regenerate the recorded measurements. [Phone](evidence/
 Select **Training** on the Factory toolbar. Compare the mean, linear regression and three decision trees. Look for changes in the gap between training and validation MAE. Pick a validation delivery to locate it on the residual plot. Expand the prediction to inspect the fitted mean, weighted contributions or individual tree decisions.
 
 Run `npm run training` to regenerate deterministic model traces. Use `npm run timing` only when intentionally refreshing the machine-dependent timing record. [Phone](evidence/training-390.png) · [Tablet](evidence/training-820.png) · [Desktop](evidence/training-1440.png)
+
+## M9 · Controlled Experiment Chamber
+Open **Experiments**. Compare two versions on the same examples, then repeat with five or ten batches. Check how often the change helps, inspect the spread and export a comparison. Importing the file verifies the recipe and results before restoring it. Older Factory snapshots remain separate.
+
+Run `npm run experiments` to regenerate the recorded pairs. To recompute a downloaded recipe with Python, run `python experiments.py --verify refinery-comparison.json` from the repository with requirements installed.
+
+[Phone](evidence/chamber-390.png) · [Tablet](evidence/chamber-820.png) · [Desktop](evidence/chamber-1440.png)

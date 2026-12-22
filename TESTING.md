@@ -36,3 +36,6 @@ do
   python "tests/$suite.py" || exit 1
 done
 ```
+
+## Beginner entry and M9 checks
+Run `npm run experiments` and check fixture stability. Run `PYTHONPATH=. python tests/chamber.py` against the production preview in addition to the previous suites. Verify the opening example, held-back answer, repeated-row arithmetic, Reference Library navigation, comparison controls, prediction gate, offline history and export/import round trip. The browser test recomputes the exported file using the Python generator. Incompatible data, split or model identifiers must leave the current comparison unchanged. The numeric replay tolerance is 1e-9 absolute. The M9 unit tests cover the exact paired membership, spread and rejection of altered values.

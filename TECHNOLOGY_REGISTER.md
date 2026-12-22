@@ -32,3 +32,5 @@ M6 uses JavaScript Math.sin, Math.cos and multiplication for live previews. Pyth
 M7 uses Python random.Random for sampling and noise, Pandas for group selection and Scikit-learn for training and metrics. JavaScript computes score changes, weighted MAE and live audit evidence. Python sets independently check the isolated toy fixtures.
 
 M8 uses Python Pandas and Scikit-learn DummyRegressor, LinearRegression and DecisionTreeRegressor for recorded fits. Python perf_counter and statistics.median measure fitting time. JavaScript evaluates the fitted parameters for selected records and SVG displays recorded validation errors.
+
+The introductory mean and error example runs in JavaScript. Its Python snippet illustrates the same arithmetic. M9 Python random.Random and the existing Scikit-learn benchmark produce the paired scores offline. JavaScript computes paired changes and sample spread. Python statistics.mean and stdev provide an independent summary.

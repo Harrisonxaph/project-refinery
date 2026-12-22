@@ -84,3 +84,10 @@ The teaching sandbox contains two toy training records and two toy validation re
 The facility generates only the first 1,800 rows of the 2,000-row seed 42 sequence. Training uses PX-1001 through PX-2400 and validation uses PX-2401 through PX-2800. The manifest rejects any change in membership, order or values. ID, route and chronological separation are checked before fitting. The final 200 rows are absent. There is no final prediction or scoring path in the facility. The lock is procedural for this public synthetic generator. A future final evaluation must freeze the candidate and use a separate one-time scoring protocol.
 
 All estimators receive km, kg, traffic and stops in that order. Targets are delivery minutes. No learned preprocessing is used. The mean regressor ignores its inputs. Linear regression includes an intercept. Squared-error trees use maximum depths 3, 7 and 10, random state 42 and remaining Scikit-learn 1.8.0 defaults. The plot uses prediction minus actual, so positive error means the estimate was too long.
+
+## M9 · Experiment recipes
+For each generator seed 42 through 51, create the first 180 examples from the small 200-delivery design. The first 140 are training and the next 40 are validation. The last 20 never enter this station. Pairs use identical validation rows and the same four inputs. Between pairs fresh data are generated, so IDs are local to a seed.
+
+The repeat condition adds one copy of every tenth training row. The shuffle condition permutes the original training answers using a local generator with the recorded seed. Some positions can coincide by chance. The starting version always uses the clean training table. Different numbers of repeats select nested prefixes of one, five or ten seeds.
+
+Each pair stores the original and changed validation MAE in minutes. The difference is changed minus original. Across paired differences the report gives a mean, observed range and sample standard deviation with denominator n − 1. One pair has no spread estimate. These describe the sampled batches and do not give a confidence interval or a guarantee about other populations.

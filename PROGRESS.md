@@ -41,3 +41,10 @@ Production build and deterministic regeneration passed. 30 Vitest and 17 Python 
 Built from merged PR #7. Compare five model configurations on the original clean split. Linear validation MAE was 5.550 minutes versus 22.311 for the mean. Increasing tree depth from 7 to 10 lowered training MAE from 4.199 to 1.401 but raised validation MAE from 6.232 to 6.407. Depth choices were informed by exploratory validation comparisons. Final scoring remains locked.
 
 Production build, deterministic regeneration, 35 Vitest tests, 20 Python tests, all eight Chromium lesson suites and SQL recovery passed. Browser inference matched all 2,000 recorded predictions to within 1e-9 minutes. Reviewed phone, tablet and desktop screenshots. Axe found no violations on the tested Training Observe screens. Physical iOS and VoiceOver remain unverified. M9 is planned.
+
+## M9 and beginner learning review
+Built from merged PR #8. The opening example now teaches prediction, training, held-back answers and repeated examples with simple numbers. Added plain-language principles, terminology and first actions to all twelve lesson contexts. The Reference Library links each question to its experiment. The feature clock introduces repeating patterns before optional trigonometry. The roadmap and contributor contract carry these expectations forward.
+
+Experiment Lab runs paired comparisons from real Python traces. Repeated examples reduced validation MAE in the first batch but increased it in seven of ten batches. Shuffling training answers increased the average miss in all ten. Versioned export, verification and restoration preserve each comparison.
+
+Production build, fixture regeneration, 37 Vitest cases, 23 Python tests, nine Chromium lesson suites and SQL cache recovery passed. Reviewed simulated phone, tablet and desktop screenshots. Physical iOS, VoiceOver and a study with beginner learners remain unverified. M10 is planned.
