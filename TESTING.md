@@ -55,3 +55,7 @@ Run `python tests/academy_browser.py` against the local production preview. It r
 Use the normal production build and preview at localhost port 4173. Run `python tests/final_browser.py` for report, export, practice, challenge and offline repair. Run `python tests/webkit.py` with Playwright WebKit installed. WEBKIT may specify the local executable. It serves dist on loopback and stops the server before the offline reload. Run `python tests/upgrade.py /path/to/m12/dist` with a separately built copy of revision 46f029b and this release's dist. The test changes which directory the same local origin serves and waits for worker installation and activation.
 
 Unittest discovery checks candidate selection, aggregate schema, refusal before accessing the split, overlapping partitions and a toy calculation. Never regenerate the final score. See RELEASE.md for hardware and approval requirements.
+
+## Project site paths
+
+Run `npm run build` and `npm run build:pages`, then `python tests/pages.py`. The test serves each static build on loopback, checks the worker scope, shuts down the server and exercises the manifest, icons, Academy Python, SQL and cache status offline. Set WEBKIT to a Playwright WebKit executable to include a simulated touch device on the project path. These checks do not publish the site.

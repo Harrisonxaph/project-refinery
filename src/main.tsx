@@ -981,7 +981,7 @@ if (
   location.protocol !== "file:" &&
   !document.querySelector('script[src*="@vite"]')
 )
-  navigator.serviceWorker.register("/sw.js").catch(() => {
+  navigator.serviceWorker.register(import.meta.env.BASE_URL + "sw.js").catch(() => {
     document
       .querySelector("main")
       ?.insertAdjacentText("beforeend", "Offline cache unavailable.");

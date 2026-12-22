@@ -46,3 +46,6 @@ Use the standard MicroPython WebAssembly binary for basic Python lists, dictiona
 
 ## M13
 Freeze the Training Facility candidate with minimum validation MAE before opening the last partition. Keep only aggregate results. Treat the committed reservation as a procedural audit trail for this reproducible synthetic dataset. Keep practice separate from final scoring. Preserve existing storage keys during the upgrade. Require actual Apple-device checks and a separate owner decision for release.
+
+## GitHub Pages preparation
+Keep the root preview separate from dist-pages. Use the Vite base for registration and the worker scope for asset paths and cache isolation. Default to manual publishing from main. An explicit repository variable opts in to publishing future main updates after approval.

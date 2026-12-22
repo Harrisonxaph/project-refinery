@@ -1,20 +1,24 @@
 import { readdirSync, writeFileSync } from "node:fs";
-const assets = readdirSync("dist/assets").map((x) => "/assets/" + x);
+const dir = process.argv[2] || "dist";
+const assets = readdirSync(dir + "/assets").map((x) => "assets/" + x);
+const extras = readdirSync("public");
 writeFileSync(
-  "dist/sw.js",
+  dir + "/sw.js",
   `
-const files = ${JSON.stringify(["/", ...assets])}
-const key = 'refinery-v13-' + files.slice(1).join()
+const base = new URL(self.registration.scope).pathname
+const files = ${JSON.stringify(["", ...assets, ...extras])}.map(path=>base+path)
+const prefix = base==='/' ? 'refinery-v13-' : 'refinery-v13@'+base
+const key = prefix + files.slice(1).join()
 async function refresh(cache,path) {
   const response = await fetch(path,{cache:'reload'})
   if(!response.ok) throw Error('Asset unavailable')
-  if(path==='/' && !(await response.clone().text()).includes(files.find(f=>f.startsWith('/assets/index-')&&f.endsWith('.js'))))
+  if(path===base && !(await response.clone().text()).includes(files.find(f=>f.startsWith(base+'assets/index-')&&f.endsWith('.js'))))
     throw Error('Home screen and worker versions differ')
   await cache.put(path,response)
 }
 async function install() {
   const cache = await caches.open(key)
-  await refresh(cache,'/')
+  await refresh(cache,base)
   await cache.addAll(files.slice(1).filter(f => !f.endsWith('.wasm')))
   // Keep the earlier lessons available even if the larger SQL binary cannot fit.
   for (const file of files.filter(f => f.endsWith('.wasm'))) {
@@ -23,7 +27,7 @@ async function install() {
 }
 self.oninstall = e => e.waitUntil(install())
 self.onactivate = e => e.waitUntil(caches.keys().then(keys => Promise.all(
-  keys.filter(k => k.startsWith('refinery-') && k !== key).map(k => caches.delete(k))
+  keys.filter(k => (k.startsWith(prefix) || (base==='/' && k.startsWith('refinery-/assets/'))) && k !== key).map(k => caches.delete(k))
 )))
 self.onmessage = event => {
   if(event.data?.type !== 'offline-check' || !event.ports[0]) return
