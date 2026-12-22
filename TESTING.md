@@ -21,3 +21,6 @@ Run `npm run sql`, the unit suites, production build and existing browser checks
 
 ## M6 checks
 Run `npm run features`, verify fixture stability and run both unit suites. Add `python tests/workshop.py` to production browser verification. Compare all 24 clock probes to NumPy at 12 decimal places and all four fits to independent least squares at nine places. Verify every pairing holds the other feature fixed, target changes cannot affect the matrix, blocked choices leave the trial unchanged, the active column follows the switch, and saved trials restore offline.
+
+## M7 checks
+Regenerate with `npm run quality`. Run both unit suites and `python tests/quality_browser.py` against the production preview. NumPy least squares verifies four sets of overall and subgroup errors to nine decimal places. Verify membership counts, unique IDs, route isolation, deterministic regeneration, all 16 audit combinations and parity with Python. Browser checks exercise offline controls, reset, prediction gating, persistence, exclusion of sandbox data from export and accessibility with all four faults active.

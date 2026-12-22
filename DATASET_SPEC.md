@@ -65,3 +65,17 @@ The base matrix uses km, kg, traffic and stops. Add either, both or neither of t
 - Distance interaction adds traffic_km = km × traffic / 100. This is an exposure measure in kilometres.
 
 The generator deliberately includes a distance and traffic product in duration. The workshop demonstrates this relationship on fictional data. No fitted transformations are needed. Both partitions use identical formulas. Each comparison refits ordinary least squares with an intercept on the same training rows and reports validation MAE, RMSE and R².
+
+## M7 · Weather composition
+Start from the full seed 42 chronological split. Shuffle separate rain and other lists within each partition. Use the first requested number from each list, without replacement, then restore ID order. Training seed 73 and validation seed 74 keep overlapping observations fixed wherever possible. Other includes Clear and Cloud. Weather is a reporting group, excluded from regression inputs.
+
+|Trial|Training rain / total|Validation rain / total|Changed condition|
+|---|---|---|---|
+|Reference|250 / 1,000|50 / 200|None|
+|Bias|50 / 1,000|50 / 200|Training membership|
+|Shift|250 / 1,000|110 / 200|Validation membership|
+|Noise|250 / 1,000|50 / 200|One random input from seed 75|
+
+The shift trial replaces 60 validation observations to measure sensitivity to a new population. It keeps the training sample and model fixed. Its error cannot rank competing models. These subsets have a separate baseline from M1. The final test partition is never sampled.
+
+The teaching sandbox contains two toy training records and two toy validation records. Each of four independent switches alters one ID, route, field availability or statistic fit log. No sandbox rows enter the measured trials.

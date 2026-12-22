@@ -21,3 +21,6 @@ Use predefined SQL with visible text and adjustable parameters. Keeping the part
 
 ## M6
 Introduce the sine and cosine columns together to preserve a full clock position. Compare whole groups with paired ablations instead of ranking unrelated runs. Restrict feature creation to reviewed formulas over departure-time inputs. Reject unknown groups in Python and JavaScript. This guards these fixed examples and does not infer the provenance of arbitrary data.
+
+## M7
+Keep sample sizes equal across conditions. Change only training composition for sampling bias, validation composition for a distribution shift, or the input list for an irrelevant feature. Report group sizes alongside errors because pooled MAE weights each observation equally. One fixed draw teaches the mechanism but cannot quantify uncertainty. Use isolated fictional fixtures to exercise leakage checks without exposing evaluation scores to contamination.

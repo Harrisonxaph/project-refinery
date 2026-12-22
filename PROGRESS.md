@@ -31,3 +31,8 @@ Production build, 24 Vitest cases, 12 Python tests, five Chromium lesson suites 
 Built from merged PR #5. Four fixed fits compare the hour pair and traffic exposure. With the hour group off, the interaction lowered validation MAE from 5.55003 to 4.42999 minutes. Adding the hour group on top raised MAE slightly to 4.43380. The direction is sample-specific.
 
 Production build, 27 Vitest cases, 14 Python tests, six Chromium lesson suites and SQL cache recovery passed. Reviewed simulated phone, tablet and desktop screenshots. Added an active-column label after review and reran the Workshop suite. Axe returned no violations on the tested initial Workshop layouts. Physical iOS and VoiceOver remain unverified. M7 is planned.
+
+## M7 · Quality Control, Bias and Leakage
+Built from merged PR #6. Four recorded scenarios and an isolated four-check sandbox are available from Quality. Underrepresenting rainy trips raised rain MAE by 0.98187 minutes while overall MAE rose by 0.08928. The shift experiment changes evaluation membership and cannot rank models.
+
+Production build and deterministic regeneration passed. 30 Vitest and 17 Python cases passed, including all 16 leakage combinations. All seven Chromium lesson suites and SQL recovery passed. The first recovery run stalled during a rebuild and passed on the stable build. Reviewed phone, tablet and desktop screenshots, corrected the sandbox live heading and reran accessibility checks. Physical Apple devices and VoiceOver remain unverified. M8 is planned.

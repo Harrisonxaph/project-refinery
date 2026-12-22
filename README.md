@@ -40,3 +40,8 @@ Run `npm ci` and reinstall requirements before regeneration with `npm run sql`. 
 Open **Features** from the Factory toolbar. Select a training delivery and inspect its clock coordinates and congestion exposure. Toggle either feature group to compare two models that differ only by that group. Try actual speed to see why prediction time matters. Use Experiment to explore midnight, then Challenge to make a prediction.
 
 Run `npm run features` to regenerate the recorded comparisons. [Phone](evidence/features-390.png) · [Tablet](evidence/features-820.png) · [Desktop](evidence/features-1440.png)
+
+## M7 · Quality Control
+Open **Quality** on the Factory toolbar. Compare sampling bias, a wetter validation population and a random input against a fixed reference. Inspect group counts before interpreting overall error. Use the isolated Leakage sandbox to trigger and repair four kinds of boundary failure.
+
+Run `npm run quality` to regenerate the recorded measurements. [Phone](evidence/quality-390.png) · [Tablet](evidence/quality-820.png) · [Desktop](evidence/quality-1440.png) · [Leakage sandbox](evidence/leakage.png)

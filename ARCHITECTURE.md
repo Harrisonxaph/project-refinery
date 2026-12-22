@@ -29,3 +29,6 @@ The production worker caches core assets first and treats the larger wasm binary
 features.py creates four traces from src/features/engineering.py and 24 numeric probes. JavaScript derives a live row preview from the existing training fixture. The selected group is switched off and on for a paired lookup with the other group fixed. The chosen trial determines which column is active. The separate practice clock cannot affect scoring.
 
 The features1 storage key holds the two Boolean choices, comparison group and training index. Change the key before reordering training data. Exports include the seed, departure inputs, candidate values and both recorded results. Changing a displayed ID never refits the model.
+
+## M7 · Quality Control
+quality.py builds four aggregate traces from measure.py and 16 isolated audit fixtures from checks.py. The live browser recomputes weighted means and set comparisons. Its audit reads ID, route, availability and fit provenance from each toy case. The Python findings provide test references. The leakage sandbox has no model or export path. The local quality1 history stores trial indexes only. Migrate it if the scenario order changes. Exports include seeds, group order, reference and selected measurements.
