@@ -100,3 +100,6 @@ Use split(200), seed 42. Keep ID, kilometres and actual minutes for 140 training
 
 ## M12 assessment fixtures
 Each task uses one displayed list of fictional dictionaries and five additional deterministic batches, including empty input, missing values, boundaries and repeats. Library loan days allow 0 through 30 inclusive. Solar readings keep the first nonnegative value per ID in encounter order. Parcel weights must be positive. The client contains these practice fixtures. They are independent of the model's sealed final partition.
+
+## M13 closed partition
+The parcel-v1 seed 42 stream uses rows 1–1,400 for fitting, 1,401–1,800 for validation and 1,801–2,000 for the completed single final check. The report contains aggregate metrics only. See QUALIFICATION.md for the access boundary and limitations.

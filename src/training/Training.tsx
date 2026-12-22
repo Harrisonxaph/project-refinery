@@ -393,8 +393,8 @@ export default function Training({
               <p>
                 Training adjusts a model to known answers. Validation asks how
                 far its estimates miss on deliveries from later routes. The
-                final test is reserved for a future locked evaluation. No rows
-                from it enter this station.
+                final test was scored once in Final qualification. No rows from
+                it enter this station.
               </p>
               <p>
                 Mean ignores inputs and always returns the average training

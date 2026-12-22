@@ -63,3 +63,8 @@ Production build, 46 Vitest cases, 28 Python tests and 12 Chromium suites passed
 Built on merged PR #11. Challenges runs learner-written Python locally in MicroPython. Parcel weights includes optional assistance. Library loans and Solar output assess independent implementation and transfer. The progress register separates count predictions, fault diagnosis and executable work with portable retry history.
 
 Production build, 51 Vitest cases, 28 Python tests and 13 Chromium suites passed. Verified offline execution, mutation and hard-coded answer rejection, syntax feedback, cancellation, timeout, learning round trip and seven simulated widths. Reviewed phone, tablet and desktop screenshots. These are inspectable practice checks for trusted code. Authorship, physical iOS, VoiceOver and final qualification remain unverified. M13 is pending.
+
+## M13 · Final qualification and release readiness
+Built from merged PR #12. The frozen linear candidate was evaluated once on 200 later deliveries. MAE was 5.12 minutes, RMSE 6.43 minutes and R² 0.944. See QUALIFICATION.md. The offline report teaches the limit of that claim and uses separate practice examples.
+
+Production build, 51 Vitest cases, 32 Python tests and 14 Chromium suites passed. WebKit passed simulated phone and tablet checks with the server stopped. An additional Chromium upgrade test preserved M12 learning and experiment records and removed the previous cache. Reviewed simulated screenshots. Release is on hold for physical iPhone, iPad Pro, VoiceOver and owner approval. See RELEASE.md.

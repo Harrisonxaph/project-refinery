@@ -404,7 +404,7 @@ export default function Workshop({
                 An ablation removes one feature group and refits the model,
                 keeping the other choices fixed. Compare the same later routes.
                 The original deliveries are copied and the final test remains
-                sealed.
+                outside this experiment.
               </p>
               <p>
                 Prediction happens at departure. We assume planned distance,

@@ -43,3 +43,6 @@ Use two learned averages so beginners can trace a changed input to a changed pre
 
 ## M12
 Use the standard MicroPython WebAssembly binary for basic Python lists, dictionaries and loops. Its roughly 440 KiB binary supports local practice without a server. The editor targets a subset of Python and assumes trusted personal submissions. Keep independent tasks free of hints, retain retry evidence and avoid inferring authorship or global mastery from automated outcomes.
+
+## M13
+Freeze the Training Facility candidate with minimum validation MAE before opening the last partition. Keep only aggregate results. Treat the committed reservation as a procedural audit trail for this reproducible synthetic dataset. Keep practice separate from final scoring. Preserve existing storage keys during the upgrade. Require actual Apple-device checks and a separate owner decision for release.

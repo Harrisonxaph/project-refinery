@@ -2,6 +2,8 @@ import { lazy, Suspense } from "react";
 import { Guide, FirstModel, guides } from "./principles";
 const Chamber = lazy(() => import("./experiments/Chamber"));
 import { tasks, diagnosis } from "./academy/tasks";
+import Offline from "./Offline";
+const Final = lazy(() => import("./qualification/Final"));
 const Academy = lazy(() => import("./academy/Academy"));
 const Monitor = lazy(() => import("./monitor/Monitor"));
 const Storage = lazy(() => import("./storage/Storage"));
@@ -47,6 +49,7 @@ const pages = [
   "Training Facility",
   "Data Storage",
   "Monitoring",
+  "Final qualification",
 ];
 const metrics = ["MAE", "RMSE", "R2"] as const;
 const fmt = (n: number) => n.toLocaleString("en-US");
@@ -409,23 +412,25 @@ function App() {
   );
   const blocked = tab === 6 && !prediction;
   const LessonStation =
-    page === 4
-      ? Academy
-      : page === 15
-        ? Monitor
-        : page === 14
-          ? Storage
-          : page === 13
-            ? Training
-            : page === 12
-              ? Quality
-              : page === 11
-                ? Workshop
-                : page === 10
-                  ? SQL
-                  : page === 9
-                    ? Transform
-                    : Cleaning;
+    page === 16
+      ? Final
+      : page === 4
+        ? Academy
+        : page === 15
+          ? Monitor
+          : page === 14
+            ? Storage
+            : page === 13
+              ? Training
+              : page === 12
+                ? Quality
+                : page === 11
+                  ? Workshop
+                  : page === 10
+                    ? SQL
+                    : page === 9
+                      ? Transform
+                      : Cleaning;
   return (
     <>
       <header>
@@ -510,9 +515,11 @@ function App() {
           <article>
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
-            {page >= 8 && <Guide id={page >= 14 ? page - 2 : page - 3} />}
+            {page >= 8 && (
+              <Guide id={page === 16 ? 15 : page >= 14 ? page - 2 : page - 3} />
+            )}
             {page === 4 && <Guide id={14} />}
-            {page === 4 || (page >= 8 && page <= 15) ? (
+            {page === 4 || (page >= 8 && page <= 16) ? (
               <Suspense fallback={<p>Opening station…</p>}>
                 <LessonStation
                   assess={(e) => {
@@ -581,11 +588,13 @@ function App() {
                         ? 1
                         : i === 11
                           ? 2
-                          : i === 14
-                            ? 4
-                            : i >= 12
-                              ? i + 2
-                              : i + 3;
+                          : i === 15
+                            ? 16
+                            : i === 14
+                              ? 4
+                              : i >= 12
+                                ? i + 2
+                                : i + 3;
                   return (
                     <details key={key}>
                       <summary>{lesson[0]}</summary>
@@ -627,8 +636,11 @@ function App() {
                   "Fair comparisons",
                   "Storage integrity",
                   "Monitoring",
+                  "Final evaluation",
                 ].map((n, i) => {
-                  const attempts = records.filter((r) => r.station === i);
+                  const attempts = records.filter(
+                    (r) => r.station === (i === 14 ? 17 : i),
+                  );
                   return (
                     <p key={n}>
                       {n} ·{" "}
@@ -717,6 +729,8 @@ function App() {
                   />
                 </label>
               </>
+            ) : page === 7 ? (
+              <Offline />
             ) : (
               <p>
                 Planned for a future milestone. The first guided lesson is
@@ -880,6 +894,14 @@ function App() {
                 }}
               >
                 Academy →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(16);
+                }}
+              >
+                Final report →
               </button>
             </div>
             <article>

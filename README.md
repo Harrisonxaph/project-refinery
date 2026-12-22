@@ -83,3 +83,11 @@ Run `python monitoring.py` from the repository root to verify the versioned Pyth
 Open **Factory → Academy** or **Navigation → Challenges**. Start with Parcel weights for a hint and a worked function. Try Library loans independently, then adapt the idea to repeated readings in Solar output. Predict the count, diagnose a mistake and submit your own Python. Retry keeps your code. Select another task whenever you like.
 
 After the first successful production cache, MicroPython can run offline. Use your own trusted code only. A browser worker keeps the interface responsive but cannot safely isolate hostile code. Learning Progress saves submitted source locally and includes it in learning exports. Keep personal data and secrets out of the editor. Importing records displays source as text and never runs it.
+
+## M13 · Final qualification
+
+Open **Factory → Final report** to compare the practice and final scores for one frozen model. The report reads a saved result. Try changing one miss in Experiment to see why two ways of measuring errors give different answers. This example never uses the final deliveries.
+
+Use **Settings → Check offline files** before disconnecting. Connect and choose **Repair missing files** if needed. After an update, close all Refinery tabs and reopen online. Learning Progress can export a portable copy of your answers and Academy submissions.
+
+See [the evaluation record](QUALIFICATION.md) and [release checklist](RELEASE.md). Final scoring is closed. Physical device verification and release approval remain pending.
