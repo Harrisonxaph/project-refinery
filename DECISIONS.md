@@ -37,3 +37,6 @@ Choose paired comparisons to isolate one change per trial. Small repeated synthe
 
 ## M10
 Use explicit PyArrow CSV conversions and Snappy Parquet to test the same typed table. The browser uses the existing CSV parser plus hyparquet to inspect the files without shipping a Python runtime. JavaScript checks exact decoded values and text versus number. Python also checks numeric widths. Measure decoded Arrow buffers because browser process memory is hard to isolate. Keep recorded timings separate from repeatable fixture generation and from the learner’s single browser reads.
+
+## M11
+Use two learned averages so beginners can trace a changed input to a changed prediction by hand. The distance cutoff and alert threshold are fixed teaching choices. Validation can block prediction before answers arrive. A change in average distance prompts investigation. Scoring requires observed answers. File-backed MLflow is opt-in to keep the static app free and offline.

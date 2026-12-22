@@ -53,3 +53,8 @@ Production build, fixture regeneration, 37 Vitest cases, 23 Python tests, nine C
 Built from merged PR #9. Learners check whether IDs and missing values survive a file round trip, deliberately change one reading rule and repair the result. Python verified all six files. On 12 rows CSV used 347 bytes and Parquet used 1,739. On 20,000 rows CSV used 525,749 bytes and Parquet used 198,225. Loaded buffer sizes were within 1% on the largest sample.
 
 Production build, deterministic file regeneration, 41 Vitest cases, 25 Python tests and 11 Chromium suites including SQL recovery passed. Reviewed simulated phone, tablet and desktop screenshots. Storage tests include offline worker cancellation, downloads, restoration, progress, seven viewport widths and automated axe checks. Physical iOS and VoiceOver remain unverified. M11 reproducibility and monitoring are next.
+
+## M11 · Reproducibility, monitoring and MLOps
+Built on merged PR #10. The monitoring lesson rebuilds a two-group model offline, blocks impossible input and demonstrates drift with a controlled reporting error. On the same 40 later deliveries, mean absolute error rose from 14.52 to 24.87 minutes. Rollback restores the unmodified readings and checks all predictions against Python.
+
+Production build, 46 Vitest cases, 28 Python tests and 12 Chromium suites passed. Verified optional local MLflow metrics and artifacts. Reviewed phone, tablet and desktop screenshots and reran monitoring after correcting the increased error colour. Physical iOS and VoiceOver remain unverified. The single mean check has blind spots. M12 independent practice remains planned.

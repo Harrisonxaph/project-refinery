@@ -1,6 +1,7 @@
 import { lazy, Suspense } from "react";
 import { Guide, FirstModel, guides } from "./principles";
 const Chamber = lazy(() => import("./experiments/Chamber"));
+const Monitor = lazy(() => import("./monitor/Monitor"));
 const Storage = lazy(() => import("./storage/Storage"));
 const Training = lazy(() => import("./training/Training"));
 const Quality = lazy(() => import("./quality/Quality"));
@@ -43,6 +44,7 @@ const pages = [
   "Quality Control",
   "Training Facility",
   "Data Storage",
+  "Monitoring",
 ];
 const metrics = ["MAE", "RMSE", "R2"] as const;
 const fmt = (n: number) => n.toLocaleString("en-US");
@@ -405,19 +407,21 @@ function App() {
   );
   const blocked = tab === 6 && !prediction;
   const LessonStation =
-    page === 14
-      ? Storage
-      : page === 13
-        ? Training
-        : page === 12
-          ? Quality
-          : page === 11
-            ? Workshop
-            : page === 10
-              ? SQL
-              : page === 9
-                ? Transform
-                : Cleaning;
+    page === 15
+      ? Monitor
+      : page === 14
+        ? Storage
+        : page === 13
+          ? Training
+          : page === 12
+            ? Quality
+            : page === 11
+              ? Workshop
+              : page === 10
+                ? SQL
+                : page === 9
+                  ? Transform
+                  : Cleaning;
   return (
     <>
       <header>
@@ -502,8 +506,8 @@ function App() {
           <article>
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
-            {page >= 8 && <Guide id={page === 14 ? 12 : page - 3} />}
-            {page >= 8 && page <= 14 ? (
+            {page >= 8 && <Guide id={page >= 14 ? page - 2 : page - 3} />}
+            {page >= 8 && page <= 15 ? (
               <Suspense fallback={<p>Opening station…</p>}>
                 <LessonStation
                   assess={(e) => {
@@ -572,8 +576,8 @@ function App() {
                         ? 1
                         : i === 11
                           ? 2
-                          : i === 12
-                            ? 14
+                          : i >= 12
+                            ? i + 2
                             : i + 3;
                   return (
                     <details key={key}>
@@ -615,6 +619,7 @@ function App() {
                   "Model generalisation",
                   "Fair comparisons",
                   "Storage integrity",
+                  "Monitoring",
                 ].map((n, i) => {
                   const attempts = records.filter((r) => r.station === i);
                   return (
@@ -804,6 +809,14 @@ function App() {
                 }}
               >
                 Storage →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(15);
+                }}
+              >
+                Monitoring →
               </button>
             </div>
             <article>

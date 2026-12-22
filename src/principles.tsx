@@ -74,6 +74,12 @@ export const guides: Record<number, string[]> = {
     "Start with one comparison. Repeat it ten times and count how often the new input helps.",
     "A baseline is the starting version. A paired experiment gives both versions the same examples. A seed is a number that lets us recreate the same fictional data.",
   ],
+  13: [
+    "Can we repeat a result and spot when something changes?",
+    "A model uses the clues we give it. Even a working model can make worse guesses if the clues change.",
+    "Add 20 km to all distances. Watch the prediction for PX-1142, then roll back.",
+    "A run is one experiment. Validation checks individual values here. Drift means a pattern has changed. Rolling back restores a known version.",
+  ],
   12: [
     "Will the model get the same examples back?",
     "Saving a file can change how a value is read. If a delivery loses its identity, the model could learn from the wrong answer.",

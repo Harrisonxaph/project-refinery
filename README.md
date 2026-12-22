@@ -71,3 +71,9 @@ Run `npm run experiments` to regenerate the recorded pairs. To recompute a downl
 Open **Factory → Storage**. Can a model learn from the right answers if we lose the IDs used to match them? Run **Check both files**. Change **Read CSV IDs as** to **Numbers**, check again and inspect the first ID. Repair it with **Text**. Keep that rule fixed while changing the table size. Compare file bytes, reading time and loaded memory separately.
 
 The live comparison works offline after the production app caches its assets. Save a completed trial and open Storage history to restore or export it. The sample files are available to download. Run `npm run storage` with the pinned Python dependencies to regenerate files. Only `npm run storage-profile` replaces the machine-specific measurements.
+
+## M11 · Monitoring
+
+Open **Factory → Monitoring**. Try one negative distance. Then add 20 km to every reported distance. Watch PX-1142 switch groups. Compare its guess with its actual time and inspect the average miss. Roll back to restore all 40 predictions. Export a run and import it through Run history to check it offline.
+
+Run `python monitoring.py` from the repository root to verify the versioned Python reference without installing MLflow. Optional local tracking uses a separate Python 3.12 virtual environment with `python -m pip install mlflow-skinny==2.22.2` followed by `python monitoring.py --log`. This writes to the ignored mlruns directory. No tracking server is needed.

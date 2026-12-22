@@ -29,3 +29,5 @@ Station 10 tracks recognition of a training and validation gap. A correct direct
 Station 11 records recognition that a single favourable comparison cannot establish a universal result. The opening miniature model, terminology panels and Reference Library award no credit. Independent design and implementation remain unassessed.
 
 Station 12 covers storage integrity. Predicting the fate of a text ID gives recognition evidence with the selected assistance mode. The independent Python round trip is unassessed. Saving trials gives no mastery credit.
+
+Station 13 records recognition of drift separately from the practice mode. Rebuilding, importing and rolling back award no mastery. Independent Python checks remain unassessed.
