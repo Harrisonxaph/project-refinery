@@ -24,3 +24,15 @@ Run `npm run features`, verify fixture stability and run both unit suites. Add `
 
 ## M7 checks
 Regenerate with `npm run quality`. Run both unit suites and `python tests/quality_browser.py` against the production preview. NumPy least squares verifies four sets of overall and subgroup errors to nine decimal places. Verify membership counts, unique IDs, route isolation, deterministic regeneration, all 16 audit combinations and parity with Python. Browser checks exercise offline controls, reset, prediction gating, persistence, exclusion of sandbox data from export and accessibility with all four faults active.
+
+## M8 checks
+Run `npm run training` and inspect the fixture diff. Keep the timing file separate from reproducibility checks. Run the unit suites and `python tests/facility.py` against the production preview. Verify that final or reordered rows fail the manifest audit. Changing validation answers must leave parameters and predictions unchanged. Recompute validation metrics independently, compare repeated fits and replay all 2,000 browser predictions within 1e-9 minutes. Check parameter explanations, plot selection, prediction gating, reset, offline restoration and export.
+
+The full local browser regression command from the repository root with a preview on port 4173 is
+
+```sh
+for suite in browser explorer station transformation sql_browser sql_recovery workshop quality_browser facility
+do
+  python "tests/$suite.py" || exit 1
+done
+```

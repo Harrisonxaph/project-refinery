@@ -27,3 +27,6 @@ Follow a delivery from departure inputs to the numeric feature vector. Explain w
 
 ## M7 lesson
 Predict the direction of the rainy-day error when training underrepresents rain. Compare that change to overall MAE, reconstruct the weighted average and restore reference representation. Investigate why changing the evaluation population changes the question. Toggle each sandbox fault, explain its evidence and repair the boundaries. Implement independent subgroup counts and MAE in Python.
+
+## M8 lesson
+Compare a constant training mean with estimates that vary by parcel. Inspect a linear coefficient or trace tree questions to a leaf. Predict whether a lower training error transfers to later routes. Compare the validation scatter and MAE gap at two depths. Restore a shallower tree and explain the trade-off. Independently implement the training mean and score it on unseen deliveries without using validation answers to fit.

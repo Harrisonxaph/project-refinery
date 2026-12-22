@@ -79,3 +79,8 @@ Start from the full seed 42 chronological split. Shuffle separate rain and other
 The shift trial replaces 60 validation observations to measure sensitivity to a new population. It keeps the training sample and model fixed. Its error cannot rank competing models. These subsets have a separate baseline from M1. The final test partition is never sampled.
 
 The teaching sandbox contains two toy training records and two toy validation records. Each of four independent switches alters one ID, route, field availability or statistic fit log. No sandbox rows enter the measured trials.
+
+## M8 · Model comparison manifest
+The facility generates only the first 1,800 rows of the 2,000-row seed 42 sequence. Training uses PX-1001 through PX-2400 and validation uses PX-2401 through PX-2800. The manifest rejects any change in membership, order or values. ID, route and chronological separation are checked before fitting. The final 200 rows are absent. There is no final prediction or scoring path in the facility. The lock is procedural for this public synthetic generator. A future final evaluation must freeze the candidate and use a separate one-time scoring protocol.
+
+All estimators receive km, kg, traffic and stops in that order. Targets are delivery minutes. No learned preprocessing is used. The mean regressor ignores its inputs. Linear regression includes an intercept. Squared-error trees use maximum depths 3, 7 and 10, random state 42 and remaining Scikit-learn 1.8.0 defaults. The plot uses prediction minus actual, so positive error means the estimate was too long.

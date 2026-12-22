@@ -1,4 +1,5 @@
 import { lazy, Suspense } from "react";
+const Training = lazy(() => import("./training/Training"));
 const Quality = lazy(() => import("./quality/Quality"));
 const Workshop = lazy(() => import("./features/Workshop"));
 const SQL = lazy(() => import("./sql/SQL"));
@@ -37,6 +38,7 @@ const pages = [
   "SQL Lab",
   "Feature Engineering Workshop",
   "Quality Control",
+  "Training Facility",
 ];
 const metrics = ["MAE", "RMSE", "R2"] as const;
 const fmt = (n: number) => n.toLocaleString("en-US");
@@ -392,15 +394,17 @@ function App() {
   );
   const blocked = tab === 6 && !prediction;
   const LessonStation =
-    page === 12
-      ? Quality
-      : page === 11
-        ? Workshop
-        : page === 10
-          ? SQL
-          : page === 9
-            ? Transform
-            : Cleaning;
+    page === 13
+      ? Training
+      : page === 12
+        ? Quality
+        : page === 11
+          ? Workshop
+          : page === 10
+            ? SQL
+            : page === 9
+              ? Transform
+              : Cleaning;
   return (
     <>
       <header>
@@ -484,7 +488,7 @@ function App() {
           <article>
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
-            {page >= 8 && page <= 12 ? (
+            {page >= 8 && page <= 13 ? (
               <Suspense fallback={<p>Opening station…</p>}>
                 <LessonStation
                   assess={(e) => {
@@ -538,6 +542,7 @@ function App() {
                   "SQL joins",
                   "Feature engineering",
                   "Sampling bias",
+                  "Model generalisation",
                 ].map((n, i) => {
                   const attempts = records.filter((r) => r.station === i);
                   return (
@@ -635,6 +640,14 @@ function App() {
                   }}
                 >
                   Quality →
+                </button>
+                <button
+                  onClick={() => {
+                    say("");
+                    go(13);
+                  }}
+                >
+                  Training →
                 </button>
               </div>
               <select

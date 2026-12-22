@@ -1,0 +1,112 @@
+.fit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 30px;
+}
+.fit-grid > div {
+  min-width: 0;
+}
+.fit-audit,
+.fit-metrics {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.fit-audit span,
+.fit-metrics > div,
+.prediction {
+  background: #10161d;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 12px;
+}
+.fit-audit span {
+  flex: auto;
+  font: 13px monospace;
+  text-align: center;
+}
+.fit-audit span:last-child {
+  color: var(--gold);
+}
+.training h2 {
+  margin: 12px 0;
+  font-size: 20px;
+}
+.fit-table td:last-child {
+  color: inherit;
+}
+.fit-table th,
+.fit-table td {
+  padding: 5px;
+}
+.fit-table button {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 6px 9px;
+}
+.fit-table .active {
+  background: #243736;
+}
+.fit-table button[aria-pressed="true"] {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+.fit-metrics > div {
+  flex: 1;
+  min-width: 0;
+}
+.fit-metrics strong {
+  color: var(--mint);
+  font: 600 18px monospace;
+  margin-top: 7px;
+}
+.training details,
+.training code,
+.training details button,
+.training .actions {
+  margin: 10px 0;
+}
+.training code {
+  word-break: break-word;
+}
+.residual {
+  background: #10161d;
+  padding: 8px;
+  border-radius: 8px;
+  color: var(--muted);
+  margin: 12px 0;
+}
+.residual text {
+  font: 13px monospace;
+  fill: #c2ced8;
+}
+.prediction .line {
+  flex-wrap: wrap;
+}
+@media (max-width: 890px) {
+  .fit-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .fit-metrics > div {
+    padding: 7px;
+  }
+  .fit-metrics strong {
+    font-size: 15px;
+  }
+  .fit-table {
+    font-size: 13px;
+  }
+  .fit-table button,
+  .fit-table th,
+  .fit-table td {
+    padding-inline: 3px;
+  }
+  .fit-audit span {
+    flex: 1 1 42%;
+    padding: 9px;
+  }
+  .training .line h2 {
+    font-size: 17px;
+  }
+}

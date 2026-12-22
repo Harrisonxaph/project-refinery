@@ -32,3 +32,8 @@ The features1 storage key holds the two Boolean choices, comparison group and tr
 
 ## M7 · Quality Control
 quality.py builds four aggregate traces from measure.py and 16 isolated audit fixtures from checks.py. The live browser recomputes weighted means and set comparisons. Its audit reads ID, route, availability and fit provenance from each toy case. The Python findings provide test references. The leakage sandbox has no model or export path. The local quality1 history stores trial indexes only. Migrate it if the scenario order changes. Exports include seeds, group order, reference and selected measurements.
+
+## M8 · Recorded fitting and live inference
+training.py checks the fixed partition manifest and calls src/training/fit.py. Each run starts with a fresh estimator. The trace includes validation records in input order, scores on both partitions, validation predictions, and learned parameters. A tree node stores the feature index, threshold, left and right child indexes, mean minutes and number of training rows. A negative left index identifies a leaf. JavaScript uses Math.fround for tree input comparisons to match Scikit-learn's float32 traversal. Linear and mean prediction use double precision. The SVG uses recorded predictions and fixed axes across models.
+
+The training1 history stores model and delivery indexes. Migrate the key before changing their order. Export resolves each index to the configuration name, delivery, steps, prediction, scores and timing. The worker precaches the lazy station for offline use. No local training service is needed.
