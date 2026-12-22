@@ -31,3 +31,13 @@ Station 11 records recognition that a single favourable comparison cannot establ
 Station 12 covers storage integrity. Predicting the fate of a text ID gives recognition evidence with the selected assistance mode. The independent Python round trip is unassessed. Saving trials gives no mastery credit.
 
 Station 13 records recognition of drift separately from the practice mode. Rebuilding, importing and rolling back award no mastery. Independent Python checks remain unassessed.
+
+## M12 practical evidence
+
+|Station|Assistance|Evidence|
+|---|---|---|
+|14 Parcel weights|Guided, even if the example stays closed|Practice only|
+|15 Library loans|Independent|Implementation on a new task|
+|16 Solar output|Independent|Transfer to a new domain with a first-valid-per-ID rule|
+
+Each entry retains the count prediction, selected diagnosis (fault), submitted code (answer), execution pass (correct), mode and date. Diagnosis and prediction are marked separately from code. Successful execution requires passing the sample and five additional batches without changing the final input. Retries append evidence. A correct choice alone cannot demonstrate debugging. Independent means no in-task assistance was provided. Authorship and prior exposure cannot be verified. No global mastery level is conferred. Learning import replaces history after validation and never executes source.

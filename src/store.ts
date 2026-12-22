@@ -10,6 +10,7 @@ export const levels = [
 ];
 export type Evidence = {
   station: number;
+  fault?: string;
   mode: string;
   answer: string;
   correct: boolean;
@@ -23,7 +24,16 @@ export function readEvidence(raw: string): Evidence[] {
     !a.every(
       (v) =>
         v &&
-        [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13].includes(v.station) &&
+        [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16].includes(
+          v.station,
+        ) &&
+        (v.station < 14 ||
+          (["1", "2"].includes(v.fault) &&
+            v.mode === (v.station === 14 ? "Guided" : "Independent") &&
+            typeof v.answer === "string" &&
+            v.answer.trim().length > 0 &&
+            v.answer.length <= 4000 &&
+            /^[0-5]$/.test(v.prediction))) &&
         ["Guided", "Independent"].includes(v.mode) &&
         typeof v.correct === "boolean" &&
         ["answer", "prediction", "date"].every((k) => typeof v[k] === "string"),

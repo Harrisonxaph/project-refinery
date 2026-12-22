@@ -31,6 +31,7 @@
   "homepage": "https://github.com/Harrisonxaph/project-refinery#readme",
   "dependencies": {
     "@duckdb/duckdb-wasm": "^1.30.0",
+    "@micropython/micropython-webassembly-pyscript": "^1.29.0-6",
     "hyparquet": "^1.35.3",
     "papaparse": "^5.7.2",
     "react": "^19.3.1",

@@ -58,3 +58,8 @@ Production build, deterministic file regeneration, 41 Vitest cases, 25 Python te
 Built on merged PR #10. The monitoring lesson rebuilds a two-group model offline, blocks impossible input and demonstrates drift with a controlled reporting error. On the same 40 later deliveries, mean absolute error rose from 14.52 to 24.87 minutes. Rollback restores the unmodified readings and checks all predictions against Python.
 
 Production build, 46 Vitest cases, 28 Python tests and 12 Chromium suites passed. Verified optional local MLflow metrics and artifacts. Reviewed phone, tablet and desktop screenshots and reran monitoring after correcting the increased error colour. Physical iOS and VoiceOver remain unverified. The single mean check has blind spots. M12 independent practice remains planned.
+
+## M12 · Independent Engineering Academy
+Built on merged PR #11. Challenges runs learner-written Python locally in MicroPython. Parcel weights includes optional assistance. Library loans and Solar output assess independent implementation and transfer. The progress register separates count predictions, fault diagnosis and executable work with portable retry history.
+
+Production build, 51 Vitest cases, 28 Python tests and 13 Chromium suites passed. Verified offline execution, mutation and hard-coded answer rejection, syntax feedback, cancellation, timeout, learning round trip and seven simulated widths. Reviewed phone, tablet and desktop screenshots. These are inspectable practice checks for trusted code. Authorship, physical iOS, VoiceOver and final qualification remain unverified. M13 is pending.

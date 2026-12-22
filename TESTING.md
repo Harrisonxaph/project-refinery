@@ -47,3 +47,6 @@ Run `python tests/storage_browser.py` against the production preview on localhos
 
 ## M11
 Run `python monitoring.py` to compare regenerated results with the fixture. Reserve `--generate` for intentional fixture builds. Python checks group and time boundaries, immutability, blocking, both drift directions and exact threshold behaviour. Vitest checks Python parity below 1e-9 absolute difference, strict status agreement, rollback and altered exports. Run `python tests/monitor_browser.py` against the production preview for offline interaction, screenshots, axe, seven widths, progress and import recovery. Optional local MLflow smoke testing should produce Original_mae and Offset_mae plus both artifacts. Blocked predictions have no score.
+
+## M12 Academy
+Run `python tests/academy_browser.py` against the local production preview. It runs the annotated parcel example offline, rejects a hard-coded sample and input mutation, retries with correct loan and sensor functions, cancels a loop, checks syntax feedback and automatic timeout, verifies indentation, checks seven widths and runs axe at three widths. Export, clear and restore learning records to check independent outcomes. Vitest checks the expected batches, assistance labels and retry import. Physical touch keyboards, WebKit and assistive technology require separate testing.
