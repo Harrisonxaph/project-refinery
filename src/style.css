@@ -543,7 +543,7 @@ figure svg {
   display: flex;
   gap: 6px;
 }
-@media (min-width: 741px) and (max-width: 1350px) {
+@media (min-width: 741px) {
   .toolbar {
     flex-wrap: wrap;
   }
@@ -559,5 +559,13 @@ figure svg {
   }
   .toolbar .station-links button {
     font-size: 13px;
+  }
+}
+.toolbar .station-links button {
+  flex: 1;
+}
+@media (max-width: 740px) {
+  .toolbar .station-links button:last-child {
+    grid-column: 1/-1;
   }
 }

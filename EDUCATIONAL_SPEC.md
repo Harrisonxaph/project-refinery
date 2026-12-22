@@ -24,3 +24,6 @@ Observe a delivery and its route. Predict how many results a second R001 match c
 
 ## M6 exercise
 Follow a delivery from departure inputs to the numeric feature vector. Explain why 23:00 and midnight should be close. Predict the effect of adding congestion exposure. Compare both feature groups with one held fixed, inspect active columns and interpret changes in minutes. Reject actual speed and justify a forecast-based replacement. Independently implement the interaction with unit and zero checks.
+
+## M7 lesson
+Predict the direction of the rainy-day error when training underrepresents rain. Compare that change to overall MAE, reconstruct the weighted average and restore reference representation. Investigate why changing the evaluation population changes the question. Toggle each sandbox fault, explain its evidence and repair the boundaries. Implement independent subgroup counts and MAE in Python.

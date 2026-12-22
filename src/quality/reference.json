@@ -1,0 +1,880 @@
+{
+ "sourceSeed": 42,
+ "seed": 73,
+ "trials": [
+  {
+   "scenario": "Reference",
+   "inputs": [
+    "km",
+    "kg",
+    "traffic",
+    "stops"
+   ],
+   "groups": [
+    {
+     "train": 250,
+     "validation": 50,
+     "MAE": 7.281072844099732
+    },
+    {
+     "train": 750,
+     "validation": 150,
+     "MAE": 4.943011668136869
+    }
+   ],
+   "MAE": 5.527526962127585,
+   "RMSE": 6.862057591884978,
+   "R2": 0.9440606427504574
+  },
+  {
+   "scenario": "Bias",
+   "inputs": [
+    "km",
+    "kg",
+    "traffic",
+    "stops"
+   ],
+   "groups": [
+    {
+     "train": 50,
+     "validation": 50,
+     "MAE": 8.2629450369336
+    },
+    {
+     "train": 950,
+     "validation": 150,
+     "MAE": 4.734755016809058
+    }
+   ],
+   "MAE": 5.616802521840193,
+   "RMSE": 7.023132495059674,
+   "R2": 0.9414036616627336
+  },
+  {
+   "scenario": "Shift",
+   "inputs": [
+    "km",
+    "kg",
+    "traffic",
+    "stops"
+   ],
+   "groups": [
+    {
+     "train": 250,
+     "validation": 110,
+     "MAE": 6.916307378862562
+    },
+    {
+     "train": 750,
+     "validation": 90,
+     "MAE": 4.8791565716017535
+    }
+   ],
+   "MAE": 5.999589515595199,
+   "RMSE": 7.242690109161516,
+   "R2": 0.9356285792756484
+  },
+  {
+   "scenario": "Noise",
+   "inputs": [
+    "km",
+    "kg",
+    "traffic",
+    "stops",
+    "noise"
+   ],
+   "groups": [
+    {
+     "train": 250,
+     "validation": 50,
+     "MAE": 7.288839905209295
+    },
+    {
+     "train": 750,
+     "validation": 150,
+     "MAE": 4.955401350234568
+    }
+   ],
+   "MAE": 5.538760988978249,
+   "RMSE": 6.880310052487143,
+   "R2": 0.9437626595796201
+  }
+ ],
+ "sandbox": [
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {}
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {
+    "route": [
+     "N"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ],
+    "route": [
+     "N"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {
+    "future": [
+     "arrival_time"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ],
+    "future": [
+     "arrival_time"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {
+    "route": [
+     "N"
+    ],
+    "future": [
+     "arrival_time"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ],
+    "route": [
+     "N"
+    ],
+    "future": [
+     "arrival_time"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "fit": [
+     "D"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ],
+    "fit": [
+     "D"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "route": [
+     "N"
+    ],
+    "fit": [
+     "D"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ],
+    "route": [
+     "N"
+    ],
+    "fit": [
+     "D"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "future": [
+     "arrival_time"
+    ],
+    "fit": [
+     "D"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "W",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ],
+    "future": [
+     "arrival_time"
+    ],
+    "fit": [
+     "D"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "C",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "route": [
+     "N"
+    ],
+    "future": [
+     "arrival_time"
+    ],
+    "fit": [
+     "D"
+    ]
+   }
+  },
+  {
+   "case": {
+    "train": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 10
+     },
+     {
+      "id": "B",
+      "route": "S",
+      "km": 20
+     }
+    ],
+    "validation": [
+     {
+      "id": "A",
+      "route": "N",
+      "km": 30
+     },
+     {
+      "id": "D",
+      "route": "E",
+      "km": 90
+     }
+    ],
+    "fields": [
+     {
+      "name": "km",
+      "available": "departure"
+     },
+     {
+      "name": "arrival_time",
+      "available": "arrival"
+     }
+    ],
+    "fitIds": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "findings": {
+    "id": [
+     "A"
+    ],
+    "route": [
+     "N"
+    ],
+    "future": [
+     "arrival_time"
+    ],
+    "fit": [
+     "D"
+    ]
+   }
+  }
+ ]
+}

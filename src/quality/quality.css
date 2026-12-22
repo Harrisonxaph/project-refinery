@@ -1,0 +1,94 @@
+.quality-controls,
+.quality .actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.quality-controls button {
+  flex: 1;
+}
+.quality-controls [aria-pressed="true"],
+.quality .actions [aria-pressed="true"] {
+  background: #332819;
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.quality-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+}
+.quality-grid > div {
+  min-width: 0;
+}
+.quality h2 {
+  margin: 14px 0;
+  font-size: 20px;
+}
+.quality code,
+.quality details,
+.quality details button {
+  margin: 10px 0;
+}
+.mix {
+  margin: 10px 0;
+  font-size: 14px;
+}
+.mixbar {
+  border-radius: 5px;
+  height: 10px;
+  overflow: hidden;
+  background: #506174;
+  margin-top: 5px;
+}
+.mixbar > div {
+  height: 100%;
+  background: var(--mint);
+}
+.mix + .mix .mixbar > div {
+  background: var(--gold);
+}
+.quality .line span:last-child {
+  color: #c4cfd9;
+}
+.quality .fault {
+  color: #ffb1aa;
+}
+.isolation {
+  border: 1px solid #9a773f;
+  padding: 16px;
+  border-radius: 10px;
+}
+.isolation > small {
+  color: var(--gold);
+}
+.quality td:last-child {
+  color: inherit;
+}
+.quality th,
+.quality td {
+  overflow-wrap: anywhere;
+}
+.quality [role="status"] {
+  color: inherit;
+}
+@media (max-width: 850px) {
+  .quality-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .quality-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .quality table {
+    font-size: 13px;
+  }
+  .quality .line {
+    font-size: 13px;
+  }
+  .isolation {
+    padding: 10px;
+  }
+}
