@@ -46,3 +46,9 @@ Start with a lookup. A delivery ID connects the facts available before delivery 
 
 ## M11 · Can we repeat a result and notice change?
 Ask which check fails, locate the affected reading and explain the outcome before rolling back. A positive distance can pass validation even when a batch has shifted. Compare the average miss only after answers arrive. Ask what evidence would distinguish longer routes from faulty reporting. The challenge transfers the audit pattern to parcel weights.
+
+## M12 · Can I choose which examples belong in training?
+
+First see how a missing weight differs from a valid number. Then decide whether zero has meaning in a new problem. Preserve same-day returns in loan data. In sensor data, preserve zero and skip repeated valid reports so one source has no extra influence. Explain why a missing first report should leave room for a valid reading.
+
+The Academy is an assessment area. Guided practice offers a hint followed by line-by-line Python. Independent tasks provide the contract, input and editor without solutions. All require a prediction and a fault diagnosis before execution. Review feedback, repair the code and deliberately choose the next task.

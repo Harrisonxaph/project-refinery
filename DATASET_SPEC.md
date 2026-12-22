@@ -97,3 +97,6 @@ Generate 12, 1,400 and 20,000 fictional rows with seed 81. Copy each delivery, a
 
 ## M11 distance-v1
 Use split(200), seed 42. Keep ID, kilometres and actual minutes for 140 training and 40 later validation deliveries. Omit the 20 final records. Fit mean minutes in groups below 25 km and at least 25 km. Change only the validation distance copy. Negative sets row one to −1 and blocks the batch. Offset adds 20 km to every reading while preserving observed times. Flag an absolute difference in mean distance above 10 km relative to training. This teaches one limited drift check and cannot detect every pattern change.
+
+## M12 assessment fixtures
+Each task uses one displayed list of fictional dictionaries and five additional deterministic batches, including empty input, missing values, boundaries and repeats. Library loan days allow 0 through 30 inclusive. Solar readings keep the first nonnegative value per ID in encounter order. Parcel weights must be positive. The client contains these practice fixtures. They are independent of the model's sealed final partition.

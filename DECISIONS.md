@@ -40,3 +40,6 @@ Use explicit PyArrow CSV conversions and Snappy Parquet to test the same typed t
 
 ## M11
 Use two learned averages so beginners can trace a changed input to a changed prediction by hand. The distance cutoff and alert threshold are fixed teaching choices. Validation can block prediction before answers arrive. A change in average distance prompts investigation. Scoring requires observed answers. File-backed MLflow is opt-in to keep the static app free and offline.
+
+## M12
+Use the standard MicroPython WebAssembly binary for basic Python lists, dictionaries and loops. Its roughly 440 KiB binary supports local practice without a server. The editor targets a subset of Python and assumes trusted personal submissions. Keep independent tasks free of hints, retain retry evidence and avoid inferring authorship or global mastery from automated outcomes.

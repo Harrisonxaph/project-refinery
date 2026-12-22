@@ -77,3 +77,9 @@ The live comparison works offline after the production app caches its assets. Sa
 Open **Factory → Monitoring**. Try one negative distance. Then add 20 km to every reported distance. Watch PX-1142 switch groups. Compare its guess with its actual time and inspect the average miss. Roll back to restore all 40 predictions. Export a run and import it through Run history to check it offline.
 
 Run `python monitoring.py` from the repository root to verify the versioned Python reference without installing MLflow. Optional local tracking uses a separate Python 3.12 virtual environment with `python -m pip install mlflow-skinny==2.22.2` followed by `python monitoring.py --log`. This writes to the ignored mlruns directory. No tracking server is needed.
+
+## M12 · Independent Engineering Academy
+
+Open **Factory → Academy** or **Navigation → Challenges**. Start with Parcel weights for a hint and a worked function. Try Library loans independently, then adapt the idea to repeated readings in Solar output. Predict the count, diagnose a mistake and submit your own Python. Retry keeps your code. Select another task whenever you like.
+
+After the first successful production cache, MicroPython can run offline. Use your own trusted code only. A browser worker keeps the interface responsive but cannot safely isolate hostile code. Learning Progress saves submitted source locally and includes it in learning exports. Keep personal data and secrets out of the editor. Importing records displays source as text and never runs it.

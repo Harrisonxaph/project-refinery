@@ -1,0 +1,38 @@
+.academy {
+  max-width: 760px;
+  margin: auto;
+  overflow-wrap: anywhere;
+}
+.academy h2 {
+  font-size: 19px;
+  margin: 22px 0 10px;
+}
+.academy label,
+.academy select,
+.academy textarea {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  min-width: 0;
+}
+.academy select {
+  white-space: normal;
+  font-size: 16px;
+}
+.academy pre,
+.academy textarea {
+  background: #0b1219;
+  color: #e0f5f3;
+  white-space: pre-wrap;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 12px;
+  font: 16px/1.6 monospace;
+}
+.academy button[aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.academy details {
+  margin: 16px 0;
+}

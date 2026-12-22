@@ -48,3 +48,9 @@ experiments.py records paired.py results. The versioned recipe carries format, g
 
 ## M11 replay contract
 The offline asset src/monitor/v1.json contains distance-v1 data, seed, model means, per-row guesses, alerts, average misses and a null blocked result. watch.py implements the recorded Python function. run.ts independently learns both means in JavaScript. The small run executes synchronously. Import accepts only the exact known JSON structure, key order and replay values after parsing. It compares against a fresh run and checks Python parity before replacing state. Files never supply executable code. Local monitor-v1 history keeps scenario names. New data or rules require a new version and separate history key. Rollback rebuilds the baseline from unchanged inputs.
+
+## M12 executable submissions
+
+Challenges (page 4) loads Academy on demand. Each submission starts a module worker and a fresh MicroPython WebAssembly instance. The production cache contains the runtime module and independently cacheable binary. The UI terminates the worker on result, navigation, cancellation or a six-second deadline. The editor accepts at most 4,000 characters. Runtime load failures, cancellation and timeout leave progress unchanged. Only a completed attempt writes a learning record.
+
+JavaScript builds deterministic fixtures and expected lists. The worker converts the fixed dictionaries to Python literals, calls prepare on each batch and reads comparison results through interpreter globals. The final input must equal its original and output must be an ordered list of numbers. The worker provides responsiveness for trusted personal practice. It has browser capabilities and the assessment fixtures ship with the client. This is unsuitable for untrusted submissions or certification.

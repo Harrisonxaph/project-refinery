@@ -5,6 +5,7 @@
 |React / TypeScript / Vite|Interface, checked contracts, static build|React runs in browser|
 |SVG|Machines and signed error plot|Live rendering of recorded errors|
 |Python|Programming logic, random.Random, dataset generation|Offline generator|
+|MicroPython|Learner functions in a WebAssembly worker|M12 live browser Python, PyScript port 1.29.0-6|
 |Pandas|DataFrame, duplicated, loc, copy|Recorded benchmark|
 |Scikit-learn|LinearRegression.fit, predict and regression metrics|Recorded benchmark|
 |NumPy|Numerical operations, independent least squares check|Python tests and dependencies|

@@ -74,6 +74,12 @@ export const guides: Record<number, string[]> = {
     "Start with one comparison. Repeat it ten times and count how often the new input helps.",
     "A baseline is the starting version. A paired experiment gives both versions the same examples. A seed is a number that lets us recreate the same fictional data.",
   ],
+  14: [
+    "Can I decide which examples belong in training?",
+    "Your Python decides what a model gets to learn. Losing a valid zero can hide an important pattern.",
+    "Choose a task, predict the output count and write prepare(rows).",
+    "A batch is a list of records. Diagnosis means finding what went wrong. Transfer means applying a skill to a different problem.",
+  ],
   13: [
     "Can we repeat a result and spot when something changes?",
     "A model uses the clues we give it. Even a working model can make worse guesses if the clues change.",

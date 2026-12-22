@@ -1,6 +1,8 @@
 import { lazy, Suspense } from "react";
 import { Guide, FirstModel, guides } from "./principles";
 const Chamber = lazy(() => import("./experiments/Chamber"));
+import { tasks, diagnosis } from "./academy/tasks";
+const Academy = lazy(() => import("./academy/Academy"));
 const Monitor = lazy(() => import("./monitor/Monitor"));
 const Storage = lazy(() => import("./storage/Storage"));
 const Training = lazy(() => import("./training/Training"));
@@ -407,21 +409,23 @@ function App() {
   );
   const blocked = tab === 6 && !prediction;
   const LessonStation =
-    page === 15
-      ? Monitor
-      : page === 14
-        ? Storage
-        : page === 13
-          ? Training
-          : page === 12
-            ? Quality
-            : page === 11
-              ? Workshop
-              : page === 10
-                ? SQL
-                : page === 9
-                  ? Transform
-                  : Cleaning;
+    page === 4
+      ? Academy
+      : page === 15
+        ? Monitor
+        : page === 14
+          ? Storage
+          : page === 13
+            ? Training
+            : page === 12
+              ? Quality
+              : page === 11
+                ? Workshop
+                : page === 10
+                  ? SQL
+                  : page === 9
+                    ? Transform
+                    : Cleaning;
   return (
     <>
       <header>
@@ -507,7 +511,8 @@ function App() {
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
             {page >= 8 && <Guide id={page >= 14 ? page - 2 : page - 3} />}
-            {page >= 8 && page <= 15 ? (
+            {page === 4 && <Guide id={14} />}
+            {page === 4 || (page >= 8 && page <= 15) ? (
               <Suspense fallback={<p>Opening station…</p>}>
                 <LessonStation
                   assess={(e) => {
@@ -576,9 +581,11 @@ function App() {
                         ? 1
                         : i === 11
                           ? 2
-                          : i >= 12
-                            ? i + 2
-                            : i + 3;
+                          : i === 14
+                            ? 4
+                            : i >= 12
+                              ? i + 2
+                              : i + 3;
                   return (
                     <details key={key}>
                       <summary>{lesson[0]}</summary>
@@ -605,8 +612,8 @@ function App() {
             ) : page === 5 ? (
               <>
                 <p>
-                  Automatically marked recognition only. Higher skills remain
-                  unassessed.
+                  Station questions measure recognition. Academy results below
+                  show separate practical evidence.
                 </p>
                 {[
                   ...names,
@@ -630,6 +637,54 @@ function App() {
                         : "0 Unfamiliar"}{" "}
                       · {attempts.length} answers {attempts.at(-1)?.mode}
                     </p>
+                  );
+                })}
+                <h2>Academy evidence</h2>
+                <p>
+                  Counts show successful attempts. Diagnosis is a marked choice.
+                  Code checks measure performance on these tasks only.
+                  Independent means hints were off. Authorship is self-reported.
+                </p>
+                {tasks.map((t, i) => {
+                  const a = records.filter((r) => r.station === 14 + i);
+                  return (
+                    <details key={i}>
+                      <summary>
+                        {t.name} · {a.length} attempts
+                      </summary>
+                      <p>
+                        {
+                          [
+                            "Guided practice",
+                            "Independent implementation",
+                            "Transfer",
+                          ][i]
+                        }{" "}
+                        · {a.filter((r) => r.correct).length} passed · Diagnosis{" "}
+                        {
+                          a.filter((r) => Number(r.fault) === diagnosis[i])
+                            .length
+                        }{" "}
+                        correct · Prediction{" "}
+                        {a.filter((r) => r.prediction === t.answer).length}{" "}
+                        correct
+                      </p>
+                      {a.map((r, j) => (
+                        <details key={j}>
+                          <summary>
+                            Attempt {j + 1} · {r.correct ? "Passed" : "Retry"}
+                          </summary>
+                          <p>
+                            {r.mode} · {r.date} · Predicted {r.prediction} ·
+                            Diagnosis{" "}
+                            {Number(r.fault) === diagnosis[i]
+                              ? "correct"
+                              : "incorrect"}
+                          </p>
+                          <code>{r.answer}</code>
+                        </details>
+                      ))}
+                    </details>
                   );
                 })}
                 <details>
@@ -817,6 +872,14 @@ function App() {
                 }}
               >
                 Monitoring →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(4);
+                }}
+              >
+                Academy →
               </button>
             </div>
             <article>
