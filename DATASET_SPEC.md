@@ -94,3 +94,6 @@ Each pair stores the original and changed validation MAE in minutes. The differe
 
 ## M10 storage fixtures
 Generate 12, 1,400 and 20,000 fictional rows with seed 81. Copy each delivery, assign a five-character sequential text ID starting at 00001 and mask kg at zero-based positions divisible by ten. Store id and vehicle as strings, kg and minutes as float64 and stops as int32. An empty CSV weight represents null. Parquet preserves the type list. Files are independent teaching samples and never enter the model evaluation pipeline.
+
+## M11 distance-v1
+Use split(200), seed 42. Keep ID, kilometres and actual minutes for 140 training and 40 later validation deliveries. Omit the 20 final records. Fit mean minutes in groups below 25 km and at least 25 km. Change only the validation distance copy. Negative sets row one to −1 and blocks the batch. Offset adds 20 km to every reading while preserving observed times. Flag an absolute difference in mean distance above 10 km relative to training. This teaches one limited drift check and cannot detect every pattern change.

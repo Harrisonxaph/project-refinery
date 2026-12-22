@@ -15,7 +15,7 @@
 |Parquet|Columnar storage format with Snappy compression|M10 PyArrow writes and reads, hyparquet reads in browser|
 |Papa Parse and hyparquet|CSV and Parquet decoding|M10 live JavaScript worker|
 |Plotly|Interactive visualisation|Candidate|
-|MLflow|Experiment tracking|Optional future local integration|
+|MLflow|Experiment tracking|M11 optional Python file tracking via mlflow-skinny 2.22.2|
 |Great Expectations|Data validation|Candidate|
 
 A later optional local Python runtime must be labelled live only after executing the operation. Never attribute browser counts to Pandas.
