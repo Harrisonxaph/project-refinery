@@ -1,0 +1,117 @@
+.clean-controls,
+.clean-grid,
+.trace,
+.meter {
+  display: grid;
+  gap: 16px;
+}
+.clean-controls {
+  grid-template-columns: auto 1fr auto;
+  align-items: end;
+}
+.clean-controls label,
+.clean-controls small {
+  margin: 0;
+  color: var(--muted);
+}
+.clean-controls select,
+.clean-controls .actions {
+  display: flex;
+  margin-top: 5px;
+}
+.clean-controls [aria-pressed="true"] {
+  color: var(--gold);
+  border-color: var(--gold);
+  background: #30281d;
+}
+.clean-grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  margin-bottom: 18px;
+}
+.clean-grid section {
+  min-width: 0;
+}
+.clean .scores {
+  border-left: 1px solid var(--edge);
+  padding-left: 24px;
+}
+.trace {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+.trace > div {
+  background: #10161c;
+  padding: 12px;
+  border-radius: 6px;
+}
+.trace strong {
+  font: 600 17px monospace;
+  margin-top: 8px;
+}
+.trace > div:nth-child(2) {
+  color: var(--gold);
+}
+.trace > div:last-child,
+.clean .chosen th {
+  color: var(--mint);
+}
+.clean td:last-child {
+  color: inherit;
+}
+.clean .chosen {
+  background: #233735;
+}
+.clean .actions,
+.clean details button {
+  margin-top: 10px;
+}
+.meter {
+  grid-template-columns: 92px 1fr 54px;
+  align-items: center;
+  font-size: 13px;
+  margin: 8px 0;
+}
+.meter > div {
+  background: #0d1116;
+}
+.meter > div > div {
+  height: 7px;
+}
+@media (max-width: 1000px) {
+  .clean-grid {
+    grid-template-columns: 1fr;
+  }
+  .clean .scores {
+    padding: 0;
+    border: none;
+  }
+}
+@media (max-width: 740px) {
+  .clean-controls {
+    grid-template-columns: 1fr auto;
+    gap: 6px;
+  }
+  .clean-controls > div {
+    grid-area: 2/1/3/3;
+  }
+  .trace > div {
+    padding: 9px 5px;
+  }
+  .trace strong {
+    font-size: 14px;
+  }
+  .clean table {
+    font-size: 12px;
+  }
+  .clean .line {
+    flex-wrap: wrap;
+  }
+  .clean table th:first-child {
+    max-width: 66px;
+  }
+  .clean .actions {
+    margin-top: 4px;
+  }
+}
+.clean h2 {font-size:19px;margin-top:12px}

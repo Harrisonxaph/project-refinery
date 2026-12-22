@@ -7,3 +7,6 @@
 
 ## M2
 Use Papa Parse for quoted CSV with browser-native JSON and UTF-8 decoding. Explicit conversion protects identifiers. Compare against an independent Python standard-library parser. Restrict the exercise to 512 KiB and five fields to keep parsing synchronous and inspectable. Preview proposed partitions without fitting a model. Keep source files in memory for privacy. Do not reuse recorded Factory results for arbitrary uploads.
+
+## M3
+Use the known injection log to isolate repair choice from detection quality. The experiment assumes verified faults and unit metadata. It cannot infer real-world outliers or label errors. Compare against clean training using the existing fixed regression model. Keep the flag out of the model to avoid changing the feature set. Missing input blocks fitting explicitly. Limit median fitting to unmarked training measurements. No target imputation.

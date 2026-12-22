@@ -12,3 +12,6 @@ Each station must name the executor, function, input, output, formula, copy sema
 
 ## M2 exercise
 Observe a quoted route and a zero-padded ID. Explain the differences between bytes, text, records and typed fields. Predict the result of converting the ID to a number. Run one practice fault, inspect the source and explain why import stopped. Repair by re-exporting a valid file. Independently implement a parser that preserves distinct IDs. Split eligibility and successful parsing are separate outcomes.
+
+## M3 lesson
+Inspect one affected distance. Explain the difference between marking an observation and replacing it. Predict the median strategy's row count in Challenge. Compare dropped and retained rows and interpret the measured MAE. Undo, investigate a different fault and select a justified repair. Implement a nonmutating median fill independently. The injection log is privileged synthetic evidence. Real repairs need independent checks.

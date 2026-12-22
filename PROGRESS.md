@@ -11,3 +11,8 @@ See [phone](evidence/390.png), [tablet](evidence/820.png), [desktop](evidence/14
 Branched from merged PR #1. Dataset Explorer now previews local CSV and JSON, preserves source bytes and record positions, diagnoses practice faults, checks proposed partitions and commits only to session memory. The seven views include an independent Python reference and a prediction-first ID exercise.
 
 Production build, eight Vitest cases, five Python tests, Factory regression and offline Explorer Chromium checks passed. Reviewed screenshots at 390, 820 and 1440 CSS pixels. Axe found no violations on those initial Explorer layouts. No physical iOS or screen reader verification. M3 cleaning remains planned.
+
+## M3 · Data Cleaning Station
+Built from merged PR #2. Six reproducible faults, 17 action combinations, 16 scored fits and one explicitly blocked missing-input fit. Seed 73 marks 70 training deliveries. Dropping missing rows gave validation MAE 5.54944 minutes and training median fill gave 5.58996 minutes. Clean MAE was 5.55003 minutes. These differences are sample-specific.
+
+Production build, 15 Vitest cases, seven Python tests and all three Chromium suites passed. Reviewed mobile, tablet and desktop evidence. Corrected heading order and a narrow Factory dataset selector. Axe found no violations on the tested Observe screens at 390, 820 and 1440 pixels. Physical iOS and VoiceOver remain untested. M4 is planned.

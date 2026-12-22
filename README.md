@@ -16,3 +16,10 @@ Open Navigation → Dataset Explorer. Inspect the decoded source and parsed reco
 The Explorer accepts small fictional UTF-8 files using the [five-field schema](DATASET_SPEC.md). A commit lasts until reload and never changes Factory scores. Regenerate the sample and Python reference with `python samples.py`.
 
 [Phone](evidence/intake-390.png) · [Tablet](evidence/intake-820.png) · [Desktop](evidence/intake-1440.png)
+
+## M3 · Cleaning station
+Open **Cleaning station** from Factory. Pick one fault, follow an affected ID from source to output and change only the repair. Compare row losses and validation scores. Save paired trials, undo the repair, or choose Reset to clean. Open Cleaning history to restore or export trials. Challenge collects a prediction before giving feedback.
+
+The station uses Python traces from the 2,000-delivery synthetic benchmark. Run `npm run cleaning` after changing the generator or repair code. Local Explorer files stay separate.
+
+[Phone](evidence/cleaning-390.png) · [Tablet](evidence/cleaning-820.png) · [Desktop](evidence/cleaning-1440.png)

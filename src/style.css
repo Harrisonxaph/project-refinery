@@ -522,3 +522,9 @@ figure svg {
     order: -1;
   }
 }
+@media (max-width: 740px) {
+  .toolbar button:first-of-type {
+    order: 1;
+    width: 100%;
+  }
+}

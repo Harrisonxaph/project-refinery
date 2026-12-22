@@ -9,3 +9,6 @@ Counts, flags, IDs and ordering require exact agreement. Browser scores come dir
 
 ## M2 checks
 Run the same unit suites and production preview, then `python tests/explorer.py`. The script disconnects before first opening Explorer, checks seven widths, runs axe on three Observe layouts, captures screenshots, inspects a rejected source, checks partition blocking, commit/cancel/retry, byte-exact BOM download, practice resets, learning recognition and Factory isolation. Regenerate with `python samples.py` and check for fixture changes. Browser and Python fixture rows must match exactly. This does not establish universal parity for nonstandard CSV dialects, repeated JSON keys or unusual numeric representations.
+
+## M3 checks
+Regenerate with `npm run cleaning`. Run the full unit suites and production browser checks above plus `python tests/station.py`. Check the six fault logs, counts, replay, undo, baseline reset, training-only median, disabled missing fit, export, prediction gate, learning persistence and offline navigation. The NumPy reference checks all 16 feasible fits to nine decimal places. Verify in the screenshots that small changes remain readable in the table even if the bars look identical.
