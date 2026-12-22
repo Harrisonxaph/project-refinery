@@ -8,3 +8,8 @@ Small JSON snapshots use localStorage runs1 and learning1. Snapshots store size,
 
 ## Interface
 Graphite #0d1116 and slate #161c23 support high-contrast labels. Amber marks selection and actions, teal marks flow and retained results. Reserve red for errors. Use native controls, visible focus, headings, text alternatives, status regions and motion preferences. The horizontal factory becomes a vertical line with collapsible inspection at 740px. Decorative SVG machines are hidden from assistive technology. Chart values come from validation residuals.
+
+## M2 local import
+Lazy-load Explorer on its first visit and keep it mounted for the tab session. The production worker precaches its chunks for offline navigation. inspect reads a bounded File into memory, decodes strictly and parses CSV or JSON. convert creates typed rows. audit previews candidate groups. Preserve the source File separately for download. Source excerpts decode at most 4 KiB with replacement characters for inspection only.
+
+A request counter prevents stale reads from replacing a newer preview. Only explicit eligible commits replace session state. Errors and cancellation leave active data unchanged. No local file contents enter storage or network requests. intakeTrials stores practice outcomes only. learning1 adds a fifth station.

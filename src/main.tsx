@@ -1,3 +1,7 @@
+import { lazy, Suspense } from "react";
+const Explorer = lazy(() =>
+  import("./intake/Explorer").then((m) => ({ default: m.Explorer })),
+);
 import { useState, useMemo } from "react";
 import { createRoot } from "react-dom/client";
 import data from "./data.json";
@@ -56,6 +60,7 @@ try {
   warning = "Local records unavailable. Export before closing.";
 }
 function App() {
+  const [visited, visit] = useState(false);
   const [expanded, expand] = useState(true);
   const [page, go] = useState(0),
     [menu, show] = useState(false),
@@ -422,6 +427,7 @@ function App() {
               <button
                 key={p}
                 onClick={() => {
+                  if (i === 1) visit(true);
                   go(i);
                   show(false);
                   say("");
@@ -435,7 +441,26 @@ function App() {
       </header>
       <main>
         <div role="status">{message}</div>
-        {page ? (
+        {visited && (
+          <article hidden={page !== 1}>
+            <Suspense fallback={<p>Opening Explorer…</p>}>
+              <button onClick={() => go(0)}>← Factory</button>
+              <h1>Dataset Explorer</h1>
+              <Explorer
+                assess={(e) => {
+                  const next = [...records, e];
+                  record(next);
+                  persist(
+                    "learning1",
+                    next,
+                    "Answer recorded · Learning Progress",
+                  );
+                }}
+              />
+            </Suspense>
+          </article>
+        )}
+        {page === 1 ? null : page ? (
           <article>
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
@@ -471,7 +496,7 @@ function App() {
                   Automatically marked recognition only. Higher skills remain
                   unassessed.
                 </p>
-                {names.map((n, i) => {
+                {[...names, "File ingestion"].map((n, i) => {
                   const attempts = records.filter((r) => r.station === i);
                   return (
                     <p key={n}>

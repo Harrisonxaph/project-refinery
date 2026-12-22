@@ -6,3 +6,6 @@
 5. Before release verify on physical iPhone and iPad in both orientations with VoiceOver and increased text size. Confirm native row selection, switch announcements, chart alternatives, reduced motion, cache upgrades and storage eviction.
 
 Counts, flags, IDs and ordering require exact agreement. Browser scores come directly from Python. NumPy independently fits a design matrix including an intercept and checks all three stored metrics to nine decimal places. Signed plot errors allow 0.000501 minute absolute error due to rounding. No final test examples are scored.
+
+## M2 checks
+Run the same unit suites and production preview, then `python tests/explorer.py`. The script disconnects before first opening Explorer, checks seven widths, runs axe on three Observe layouts, captures screenshots, inspects a rejected source, checks partition blocking, commit/cancel/retry, byte-exact BOM download, practice resets, learning recognition and Factory isolation. Regenerate with `python samples.py` and check for fixture changes. Browser and Python fixture rows must match exactly. This does not establish universal parity for nonstandard CSV dialects, repeated JSON keys or unusual numeric representations.
