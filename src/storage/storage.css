@@ -1,0 +1,99 @@
+.storage-controls,
+.storage .actions {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0;
+}
+.storage-controls,
+.live-check {
+  padding: 14px;
+  background: #10161d;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+}
+.storage-controls label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.storage-controls select {
+  display: block;
+  margin-top: 4px;
+  color: white;
+}
+.storage-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+}
+.storage-grid section {
+  min-width: 0;
+}
+.storage h2 {
+  font-size: 20px;
+  margin: 12px 0;
+}
+.storage .changed {
+  color: var(--gold);
+  background: #372b1e;
+}
+.storage-metric {
+  margin: 20px 0;
+}
+.storage-bar {
+  display: grid;
+  grid-template-columns: 62px 1fr 76px;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  font: 14px monospace;
+}
+.storage-bar > div {
+  background: #303d48;
+}
+.storage-bar > div > div {
+  height: 10px;
+  background: var(--gold);
+}
+.storage-bar:last-child > div > div {
+  background: var(--mint);
+}
+.storage-bar span:last-child {
+  text-align: right;
+}
+.storage details,
+.storage code,
+.storage details button {
+  margin: 12px 0;
+}
+.storage a {
+  display: inline-block;
+  min-height: 44px;
+  padding: 12px;
+  color: var(--mint);
+}
+.storage code {
+  word-break: break-word;
+}
+.storage table {
+  font-size: 14px;
+}
+@media (max-width: 920px) {
+  .storage-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .storage table {
+    font-size: 12px;
+  }
+  .storage-controls {
+    padding: 8px;
+    gap: 8px;
+  }
+}
+.storage td,
+.storage th {
+  white-space: nowrap;
+}

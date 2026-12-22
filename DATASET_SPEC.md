@@ -91,3 +91,6 @@ For each generator seed 42 through 51, create the first 180 examples from the sm
 The repeat condition adds one copy of every tenth training row. The shuffle condition permutes the original training answers using a local generator with the recorded seed. Some positions can coincide by chance. The starting version always uses the clean training table. Different numbers of repeats select nested prefixes of one, five or ten seeds.
 
 Each pair stores the original and changed validation MAE in minutes. The difference is changed minus original. Across paired differences the report gives a mean, observed range and sample standard deviation with denominator n − 1. One pair has no spread estimate. These describe the sampled batches and do not give a confidence interval or a guarantee about other populations.
+
+## M10 storage fixtures
+Generate 12, 1,400 and 20,000 fictional rows with seed 81. Copy each delivery, assign a five-character sequential text ID starting at 00001 and mask kg at zero-based positions divisible by ten. Store id and vehicle as strings, kg and minutes as float64 and stops as int32. An empty CSV weight represents null. Parquet preserves the type list. Files are independent teaching samples and never enter the model evaluation pipeline.

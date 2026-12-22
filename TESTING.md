@@ -39,3 +39,8 @@ done
 
 ## Beginner entry and M9 checks
 Run `npm run experiments` and check fixture stability. Run `PYTHONPATH=. python tests/chamber.py` against the production preview in addition to the previous suites. Verify the opening example, held-back answer, repeated-row arithmetic, Reference Library navigation, comparison controls, prediction gate, offline history and export/import round trip. The browser test recomputes the exported file using the Python generator. Incompatible data, split or model identifiers must leave the current comparison unchanged. The numeric replay tolerance is 1e-9 absolute. The M9 unit tests cover the exact paired membership, spread and rejection of altered values.
+
+## M10 storage verification
+Run `npm run storage` and check for a clean fixture diff with pinned dependencies. Python unittest discovery checks immutability, exact bytes, types, missing positions, buffer counts and the default CSV inference failure. Vitest checks every cell at all three scales with both ID rules, invalid files and unexpected counts. Require exact equality for decoded values. Timings vary and have no speed threshold.
+
+Run `python tests/storage_browser.py` against the production preview on localhost port 4173. It checks offline reads, cancellation and retry, seven viewport widths, axe on Observe, downloads, assessment, reset and restored history. Reference timings use the median of 11 single-threaded in-memory decodes on Linux x86_64, Intel Xeon Platinum 8573C, Python 3.12.14, PyArrow 22.0.0. Buffer bytes exclude process overhead and peak temporary memory.

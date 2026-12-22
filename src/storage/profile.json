@@ -1,0 +1,99 @@
+{
+  "seed": 81,
+  "device": "x86_64",
+  "system": "Linux",
+  "python": "3.12.14",
+  "arrow": "22.0.0",
+  "samples": [
+    {
+      "rows": 12,
+      "nulls": 2,
+      "example": [
+        {
+          "id": "00001",
+          "kg": null,
+          "stops": 7,
+          "vehicle": "Van",
+          "minutes": 84.1
+        },
+        {
+          "id": "00002",
+          "kg": 15.2,
+          "stops": 5,
+          "vehicle": "Van",
+          "minutes": 83.7
+        }
+      ],
+      "CSV": {
+        "size": 347,
+        "memory": 448,
+        "ms": 0.13000999751966447
+      },
+      "Parquet": {
+        "size": 1739,
+        "memory": 452,
+        "ms": 0.4488019985728897
+      }
+    },
+    {
+      "rows": 1400,
+      "nulls": 140,
+      "example": [
+        {
+          "id": "00001",
+          "kg": null,
+          "stops": 7,
+          "vehicle": "Van",
+          "minutes": 84.1
+        },
+        {
+          "id": "00002",
+          "kg": 15.2,
+          "stops": 5,
+          "vehicle": "Van",
+          "minutes": 83.7
+        }
+      ],
+      "CSV": {
+        "size": 36820,
+        "memory": 52011,
+        "ms": 0.4609079987858422
+      },
+      "Parquet": {
+        "size": 17582,
+        "memory": 52361,
+        "ms": 0.4983389990229625
+      }
+    },
+    {
+      "rows": 20000,
+      "nulls": 2000,
+      "example": [
+        {
+          "id": "00001",
+          "kg": null,
+          "stops": 7,
+          "vehicle": "Van",
+          "minutes": 84.1
+        },
+        {
+          "id": "00002",
+          "kg": 15.2,
+          "stops": 5,
+          "vehicle": "Van",
+          "minutes": 83.7
+        }
+      ],
+      "CSV": {
+        "size": 525749,
+        "memory": 742654,
+        "ms": 3.1368510026368313
+      },
+      "Parquet": {
+        "size": 198225,
+        "memory": 747654,
+        "ms": 1.7392730005667545
+      }
+    }
+  ]
+}

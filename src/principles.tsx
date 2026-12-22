@@ -74,6 +74,12 @@ export const guides: Record<number, string[]> = {
     "Start with one comparison. Repeat it ten times and count how often the new input helps.",
     "A baseline is the starting version. A paired experiment gives both versions the same examples. A seed is a number that lets us recreate the same fictional data.",
   ],
+  12: [
+    "Will the model get the same examples back?",
+    "Saving a file can change how a value is read. If a delivery loses its identity, the model could learn from the wrong answer.",
+    "Check both files, then read CSV IDs as numbers. What happened to the first ID?",
+    "A type tells the reader whether a value is text or a number. CSV saves plain text. Parquet stores typed columns. A round trip means saving a table and reading it back. A missing value is also called a null.",
+  ],
 };
 export function Guide({ id }: { id: number }) {
   const [question, idea, action, words] = guides[id];

@@ -34,3 +34,6 @@ Separate the deterministic trace from runtime observations. Profile eleven calls
 Keep the first example small enough to perform mentally. Explicitly label the illustrative calculation separately from the real regression model. Keep the first decision about examples and predictions, with domain formulas optional. Put lesson links below the factory and use the question map as a second entry point.
 
 Choose paired comparisons to isolate one change per trial. Small repeated synthetic datasets make sampling variation visible. The original and modified versions always share their validation batch. Show individual scores and direction counts before introducing a spread statistic. A one-run spread is undefined. Never silently substitute a new protocol when importing results.
+
+## M10
+Use explicit PyArrow CSV conversions and Snappy Parquet to test the same typed table. The browser uses the existing CSV parser plus hyparquet to inspect the files without shipping a Python runtime. JavaScript checks exact decoded values and text versus number. Python also checks numeric widths. Measure decoded Arrow buffers because browser process memory is hard to isolate. Keep recorded timings separate from repeatable fixture generation and from the learner’s single browser reads.

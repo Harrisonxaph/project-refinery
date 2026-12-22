@@ -27,3 +27,5 @@ Station 9 tracks sampling bias recognition. A correct direction on the fixed sam
 Station 10 tracks recognition of a training and validation gap. A correct directional answer does not establish independent model selection, fitting or evaluation.
 
 Station 11 records recognition that a single favourable comparison cannot establish a universal result. The opening miniature model, terminology panels and Reference Library award no credit. Independent design and implementation remain unassessed.
+
+Station 12 covers storage integrity. Predicting the fate of a text ID gives recognition evidence with the selected assistance mode. The independent Python round trip is unassessed. Saving trials gives no mastery credit.
