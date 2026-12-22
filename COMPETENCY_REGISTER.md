@@ -1,0 +1,13 @@
+# Competency register
+|Level|Meaning|Minimum evidence|
+|---|---|---|
+|0|Unfamiliar|No qualifying evidence|
+|1|Recognition|Correct identification|
+|2|Understanding|Explain the mechanism|
+|3|Prediction|Justified unseen prediction|
+|4|Application|Choose and apply a method|
+|5|Diagnosis|Find and repair a fault|
+|6|Independent implementation|Working unaided Python|
+|7|Transfer to an unfamiliar problem|Independent adaptation|
+
+M1 tracks partition recognition, duplicate identification, weighting and leakage separately by station index 0–3. Each learning1 entry records station, mode, answer, correct flag, prediction and ISO date. Only automatically marked recognition is credited, capped at 1 even on repeated success. Guided and independent refer to help settings. A prediction is collected without awarding credit for guessing. Simulation, self-report, practical performance, guided task completion and independent implementation remain unassessed and must have separate evidence types before later awards. Imported JSON replaces local answers after structural checks. It is learner-controlled evidence, not certification.
