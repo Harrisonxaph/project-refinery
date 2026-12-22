@@ -21,3 +21,6 @@ Follow a delivery through a vector operation and explain the fitted offset and w
 
 ## M5 exercise
 Observe a delivery and its route. Predict how many results a second R001 match creates. Compare row counts with distinct delivery IDs and explain how a repeated example changes training weight. Restore the unique lookup. Contrast inner and left joins for a missing key. Independently write a grouped ID-count query to diagnose repeated occurrences.
+
+## M6 exercise
+Follow a delivery from departure inputs to the numeric feature vector. Explain why 23:00 and midnight should be close. Predict the effect of adding congestion exposure. Compare both feature groups with one held fixed, inspect active columns and interpret changes in minutes. Reject actual speed and justify a forecast-based replacement. Independently implement the interaction with unit and zero checks.

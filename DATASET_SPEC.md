@@ -55,3 +55,13 @@ Use the first 12 training deliveries from split(200) at seed 42. Each of R001, R
 - Other partition adds a synthetic R001 validation lookup labelled Blocked. The composite join condition excludes it. No real validation observations or test data enter this lesson.
 
 Every query has deterministic ordering. The exercise measures membership, multiplicity and aggregation rather than fitting a model.
+
+## M6 · Departure features
+Use the full seed 42 clean source with 1,400 training deliveries, 400 later validation deliveries and 200 sealed final deliveries. At departure we assume known planned distance (km), weight (kg), estimated traffic (%), planned stops and local departure hour (0–23). Training rows in this generator cover 06–20. The separate practice clock covers all 24 hours. No observed journey duration or completed-trip speed is available at prediction time.
+
+The base matrix uses km, kg, traffic and stops. Add either, both or neither of the following groups.
+
+- Hour cycle adds unitless sine and cosine of hour × 2π / 24.
+- Distance interaction adds traffic_km = km × traffic / 100. This is an exposure measure in kilometres.
+
+The generator deliberately includes a distance and traffic product in duration. The workshop demonstrates this relationship on fictional data. No fitted transformations are needed. Both partitions use identical formulas. Each comparison refits ordinary least squares with an intercept on the same training rows and reports validation MAE, RMSE and R².

@@ -543,12 +543,21 @@ figure svg {
   display: flex;
   gap: 6px;
 }
-@media (min-width: 741px) and (max-width: 1180px) {
+@media (min-width: 741px) and (max-width: 1350px) {
   .toolbar {
     flex-wrap: wrap;
   }
   .toolbar .station-links {
     order: 1;
     width: 100%;
+  }
+}
+@media (max-width: 740px) {
+  .toolbar .station-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .toolbar .station-links button {
+    font-size: 13px;
   }
 }

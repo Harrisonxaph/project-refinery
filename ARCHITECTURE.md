@@ -24,3 +24,8 @@ transform.py calls src/transform/operations.py. Compare NumPy and Pandas output 
 SQL Lab loads the single-thread DuckDB WebAssembly bundle from Vite assets. A dedicated worker serves only the mounted lesson. Each query uses a new connection with temporary tables populated from internal fixtures. The connection closes in a finally block. React ignores obsolete results after a query change. Browser history sql1 stores the query index and live results. Bump this key before reordering fixtures. Export includes actual rows, reference rows, SQL and inputs.
 
 The production worker caches core assets first and treats the larger wasm binary separately. A failed binary write does not invalidate core assets. Cache misses retry the network and attempt to store the response. The client explicitly fetches the module before instantiation so missing network access reaches the retry UI. SQL Lab does not execute external files or arbitrary SQL.
+
+## M6 · Feature pairing
+features.py creates four traces from src/features/engineering.py and 24 numeric probes. JavaScript derives a live row preview from the existing training fixture. The selected group is switched off and on for a paired lookup with the other group fixed. The chosen trial determines which column is active. The separate practice clock cannot affect scoring.
+
+The features1 storage key holds the two Boolean choices, comparison group and training index. Change the key before reordering training data. Exports include the seed, departure inputs, candidate values and both recorded results. Changing a displayed ID never refits the model.
