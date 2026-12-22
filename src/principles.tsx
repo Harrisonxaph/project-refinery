@@ -74,6 +74,12 @@ export const guides: Record<number, string[]> = {
     "Start with one comparison. Repeat it ten times and count how often the new input helps.",
     "A baseline is the starting version. A paired experiment gives both versions the same examples. A seed is a number that lets us recreate the same fictional data.",
   ],
+  15: [
+    "What can we honestly claim about a model?",
+    "We need examples that played no part in choosing the model. They show how it handles new cases.",
+    "Compare the two average misses. Did the model change, or did the deliveries change?",
+    "Validation helps choose a model. The final test checks the chosen model once. Freezing means keeping the rules and learned numbers fixed.",
+  ],
   14: [
     "Can I decide which examples belong in training?",
     "Your Python decides what a model gets to learn. Losing a valid zero can hide an important pattern.",

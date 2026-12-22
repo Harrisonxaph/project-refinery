@@ -24,10 +24,11 @@ export function readEvidence(raw: string): Evidence[] {
     !a.every(
       (v) =>
         v &&
-        [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16].includes(
+        [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].includes(
           v.station,
         ) &&
         (v.station < 14 ||
+          v.station === 17 ||
           (["1", "2"].includes(v.fault) &&
             v.mode === (v.station === 14 ? "Guided" : "Independent") &&
             typeof v.answer === "string" &&

@@ -488,7 +488,7 @@ export default function Quality({ assess }: { assess: (e: Evidence) => void }) {
                 Sampling without replacement avoids repeated IDs. Reweighting
                 could retain all rows but would answer a different question. The
                 fixed draws give repeatable comparisons, not uncertainty
-                estimates. The final test set stays sealed.
+                estimates. The final test set stays outside this experiment.
               </p>
               <p>
                 The sandbox uses JavaScript sets and timing metadata. Its Python

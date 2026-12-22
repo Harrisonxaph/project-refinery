@@ -52,3 +52,6 @@ Ask which check fails, locate the affected reading and explain the outcome befor
 First see how a missing weight differs from a valid number. Then decide whether zero has meaning in a new problem. Preserve same-day returns in loan data. In sensor data, preserve zero and skip repeated valid reports so one source has no extra influence. Explain why a missing first report should leave room for a valid reading.
 
 The Academy is an assessment area. Guided practice offers a hint followed by line-by-line Python. Independent tasks provide the contract, input and editor without solutions. All require a prediction and a fault diagnosis before execution. Review feedback, repair the code and deliberately choose the next task.
+
+## M13 · What can we honestly claim?
+Explain why examples used to choose a model cannot independently assess that choice. Compare groups while keeping the fitted model fixed. Practise changing a single miss on two illustrative deliveries. Ask learners to write an evidence-based claim that includes the group size, unit and one limitation. A revised candidate needs fresh evaluation data.

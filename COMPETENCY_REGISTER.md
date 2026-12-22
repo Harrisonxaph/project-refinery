@@ -41,3 +41,5 @@ Station 13 records recognition of drift separately from the practice mode. Rebui
 |16 Solar output|Independent|Transfer to a new domain with a first-valid-per-ID rule|
 
 Each entry retains the count prediction, selected diagnosis (fault), submitted code (answer), execution pass (correct), mode and date. Diagnosis and prediction are marked separately from code. Successful execution requires passing the sample and five additional batches without changing the final input. Retries append evidence. A correct choice alone cannot demonstrate debugging. Independent means no in-task assistance was provided. Authorship and prior exposure cannot be verified. No global mastery level is conferred. Learning import replaces history after validation and never executes source.
+
+Station 17 assesses recognition of independent evaluation using a prediction-first choice. The written claim is unassessed. No learner qualification or release approval follows from viewing the model report.

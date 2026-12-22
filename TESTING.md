@@ -50,3 +50,8 @@ Run `python monitoring.py` to compare regenerated results with the fixture. Rese
 
 ## M12 Academy
 Run `python tests/academy_browser.py` against the local production preview. It runs the annotated parcel example offline, rejects a hard-coded sample and input mutation, retries with correct loan and sensor functions, cancels a loop, checks syntax feedback and automatic timeout, verifies indentation, checks seven widths and runs axe at three widths. Export, clear and restore learning records to check independent outcomes. Vitest checks the expected batches, assistance labels and retry import. Physical touch keyboards, WebKit and assistive technology require separate testing.
+
+## M13 release checks
+Use the normal production build and preview at localhost port 4173. Run `python tests/final_browser.py` for report, export, practice, challenge and offline repair. Run `python tests/webkit.py` with Playwright WebKit installed. WEBKIT may specify the local executable. It serves dist on loopback and stops the server before the offline reload. Run `python tests/upgrade.py /path/to/m12/dist` with a separately built copy of revision 46f029b and this release's dist. The test changes which directory the same local origin serves and waits for worker installation and activation.
+
+Unittest discovery checks candidate selection, aggregate schema, refusal before accessing the split, overlapping partitions and a toy calculation. Never regenerate the final score. See RELEASE.md for hardware and approval requirements.
