@@ -15,3 +15,6 @@ Use the known injection log to isolate repair choice from detection quality. The
 Use the small fixture for legible vector plots and inexpensive browser calculations. Fit population standard deviation with ddof=0. Use a divisor of one when spread is zero. Apply without clipping out-of-range values. Vehicle columns follow sorted training names. All-zero unknowns keep a stable width but give the model no learned effect for a new category. Both indicators are included to show the full encoding. With an intercept they are redundant, so individual coefficients cannot be uniquely interpreted.
 
 Keep the regression and validation sample fixed. Affine rescaling with an intercept should leave predictions approximately unchanged. Encoding adds information and may change errors in either direction. Isolate the chosen variable in the comparison table.
+
+## M5
+Use predefined SQL with visible text and adjustable parameters. Keeping the partition predicate fixed prevents accidental cross-partition joins. Execute on-device with one WebAssembly worker. Accept the larger offline cache footprint for real SQL execution. Generate Pandas references separately and check them with native DuckDB. Filter null keys from the right before Pandas merge to reproduce SQL equality without losing unmatched left rows.

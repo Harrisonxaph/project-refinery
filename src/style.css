@@ -529,6 +529,8 @@ figure svg {
     gap: 6px;
   }
   .toolbar .station-links button {
+    padding-inline: 3px;
+    font-size: 12px;
     flex: 1;
     order: 0;
     width: auto;
@@ -541,7 +543,7 @@ figure svg {
   display: flex;
   gap: 6px;
 }
-@media (min-width: 741px) and (max-width: 1050px) {
+@media (min-width: 741px) and (max-width: 1180px) {
   .toolbar {
     flex-wrap: wrap;
   }

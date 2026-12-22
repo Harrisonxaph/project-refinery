@@ -19,3 +19,8 @@ cleaning.py imports src/cleaning/repair.py for injection and repair, and generat
 
 ## M4 · Transformation replay
 transform.py calls src/transform/operations.py. Compare NumPy and Pandas output to Polars expressions with identical fitted state before writing reference.json. The live browser vector in vector.ts learns from the training prefix and applies one state to all records. Scores use the recorded Scikit-learn runs. The lazy station is included in offline precaching. vectors1 stores scale, encoding, practice switch and selected row index. Migrate the key before changing fixture order. Export includes IDs, scale parameters, flags, selected result and matched comparisons.
+
+## M5 · Embedded database
+SQL Lab loads the single-thread DuckDB WebAssembly bundle from Vite assets. A dedicated worker serves only the mounted lesson. Each query uses a new connection with temporary tables populated from internal fixtures. The connection closes in a finally block. React ignores obsolete results after a query change. Browser history sql1 stores the query index and live results. Bump this key before reordering fixtures. Export includes actual rows, reference rows, SQL and inputs.
+
+The production worker caches core assets first and treats the larger wasm binary separately. A failed binary write does not invalidate core assets. Cache misses retry the network and attempt to store the response. The client explicitly fetches the module before instantiation so missing network access reaches the retry UI. SQL Lab does not execute external files or arbitrary SQL.

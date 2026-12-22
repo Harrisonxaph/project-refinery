@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "data": "python generate.py",
     "cleaning": "python cleaning.py",
-    "transform": "python transform.py"
+    "transform": "python transform.py",
+    "sql": "python sql_lab.py"
   },
   "repository": {
     "type": "git",
@@ -22,6 +23,7 @@
   },
   "homepage": "https://github.com/Harrisonxaph/project-refinery#readme",
   "dependencies": {
+    "@duckdb/duckdb-wasm": "^1.30.0",
     "papaparse": "^5.7.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

@@ -18,3 +18,6 @@ Inspect one affected distance. Explain the difference between marking an observa
 
 ## M4 lesson
 Follow a delivery through a vector operation and explain the fitted offset and width. Predict how a 60 km delivery transforms when the training maximum is 50. Inspect the Bike fallback and explain the risks of relearning categories on validation. Compare scales with encoding fixed. Repeat with vehicle indicators as the sole variable. Repair a zero-divisor implementation independently and test on unfamiliar values.
+
+## M5 exercise
+Observe a delivery and its route. Predict how many results a second R001 match creates. Compare row counts with distinct delivery IDs and explain how a repeated example changes training weight. Restore the unique lookup. Contrast inner and left joins for a missing key. Independently write a grouped ID-count query to diagnose repeated occurrences.

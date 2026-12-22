@@ -45,3 +45,13 @@ The trace log stores one-based affected occurrence positions, IDs and source and
 Use the seed 42 small fixture. Fit only on 140 clean training deliveries. Replay on 40 validation deliveries. The last 20 are excluded from fitting, display and scoring. A separate hypothetical 60 km Bike probe inherits other inputs from one validation example for conversion checks only. Constant practice sets every distance to 8 km and suppresses scoring.
 
 The reference carries ordered IDs, kilometres and vehicle names. Each scale has two trials. The unencoded trial stores the expected distance vector. The encoded trial adds the expected binary matrix under flags. Both carry a training offset, width, ordered vocabulary, maximum Pandas/Polars difference and validation metrics. Model inputs are kg, traffic, stops, transformed km and optionally Truck and Van indicators.
+
+## M5 · Route lookup fixture
+Use the first 12 training deliveries from split(200) at seed 42. Each of R001, R002 and R003 has four deliveries. The fictional lookup maps them to North, West and South. Distance thresholds of 0, 20 and 35 km are inclusive. The source partition is always train. Filter and Group use clean rows only. Join has left and inner modes and four isolated fixtures.
+
+- Clean has unique non-null lookup keys.
+- Duplicate key adds a second R001 entry for East.
+- Null keys removes the route value from PX-1001 and adds a null lookup key for East. SQL equality leaves these unmatched.
+- Other partition adds a synthetic R001 validation lookup labelled Blocked. The composite join condition excludes it. No real validation observations or test data enter this lesson.
+
+Every query has deterministic ordering. The exercise measures membership, multiplicity and aggregation rather than fitting a model.

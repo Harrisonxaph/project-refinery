@@ -1,0 +1,1875 @@
+{
+ "fixtures": [
+  {
+   "fault": "Clean",
+   "deliveries": [
+    {
+     "id": "PX-1001",
+     "km": 32.7,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1002",
+     "km": 6.2,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1003",
+     "km": 28.9,
+     "route": "R001",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1004",
+     "km": 2.3,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1005",
+     "km": 12.3,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1006",
+     "km": 40.7,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1007",
+     "km": 41.8,
+     "route": "R002",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1008",
+     "km": 15.9,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1009",
+     "km": 32.5,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1010",
+     "km": 37.0,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1011",
+     "km": 42.5,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1012",
+     "km": 29.2,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    }
+   ],
+   "routes": [
+    {
+     "route": "R001",
+     "zone": "North",
+     "part": "train"
+    },
+    {
+     "route": "R002",
+     "zone": "West",
+     "part": "train"
+    },
+    {
+     "route": "R003",
+     "zone": "South",
+     "part": "train"
+    }
+   ]
+  },
+  {
+   "fault": "Duplicate key",
+   "deliveries": [
+    {
+     "id": "PX-1001",
+     "km": 32.7,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1002",
+     "km": 6.2,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1003",
+     "km": 28.9,
+     "route": "R001",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1004",
+     "km": 2.3,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1005",
+     "km": 12.3,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1006",
+     "km": 40.7,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1007",
+     "km": 41.8,
+     "route": "R002",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1008",
+     "km": 15.9,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1009",
+     "km": 32.5,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1010",
+     "km": 37.0,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1011",
+     "km": 42.5,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1012",
+     "km": 29.2,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    }
+   ],
+   "routes": [
+    {
+     "route": "R001",
+     "zone": "North",
+     "part": "train"
+    },
+    {
+     "route": "R002",
+     "zone": "West",
+     "part": "train"
+    },
+    {
+     "route": "R003",
+     "zone": "South",
+     "part": "train"
+    },
+    {
+     "route": "R001",
+     "zone": "East",
+     "part": "train"
+    }
+   ]
+  },
+  {
+   "fault": "Null keys",
+   "deliveries": [
+    {
+     "id": "PX-1001",
+     "km": 32.7,
+     "route": null,
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1002",
+     "km": 6.2,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1003",
+     "km": 28.9,
+     "route": "R001",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1004",
+     "km": 2.3,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1005",
+     "km": 12.3,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1006",
+     "km": 40.7,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1007",
+     "km": 41.8,
+     "route": "R002",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1008",
+     "km": 15.9,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1009",
+     "km": 32.5,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1010",
+     "km": 37.0,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1011",
+     "km": 42.5,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1012",
+     "km": 29.2,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    }
+   ],
+   "routes": [
+    {
+     "route": "R001",
+     "zone": "North",
+     "part": "train"
+    },
+    {
+     "route": "R002",
+     "zone": "West",
+     "part": "train"
+    },
+    {
+     "route": "R003",
+     "zone": "South",
+     "part": "train"
+    },
+    {
+     "route": null,
+     "zone": "East",
+     "part": "train"
+    }
+   ]
+  },
+  {
+   "fault": "Other partition",
+   "deliveries": [
+    {
+     "id": "PX-1001",
+     "km": 32.7,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1002",
+     "km": 6.2,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1003",
+     "km": 28.9,
+     "route": "R001",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1004",
+     "km": 2.3,
+     "route": "R001",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1005",
+     "km": 12.3,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1006",
+     "km": 40.7,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1007",
+     "km": 41.8,
+     "route": "R002",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1008",
+     "km": 15.9,
+     "route": "R002",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1009",
+     "km": 32.5,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    },
+    {
+     "id": "PX-1010",
+     "km": 37.0,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1011",
+     "km": 42.5,
+     "route": "R003",
+     "vehicle": "Truck",
+     "part": "train"
+    },
+    {
+     "id": "PX-1012",
+     "km": 29.2,
+     "route": "R003",
+     "vehicle": "Van",
+     "part": "train"
+    }
+   ],
+   "routes": [
+    {
+     "route": "R001",
+     "zone": "North",
+     "part": "train"
+    },
+    {
+     "route": "R002",
+     "zone": "West",
+     "part": "train"
+    },
+    {
+     "route": "R003",
+     "zone": "South",
+     "part": "train"
+    },
+    {
+     "route": "R001",
+     "zone": "Blocked",
+     "part": "validation"
+    }
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "task": "Filter",
+   "minimum": 0,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.km, d.vehicle\nFROM deliveries AS d\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "km": 32.7,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1002",
+     "km": 6.2,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1003",
+     "km": 28.9,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1004",
+     "km": 2.3,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1005",
+     "km": 12.3,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1006",
+     "km": 40.7,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1007",
+     "km": 41.8,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1008",
+     "km": 15.9,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1009",
+     "km": 32.5,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1010",
+     "km": 37.0,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1011",
+     "km": 42.5,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1012",
+     "km": 29.2,
+     "vehicle": "Van"
+    }
+   ]
+  },
+  {
+   "task": "Filter",
+   "minimum": 20,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.km, d.vehicle\nFROM deliveries AS d\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "km": 32.7,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1003",
+     "km": 28.9,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1006",
+     "km": 40.7,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1007",
+     "km": 41.8,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1009",
+     "km": 32.5,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1010",
+     "km": 37.0,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1011",
+     "km": 42.5,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1012",
+     "km": 29.2,
+     "vehicle": "Van"
+    }
+   ]
+  },
+  {
+   "task": "Filter",
+   "minimum": 35,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.km, d.vehicle\nFROM deliveries AS d\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "km": 40.7,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1007",
+     "km": 41.8,
+     "vehicle": "Van"
+    },
+    {
+     "id": "PX-1010",
+     "km": 37.0,
+     "vehicle": "Truck"
+    },
+    {
+     "id": "PX-1011",
+     "km": 42.5,
+     "vehicle": "Truck"
+    }
+   ]
+  },
+  {
+   "task": "Group",
+   "minimum": 0,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.vehicle, COUNT(*)::INTEGER AS parcels,\n       AVG(d.km) AS mean_km\nFROM deliveries AS d\nWHERE d.part = 'train'\n  AND d.km >= 0\nGROUP BY d.vehicle\nORDER BY d.vehicle;",
+   "expected": [
+    {
+     "vehicle": "Truck",
+     "parcels": 6,
+     "mean_km": 29.55
+    },
+    {
+     "vehicle": "Van",
+     "parcels": 6,
+     "mean_km": 24.1166666666667
+    }
+   ]
+  },
+  {
+   "task": "Group",
+   "minimum": 20,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.vehicle, COUNT(*)::INTEGER AS parcels,\n       AVG(d.km) AS mean_km\nFROM deliveries AS d\nWHERE d.part = 'train'\n  AND d.km >= 20\nGROUP BY d.vehicle\nORDER BY d.vehicle;",
+   "expected": [
+    {
+     "vehicle": "Truck",
+     "parcels": 4,
+     "mean_km": 37.275
+    },
+    {
+     "vehicle": "Van",
+     "parcels": 4,
+     "mean_km": 34.05
+    }
+   ]
+  },
+  {
+   "task": "Group",
+   "minimum": 35,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.vehicle, COUNT(*)::INTEGER AS parcels,\n       AVG(d.km) AS mean_km\nFROM deliveries AS d\nWHERE d.part = 'train'\n  AND d.km >= 35\nGROUP BY d.vehicle\nORDER BY d.vehicle;",
+   "expected": [
+    {
+     "vehicle": "Truck",
+     "parcels": 3,
+     "mean_km": 40.0666666666667
+    },
+    {
+     "vehicle": "Van",
+     "parcels": 1,
+     "mean_km": 41.8
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "inner",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "inner",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "left",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "inner",
+   "fault": "Clean",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "left",
+   "fault": "Duplicate key",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "inner",
+   "fault": "Duplicate key",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "left",
+   "fault": "Duplicate key",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "inner",
+   "fault": "Duplicate key",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "East"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "left",
+   "fault": "Duplicate key",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "inner",
+   "fault": "Duplicate key",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "left",
+   "fault": "Null keys",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": null,
+     "zone": null
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "inner",
+   "fault": "Null keys",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "left",
+   "fault": "Null keys",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": null,
+     "zone": null
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "inner",
+   "fault": "Null keys",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "left",
+   "fault": "Null keys",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "inner",
+   "fault": "Null keys",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "left",
+   "fault": "Other partition",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 0,
+   "join": "inner",
+   "fault": "Other partition",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 0\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1002",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1004",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1005",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1008",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "left",
+   "fault": "Other partition",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 20,
+   "join": "inner",
+   "fault": "Other partition",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 20\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1001",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1003",
+     "route": "R001",
+     "zone": "North"
+    },
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1009",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1012",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "left",
+   "fault": "Other partition",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nLEFT JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  },
+  {
+   "task": "Join",
+   "minimum": 35,
+   "join": "inner",
+   "fault": "Other partition",
+   "sql": "SELECT d.id, d.route, r.zone\nFROM deliveries AS d\nINNER JOIN routes AS r\n  ON d.route = r.route\n AND d.part = r.part\nWHERE d.part = 'train'\n  AND d.km >= 35\nORDER BY d.id, r.zone;",
+   "expected": [
+    {
+     "id": "PX-1006",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1007",
+     "route": "R002",
+     "zone": "West"
+    },
+    {
+     "id": "PX-1010",
+     "route": "R003",
+     "zone": "South"
+    },
+    {
+     "id": "PX-1011",
+     "route": "R003",
+     "zone": "South"
+    }
+   ]
+  }
+ ]
+}

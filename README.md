@@ -28,3 +28,10 @@ The station uses Python traces from the 2,000-delivery synthetic benchmark. Run 
 Open Transformations on the Factory toolbar. Trace one delivery through standardisation, min–max scaling and vehicle indicators. Use Compare to keep one choice fixed. Try the unseen bike, then a constant column. Save trials for offline replay or export.
 
 Install updated requirements before running `npm run transform`. Polars is only needed for Python generation and verification. [Phone](evidence/transform-390.png) · [Tablet](evidence/transform-820.png) · [Desktop](evidence/transform-1440.png)
+
+## M5 · SQL Lab
+Open SQL Lab on the Factory toolbar. Filter by distance, group deliveries by vehicle and join routes to zones. Compare live local DuckDB rows with a recorded Pandas result. Try Duplicate key, Null keys and Other partition, then restore Clean. Save queries for replay or export.
+
+Run `npm ci` and reinstall requirements before regeneration with `npm run sql`. Production caching includes an approximately 38 MB uncompressed WebAssembly module. Allow the first online load to finish before disconnecting. No remote database or API key is required.
+
+[Phone](evidence/sql-390.png) · [Tablet](evidence/sql-820.png) · [Desktop](evidence/sql-1440.png)
