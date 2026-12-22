@@ -1,4 +1,6 @@
 import { lazy, Suspense } from "react";
+import { Guide, FirstModel, guides } from "./principles";
+const Chamber = lazy(() => import("./experiments/Chamber"));
 const Training = lazy(() => import("./training/Training"));
 const Quality = lazy(() => import("./quality/Quality"));
 const Workshop = lazy(() => import("./features/Workshop"));
@@ -98,9 +100,9 @@ function App() {
     current = set.traces[Number(enabled)];
   const labels = [
     fmt(rows.length) + " rows",
-    enabled ? fmt(rows.length - count) + " removed" : "Bypassed",
+    enabled ? fmt(rows.length - count) + " removed" : "Copies kept",
     fmt(count) + " rows",
-    current.MAE.toFixed(3) + " min MAE",
+    current.MAE.toFixed(3) + " min avg. miss",
   ];
   const q = questions[stage];
   function reset(d = 0) {
@@ -170,14 +172,18 @@ function App() {
   const compare = (
     <div className="compare">
       <small>Validation · {set.validation} unseen rows</small>
-      <h3>Model results</h3>
+      <h3>How close were the guesses?</h3>
+      <p>
+        MAE is the average miss in minutes. A guess of 30 minutes for a
+        35-minute job misses by 5. Smaller is better.
+      </p>
       <p>Recorded Python · Scikit-learn</p>
       <table>
         <thead>
           <tr>
             <th>Metric</th>
-            <th>Bypass</th>
-            <th>Clean</th>
+            <th>Keep copies</th>
+            <th>Remove</th>
           </tr>
         </thead>
         <tbody>
@@ -259,7 +265,7 @@ function App() {
               ? `Rows #${original + 1} and #${set.train.length + copy + 1} share an ID. ${row.kept ? "This row passes through." : "This copy stops here."}`
               : "One occurrence. This row passes through.",
             row.kept
-              ? "This occurrence contributes one squared error to fitting. Inputs are km, kg, traffic and stops. The target is minutes."
+              ? "The model uses this row to learn from its mistake. It sees distance, weight, traffic and stops, then checks its guess against the recorded minutes."
               : "Removed upstream. This occurrence has no influence.",
             "Training rows never enter validation. Only the fitted model travels here.",
           ][stage]
@@ -345,7 +351,10 @@ function App() {
       )}
       {!prediction ? (
         <>
-          <p>After removing copies, what will happen to validation MAE?</p>
+          <p>
+            After removing copies, what will happen to the average miss on new
+            deliveries (validation MAE)?
+          </p>
           {["Rise", "Fall", "Stay identical"].map((a) => (
             <button
               key={a}
@@ -470,6 +479,7 @@ function App() {
             <Suspense fallback={<p>Opening Explorer…</p>}>
               <button onClick={() => go(0)}>← Factory</button>
               <h1>Dataset Explorer</h1>
+              <Guide id={4} />
               <Explorer
                 assess={(e) => {
                   const next = [...records, e];
@@ -488,6 +498,7 @@ function App() {
           <article>
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
+            {page >= 8 && <Guide id={page - 3} />}
             {page >= 8 && page <= 13 ? (
               <Suspense fallback={<p>Opening station…</p>}>
                 <LessonStation
@@ -504,9 +515,21 @@ function App() {
               </Suspense>
             ) : page === 2 ? (
               <>
-                <p>
-                  Local snapshots · full comparison workspace planned for M9
-                </p>
+                <Guide id={11} />
+                <Suspense fallback={<p>Loading comparisons…</p>}>
+                  <Chamber
+                    assess={(e) => {
+                      const next = [...records, e];
+                      record(next);
+                      persist(
+                        "learning1",
+                        next,
+                        "Answer recorded · Learning Progress",
+                      );
+                    }}
+                  />
+                </Suspense>
+                <h2>Saved Factory experiments</h2>
                 <button onClick={() => download("experiments", runs)}>
                   Export results
                 </button>
@@ -528,6 +551,40 @@ function App() {
                   </section>
                 ))}
               </>
+            ) : page === 6 ? (
+              <>
+                <h2>AI principles in plain English</h2>
+                <FirstModel />
+                <p>
+                  Choose any question. You can explore each example without
+                  doing the maths first.
+                </p>
+                {Object.entries(guides).map(([key, lesson]) => {
+                  const i = Number(key);
+                  const target = i < 4 ? 0 : i === 4 ? 1 : i === 11 ? 2 : i + 3;
+                  return (
+                    <details key={key}>
+                      <summary>{lesson[0]}</summary>
+                      <p>{lesson[1]}</p>
+                      <p>{lesson[3]}</p>
+                      <button
+                        onClick={() => {
+                          if (i < 4) {
+                            select(i);
+                            expand(true);
+                            open(0);
+                          }
+                          if (target === 1) visit(true);
+                          go(target);
+                          say("");
+                        }}
+                      >
+                        Explore {i < 4 ? names[i] : pages[target]} →
+                      </button>
+                    </details>
+                  );
+                })}
+              </>
             ) : page === 5 ? (
               <>
                 <p>
@@ -543,6 +600,7 @@ function App() {
                   "Feature engineering",
                   "Sampling bias",
                   "Model generalisation",
+                  "Fair comparisons",
                 ].map((n, i) => {
                   const attempts = records.filter((r) => r.station === i);
                   return (
@@ -594,62 +652,21 @@ function App() {
           </article>
         ) : (
           <>
+            <div className="factory-intro">
+              <small>AI foundations · first lesson</small>
+              <h1>How does AI learn from examples?</h1>
+              <p>
+                A model is a rule for making a guess. Here it learns from past
+                deliveries to predict how many minutes a new one will take.
+              </p>
+              <FirstModel />
+            </div>
             <div className="toolbar">
               <div>
                 <small>Factory floor　 /　 01</small>
-                <h1>Parcel delivery</h1>
+                <h2>Parcel delivery</h2>
               </div>
               <span className="spacer" />
-              <div className="station-links">
-                <button
-                  onClick={() => {
-                    say("");
-                    go(8);
-                  }}
-                >
-                  Cleaning station →
-                </button>
-                <button
-                  onClick={() => {
-                    say("");
-                    go(9);
-                  }}
-                >
-                  Transformations →
-                </button>
-                <button
-                  onClick={() => {
-                    say("");
-                    go(10);
-                  }}
-                >
-                  SQL Lab →
-                </button>
-                <button
-                  onClick={() => {
-                    say("");
-                    go(11);
-                  }}
-                >
-                  Features →
-                </button>
-                <button
-                  onClick={() => {
-                    say("");
-                    go(12);
-                  }}
-                >
-                  Quality →
-                </button>
-                <button
-                  onClick={() => {
-                    say("");
-                    go(13);
-                  }}
-                >
-                  Training →
-                </button>
-              </div>
               <select
                 aria-label="Dataset"
                 value={dataset}
@@ -709,6 +726,64 @@ function App() {
                 {!blocked && control}
               </div>
             </div>
+            <div className="station-links lessons">
+              <button
+                onClick={() => {
+                  say("");
+                  go(8);
+                }}
+              >
+                Cleaning station →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(9);
+                }}
+              >
+                Transformations →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(10);
+                }}
+              >
+                SQL Lab →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(11);
+                }}
+              >
+                Features →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(12);
+                }}
+              >
+                Quality →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(13);
+                }}
+              >
+                Training →
+              </button>
+              <button
+                onClick={() => {
+                  say("");
+                  go(2);
+                }}
+              >
+                Experiments →
+              </button>
+            </div>
             <article>
               <div className="line">
                 <h2>
@@ -725,6 +800,7 @@ function App() {
                 {expanded ? "− Collapse" : "+ Expand"} inspector
               </button>
               <div className={expanded ? "" : "folded"}>
+                <Guide id={stage} />
                 <div className="tabs">
                   {tabs.map((t, i) => (
                     <button

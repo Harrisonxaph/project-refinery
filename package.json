@@ -14,7 +14,8 @@
     "features": "python features.py",
     "quality": "python quality.py",
     "training": "python training.py",
-    "timing": "python training.py --timing"
+    "timing": "python training.py --timing",
+    "experiments": "python experiments.py"
   },
   "repository": {
     "type": "git",

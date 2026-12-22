@@ -25,3 +25,5 @@ Station 8 records recognition of the interaction effect on this fixed sample. A 
 Station 9 tracks sampling bias recognition. A correct direction on the fixed sample can earn recognition only. Interacting with leakage switches does not award independent diagnosis or implementation.
 
 Station 10 tracks recognition of a training and validation gap. A correct directional answer does not establish independent model selection, fitting or evaluation.
+
+Station 11 records recognition that a single favourable comparison cannot establish a universal result. The opening miniature model, terminology panels and Reference Library award no credit. Independent design and implementation remain unassessed.

@@ -29,3 +29,8 @@ Keep sample sizes equal across conditions. Change only training composition for 
 Use a mean reference, ordinary least squares and three depths of the same regression tree. These support inspecting individual predictions without an expensive live training loop. Depths were chosen after exploring validation behaviour to illustrate underfitting and overfitting. This is exploratory evidence. No final test score is reported.
 
 Separate the deterministic trace from runtime observations. Profile eleven calls to fit per configuration, each with a new estimator, and record the median elapsed milliseconds. Exclude preparation, prediction, scoring and browser rendering. Treat timing as machine-specific context, especially for sub-millisecond fits.
+
+## Beginner revision and M9
+Keep the first example small enough to perform mentally. Explicitly label the illustrative calculation separately from the real regression model. Keep the first decision about examples and predictions, with domain formulas optional. Put lesson links below the factory and use the question map as a second entry point.
+
+Choose paired comparisons to isolate one change per trial. Small repeated synthetic datasets make sampling variation visible. The original and modified versions always share their validation batch. Show individual scores and direction counts before introducing a spread statistic. A one-run spread is undefined. Never silently substitute a new protocol when importing results.

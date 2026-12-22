@@ -1,6 +1,25 @@
 # Acceptance gates
 Each station inherits the seven views, reproducible paired run, provenance, beginner Python explanation, accessibility and offline checks in AGENTS.md. Future gates describe planned work.
 
+## Beginner learning path
+Each milestone starts with an AI question that can be explored before learning the library names or formulas. Parcel delivery is the example domain. No domain science is required. The learner chooses when to open deeper explanations or move on.
+
+|Milestone|Question the learner should be able to answer|
+|---|---|
+|M0–M1|How does a model learn from examples, and what happens if it sees a copy?|
+|M2|How could reading one value incorrectly change the examples?|
+|M3|What information do we lose when we remove or fill a missing value?|
+|M4|How do we give a model numbers it can use consistently?|
+|M5|Can combining two tables accidentally give some examples more influence?|
+|M6|Which clues will we really have when we make a prediction?|
+|M7|Whose errors are hidden by an average, and could the model have seen the answer?|
+|M8|Why can a model that remembers training examples fail on new ones?|
+|M9|How do we know a change helped rather than getting lucky?|
+|M10|Can we store and load examples faster without changing what they mean?|
+|M11|Can someone repeat our result and tell when it stops working?|
+|M12|Can I choose, explain and implement a solution for a new problem?|
+|M13|How can I make an honest final claim about performance?|
+
 ## M0 · Foundation
 - Fresh install builds static assets and can regenerate seeded fixtures without credentials.
 - Document contracts, integrity, technology, pedagogy, decisions, verification and progress. Connect eight destinations with explicit planned states.

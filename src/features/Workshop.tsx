@@ -287,11 +287,16 @@ export default function Workshop({
                         Hour · {plan.cycle ? "included" : "preview"}
                       </small>
                       <strong>{String(row.hour).padStart(2, "0")}:00</strong>
-                      <div>sin　{fmt(v.hour_sin)}</div>
-                      <div>cos　{fmt(v.hour_cos)}</div>
-                      <small>Unitless pair</small>
+                      <div>Across {fmt(v.hour_sin)}</div>
+                      <div>Up {fmt(v.hour_cos)}</div>
+                      <small>Clock position</small>
                     </div>
                   </div>
+                  <p>
+                    Midnight sits next to 11 pm on a clock. Giving the model two
+                    numbers for the clock position keeps those hours close
+                    together.
+                  </p>
                   <div className="product">
                     <small>
                       Traffic exposure ·{" "}
@@ -410,10 +415,12 @@ export default function Workshop({
             </>
           ) : tab === 2 ? (
             <>
-              <h2>One day is one turn</h2>
+              <h2>Optional maths · one day is one turn</h2>
               <p>
-                Angle = hour × 2π ÷ 24 radians. At 06:00 this is π ÷ 2, giving
-                sine 1 and cosine 0. For hour {row.hour}, the pair is (
+                The two numbers are called sine (across) and cosine (up).
+                Radians measure turns. One full turn is 2π, about 6.28. Angle =
+                hour × 2π ÷ 24 radians. At 06:00 this is π ÷ 2, giving sine 1
+                and cosine 0. For hour {row.hour}, the pair is (
                 {fmt(v.hour_sin)}, {fmt(v.hour_cos)}).
               </p>
               <h2>Distance and traffic</h2>

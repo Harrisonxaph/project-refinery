@@ -1,0 +1,94 @@
+.principle,
+.first-model {
+  background: #111820;
+  border: 1px solid #32404c;
+  border-left: 3px solid var(--gold);
+  padding: 14px 18px;
+  border-radius: 9px;
+  margin: 14px 0;
+}
+.principle h2,
+.first-body h2 {
+  font-size: 19px;
+  margin: 5px 0;
+}
+.principle small,
+.principle b,
+.first-model summary {
+  color: var(--gold);
+}
+.principle p,
+.first-model p {
+  max-width: 88ch;
+  margin: 6px 0;
+  color: #d0dae4;
+}
+.principle details p,
+.first-body p {
+  margin: 12px 0;
+}
+.principle summary,
+.first-model summary {
+  background: none;
+  border: none;
+  padding: 11px 0;
+}
+.principle summary {
+  color: var(--mint);
+}
+.principle {
+  padding-bottom: 5px;
+}
+.first-model {
+  padding-block: 2px;
+}
+.first-body {
+  padding-bottom: 14px;
+}
+.example-strip {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.example-strip > div {
+  padding: 10px 14px;
+  background: #212d38;
+  border-radius: 8px;
+}
+.example-strip > div:last-child {
+  color: var(--mint);
+}
+.example-strip strong {
+  font-size: 17px;
+}
+.factory-intro {
+  margin-top: 20px;
+}
+.factory-intro p {
+  margin: 5px 0;
+  max-width: 85ch;
+  color: #c9d5de;
+}
+.factory-intro h1 {
+  font-size: clamp(22px, 3vw, 28px);
+}
+.factory-intro + .toolbar {
+  margin-top: 10px;
+}
+@media (max-width: 740px) {
+  .principle,
+  .first-model {
+    padding-inline: 12px;
+  }
+  .principle h2 {
+    font-size: 18px;
+  }
+}
+.station-links.lessons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(134px, 1fr));
+  margin-bottom: 16px;
+}
+.lessons button {
+  padding: 7px;
+}
