@@ -1,4 +1,5 @@
 import { lazy, Suspense } from "react";
+const Transform = lazy(() => import("./transform/Transform"));
 const Cleaning = lazy(() => import("./cleaning/Station"));
 const Explorer = lazy(() =>
   import("./intake/Explorer").then((m) => ({ default: m.Explorer })),
@@ -29,6 +30,7 @@ const pages = [
   "Reference Library",
   "Settings",
   "Cleaning station",
+  "Transformations",
 ];
 const metrics = ["MAE", "RMSE", "R2"] as const;
 const fmt = (n: number) => n.toLocaleString("en-US");
@@ -383,6 +385,7 @@ function App() {
     </>
   );
   const blocked = tab === 6 && !prediction;
+  const LessonStation = page === 9 ? Transform : Cleaning;
   return (
     <>
       <header>
@@ -466,9 +469,9 @@ function App() {
           <article>
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
-            {page === 8 ? (
+            {page === 8 || page === 9 ? (
               <Suspense fallback={<p>Opening station…</p>}>
-                <Cleaning
+                <LessonStation
                   assess={(e) => {
                     const next = [...records, e];
                     record(next);
@@ -512,7 +515,12 @@ function App() {
                   Automatically marked recognition only. Higher skills remain
                   unassessed.
                 </p>
-                {[...names, "File ingestion", "Cleaning"].map((n, i) => {
+                {[
+                  ...names,
+                  "File ingestion",
+                  "Cleaning",
+                  "Transformations",
+                ].map((n, i) => {
                   const attempts = records.filter((r) => r.station === i);
                   return (
                     <p key={n}>
@@ -569,14 +577,24 @@ function App() {
                 <h1>Parcel delivery</h1>
               </div>
               <span className="spacer" />
-              <button
-                onClick={() => {
-                  say("");
-                  go(8);
-                }}
-              >
-                Cleaning station →
-              </button>
+              <div className="station-links">
+                <button
+                  onClick={() => {
+                    say("");
+                    go(8);
+                  }}
+                >
+                  Cleaning station →
+                </button>
+                <button
+                  onClick={() => {
+                    say("");
+                    go(9);
+                  }}
+                >
+                  Transformations →
+                </button>
+              </div>
               <select
                 aria-label="Dataset"
                 value={dataset}

@@ -23,3 +23,8 @@ Open **Cleaning station** from Factory. Pick one fault, follow an affected ID fr
 The station uses Python traces from the 2,000-delivery synthetic benchmark. Run `npm run cleaning` after changing the generator or repair code. Local Explorer files stay separate.
 
 [Phone](evidence/cleaning-390.png) · [Tablet](evidence/cleaning-820.png) · [Desktop](evidence/cleaning-1440.png)
+
+## M4 · Transformations
+Open Transformations on the Factory toolbar. Trace one delivery through standardisation, min–max scaling and vehicle indicators. Use Compare to keep one choice fixed. Try the unseen bike, then a constant column. Save trials for offline replay or export.
+
+Install updated requirements before running `npm run transform`. Polars is only needed for Python generation and verification. [Phone](evidence/transform-390.png) · [Tablet](evidence/transform-820.png) · [Desktop](evidence/transform-1440.png)

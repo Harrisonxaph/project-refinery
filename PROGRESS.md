@@ -16,3 +16,8 @@ Production build, eight Vitest cases, five Python tests, Factory regression and 
 Built from merged PR #2. Six reproducible faults, 17 action combinations, 16 scored fits and one explicitly blocked missing-input fit. Seed 73 marks 70 training deliveries. Dropping missing rows gave validation MAE 5.54944 minutes and training median fill gave 5.58996 minutes. Clean MAE was 5.55003 minutes. These differences are sample-specific.
 
 Production build, 15 Vitest cases, seven Python tests and all three Chromium suites passed. Reviewed mobile, tablet and desktop evidence. Corrected heading order and a narrow Factory dataset selector. Axe found no violations on the tested Observe screens at 390, 820 and 1440 pixels. Physical iOS and VoiceOver remain untested. M4 is planned.
+
+## M4 · Numerical and Tabular Transformation
+Built from merged PR #3. Live vectors, standard and min–max scaling, training-only vehicle encoding, constant and unseen probes, paired validation comparisons and Python inspection are available from Factory. Scaling alone left validation MAE unchanged at five decimals. Adding vehicle indicators changed MAE from 6.25792 to 6.40461 minutes on this sample. Maximum Pandas vs Polars difference was 2.22 × 10⁻¹⁶.
+
+Build, 22 Vitest tests, nine Python tests and all four Chromium suites passed. Reviewed screenshots and separated the scale and encoding comparisons. Axe reported no violations on the tested initial transformation screens. Physical Apple hardware and VoiceOver remain unverified. M5 is planned.

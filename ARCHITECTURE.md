@@ -16,3 +16,6 @@ A request counter prevents stale reads from replacing a newer preview. Only expl
 
 ## M3 cleaning traces
 cleaning.py imports src/cleaning/repair.py for injection and repair, and generate.py for partitioning and scoring. A lazily loaded React station reads traces.json. The Python view splits actual source lines from inline teaching comments. The browser selects a trace, renders lineage and compares validation errors without fitting. Production precaching includes the station. Local cleaning1 stores method, fault and timestamp. Restoration resolves this version of the trace. Bump the key before changing the protocol. JSON export includes seeds, affected rows, scores and output values.
+
+## M4 · Transformation replay
+transform.py calls src/transform/operations.py. Compare NumPy and Pandas output to Polars expressions with identical fitted state before writing reference.json. The live browser vector in vector.ts learns from the training prefix and applies one state to all records. Scores use the recorded Scikit-learn runs. The lazy station is included in offline precaching. vectors1 stores scale, encoding, practice switch and selected row index. Migrate the key before changing fixture order. Export includes IDs, scale parameters, flags, selected result and matched comparisons.

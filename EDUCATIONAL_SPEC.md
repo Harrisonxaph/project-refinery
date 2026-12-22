@@ -15,3 +15,6 @@ Observe a quoted route and a zero-padded ID. Explain the differences between byt
 
 ## M3 lesson
 Inspect one affected distance. Explain the difference between marking an observation and replacing it. Predict the median strategy's row count in Challenge. Compare dropped and retained rows and interpret the measured MAE. Undo, investigate a different fault and select a justified repair. Implement a nonmutating median fill independently. The injection log is privileged synthetic evidence. Real repairs need independent checks.
+
+## M4 lesson
+Follow a delivery through a vector operation and explain the fitted offset and width. Predict how a 60 km delivery transforms when the training maximum is 50. Inspect the Bike fallback and explain the risks of relearning categories on validation. Compare scales with encoding fixed. Repeat with vehicle indicators as the sole variable. Repair a zero-divisor implementation independently and test on unfamiliar values.

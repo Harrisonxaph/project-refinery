@@ -1,0 +1,82 @@
+.vect-controls,
+.vect-stage {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.vect-controls {
+  background: #10161d;
+  border: 1px solid var(--edge);
+  padding: 14px;
+  border-radius: 9px;
+}
+.vectors .actions,
+.vectors details button {
+  margin-top: 8px;
+}
+.vect-controls [aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: #30271c;
+}
+.vect-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin: 22px 0;
+}
+.vect-grid > div {
+  min-width: 0;
+}
+.vectors h2 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+.vect-stage {
+  align-items: center;
+  margin: 18px 0 10px;
+  gap: 8px;
+}
+.vect-stage > div {
+  background: #0e151b;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 12px;
+  flex: 1;
+}
+.vect-stage strong {
+  font: 600 18px monospace;
+  margin-top: 6px;
+}
+.vect-stage > div:not(:first-child) strong {
+  color: var(--mint);
+}
+.distribution {
+  background: #10161d;
+  border-radius: 8px;
+  padding: 12px;
+  color: var(--muted);
+}
+.distribution text {
+  font: 14px monospace;
+  fill: #cad5dd;
+}
+.vect-grid .distribution svg {
+  width: 100%;
+}
+.vectors code {
+  word-break: break-word;
+}
+@media (max-width: 870px) {
+  .vect-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .vect-stage > div {
+    padding: 9px;
+  }
+  .vect-stage strong {
+    font-size: 15px;
+  }
+}
