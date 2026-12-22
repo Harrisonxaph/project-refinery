@@ -4,3 +4,6 @@
 - Use localStorage for small classroom sessions. Export before clearing browser data. IndexedDB becomes useful for larger histories. Avoid an external chart bundle for one SVG plot.
 - Standard-library unittest is available with Python and sufficient for fixture checks. Vitest covers browser logic and Python Playwright drives Chromium with axe-core. No hosted CI.
 - Fixed chronological and route blocks avoid related observations across splits. Ordinary least squares isolates weighting without hyperparameter tuning. Omitted weather and interactions leave realistic unexplained variance.
+
+## M2
+Use Papa Parse for quoted CSV with browser-native JSON and UTF-8 decoding. Explicit conversion protects identifiers. Compare against an independent Python standard-library parser. Restrict the exercise to 512 KiB and five fields to keep parsing synchronous and inspectable. Preview proposed partitions without fitting a model. Keep source files in memory for privacy. Do not reuse recorded Factory results for arbitrary uploads.

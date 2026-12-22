@@ -9,3 +9,20 @@ Minutes = 6 + km × (1 + traffic/100) + 0.2 × kg + 3 × stops + 7 if raining + 
 - Only use sizes divisible by 200. Use 200 or 2,000 in the UI. For performance checks call `generate.split(20000)`. The smaller source is a prefix, so compare paired runs only within size.
 - Chronological blocks 70/20/10 preserve routes. Append copies of training rows 1, 11, 21 and so on in separate working storage. Copy identity is its input row plus original ID. No other corruption in M1.
 - Traces store count, MAE and RMSE in minutes, R2 dimensionless and signed prediction errors in validation order rounded to 0.001 minutes for plotting only. Training uses km, kg, traffic and stops. No learned preprocessing. Validation and final rows stay outside the bundle. The synthetic generator is public, so isolation is procedural.
+
+## M2 · Explorer contract
+This separate teaching fixture uses generate.source(200, 73), every twentieth row, three-digit string IDs and one quoted comma in a route. The ten rows come from ten different days. src/intake/sample.csv and reference.json represent the same records.
+
+Use UTF-8 with optional BOM, up to 512 KiB. CSV has a unique header, comma separators and standard double-quote escaping. JSON is an array of objects with unique keys. Supply exactly these fields in any order.
+
+|Name|Requirement|
+|---|---|
+|id|Nonblank text, including leading zeros|
+|route|Nonblank text|
+|date|Real YYYY-MM-DD calendar date|
+|km|Positive finite decimal in kilometres|
+|minutes|Positive finite decimal in minutes|
+
+Use ordinary decimal notation for measurements. In JSON use numbers or decimal strings. The source File is immutable. Row provenance uses the one-based CSV record after the header or zero-based JSON array position. Quoted newlines do not create new records.
+
+Proposed boundaries are floor(0.7n) and floor(0.9n). Block commitment below ten records, on repeated IDs, nonchronological dates, shared routes or shared days across groups. Compare IDs and routes after trimming outer whitespace without changing stored values. These are candidate groups for teaching only. No test scores or model results are computed here.

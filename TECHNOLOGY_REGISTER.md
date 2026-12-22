@@ -18,3 +18,5 @@
 |Great Expectations|Data validation|Candidate|
 
 A later optional local Python runtime must be labelled live only after executing the operation. Never attribute browser counts to Pandas.
+
+M2 uses File.arrayBuffer, TextDecoder, Papa.parse and JSON.parse live in browser JavaScript. Python csv.reader, json.loads, datetime and re run in reference generation and tests. The Python view displays the actual parser from src/intake/read_delivery.py.

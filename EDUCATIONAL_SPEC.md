@@ -9,3 +9,6 @@ A learner should be able to explain why duplication changes weighting, inspect a
 6. Apply independently to a new list. Ask what would happen if one ID represented several legitimate events. Never infer implementation ability from selecting an answer.
 
 Each station must name the executor, function, input, output, formula, copy semantics and downstream consequence. Explain syntax and return values at the point of use. Guided prompts are optional. Independent mode removes hints. No timed gates, compulsory progression or mastery from animation.
+
+## M2 exercise
+Observe a quoted route and a zero-padded ID. Explain the differences between bytes, text, records and typed fields. Predict the result of converting the ID to a number. Run one practice fault, inspect the source and explain why import stopped. Repair by re-exporting a valid file. Independently implement a parser that preserves distinct IDs. Split eligibility and successful parsing are separate outcomes.
