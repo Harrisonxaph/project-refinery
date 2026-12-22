@@ -1,0 +1,20 @@
+# Technology register
+|Technology|Responsibility|M1 execution|
+|---|---|---|
+|JavaScript|Map lookup, Set membership, row fate, presentation|Live browser|
+|React / TypeScript / Vite|Interface, checked contracts, static build|React runs in browser|
+|SVG|Machines and signed error plot|Live rendering of recorded errors|
+|Python|Programming logic, random.Random, dataset generation|Offline generator|
+|Pandas|DataFrame, duplicated, loc, copy|Recorded benchmark|
+|Scikit-learn|LinearRegression.fit, predict and regression metrics|Recorded benchmark|
+|NumPy|Numerical operations, independent least squares check|Python tests and dependencies|
+|Polars|Efficient tabular processing|Planned|
+|SQL|Database query language|Planned|
+|DuckDB|Analytical database execution|Planned|
+|PyArrow|Columnar processing|Planned|
+|Parquet|Storage format|Planned|
+|Plotly|Interactive visualisation|Candidate|
+|MLflow|Experiment tracking|Optional future local integration|
+|Great Expectations|Data validation|Candidate|
+
+A later optional local Python runtime must be labelled live only after executing the operation. Never attribute browser counts to Pandas.

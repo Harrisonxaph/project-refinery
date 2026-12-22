@@ -1,0 +1,8 @@
+# Local verification
+1. Follow README setup, including the Python dependencies. Run `python -m unittest discover -s tests` for seeded replay, immutability, time/route/ID isolation, trace regeneration and numerical checks. Run `npm run data` and inspect any fixture diff.
+2. Run `npm test` for exact JavaScript flag, identity and count parity against Python fixtures, intake explanations and rejected learning records.
+3. Run `npm run build` then `npm run preview` on port 4173. From another terminal run `python tests/browser.py`. Set CHROMIUM to your installed Chromium executable if outside /usr/bin/chromium. The script writes screenshots to evidence. Review these before committing.
+4. Browser checks cover overflow and interaction at 375, 390, 430, 768, 820, 1024 and 1440 CSS pixels. Axe runs on initial Factory at 390, 820 and 1440. Test keyboard activation, copy tracking, prediction gating, reset, assessment, saved history, offline reload, learning export/import and rejection. Emulated widths do not certify Safari, touch or screen reader use.
+5. Before release verify on physical iPhone and iPad in both orientations with VoiceOver and increased text size. Confirm native row selection, switch announcements, chart alternatives, reduced motion, cache upgrades and storage eviction.
+
+Counts, flags, IDs and ordering require exact agreement. Browser scores come directly from Python. NumPy independently fits a design matrix including an intercept and checks all three stored metrics to nine decimal places. Signed plot errors allow 0.000501 minute absolute error due to rounding. No final test examples are scored.
