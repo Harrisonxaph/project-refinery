@@ -65,3 +65,9 @@ Open **Experiments**. Compare two versions on the same examples, then repeat wit
 Run `npm run experiments` to regenerate the recorded pairs. To recompute a downloaded recipe with Python, run `python experiments.py --verify refinery-comparison.json` from the repository with requirements installed.
 
 [Phone](evidence/chamber-390.png) · [Tablet](evidence/chamber-820.png) · [Desktop](evidence/chamber-1440.png)
+
+## M10 · Data Storage
+
+Open **Factory → Storage**. Can a model learn from the right answers if we lose the IDs used to match them? Run **Check both files**. Change **Read CSV IDs as** to **Numbers**, check again and inspect the first ID. Repair it with **Text**. Keep that rule fixed while changing the table size. Compare file bytes, reading time and loaded memory separately.
+
+The live comparison works offline after the production app caches its assets. Save a completed trial and open Storage history to restore or export it. The sample files are available to download. Run `npm run storage` with the pinned Python dependencies to regenerate files. Only `npm run storage-profile` replaces the machine-specific measurements.

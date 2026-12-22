@@ -15,7 +15,9 @@
     "quality": "python quality.py",
     "training": "python training.py",
     "timing": "python training.py --timing",
-    "experiments": "python experiments.py"
+    "experiments": "python experiments.py",
+    "storage": "python storage.py",
+    "storage-profile": "python storage.py --profile"
   },
   "repository": {
     "type": "git",
@@ -29,6 +31,7 @@
   "homepage": "https://github.com/Harrisonxaph/project-refinery#readme",
   "dependencies": {
     "@duckdb/duckdb-wasm": "^1.30.0",
+    "hyparquet": "^1.35.3",
     "papaparse": "^5.7.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

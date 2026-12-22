@@ -40,3 +40,6 @@ Every station should support a learner who reads only the principle, first actio
 
 ## M9 exercise
 Compare the original examples with repeated examples once. Predict whether that one result warrants a general conclusion. Repeat ten times and count how often the direction changes. Try mixed-up answers to understand why each example needs its own correct label. Check how two changes can point in opposite directions, then implement a paired difference independently.
+
+## M10 · Will the model get the same examples back?
+Start with a lookup. A delivery ID connects the facts available before delivery to the answer observed later. Turning 00001 into 1 can break that connection. Ask the learner to predict, inspect and repair the type, then compare costs with the reading rules fixed. A changed ID is a risk for a later lookup. This exercise measures the change directly and makes no claim about model error.

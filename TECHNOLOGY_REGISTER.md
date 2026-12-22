@@ -1,5 +1,5 @@
 # Technology register
-|Technology|Responsibility|M1 execution|
+|Technology|Responsibility|Execution|
 |---|---|---|
 |JavaScript|Map lookup, Set membership, row fate, presentation|Live browser|
 |React / TypeScript / Vite|Interface, checked contracts, static build|React runs in browser|
@@ -11,8 +11,9 @@
 |Polars|Efficient tabular processing|M4 Python expression parity|
 |SQL|Database query language|M5 controlled queries|
 |DuckDB|Analytical database execution|M5 live WebAssembly and native Python checks|
-|PyArrow|Columnar processing|Planned|
-|Parquet|Storage format|Planned|
+|PyArrow|Typed tables, file generation, equality and profiling|M10 recorded Python|
+|Parquet|Columnar storage format with Snappy compression|M10 PyArrow writes and reads, hyparquet reads in browser|
+|Papa Parse and hyparquet|CSV and Parquet decoding|M10 live JavaScript worker|
 |Plotly|Interactive visualisation|Candidate|
 |MLflow|Experiment tracking|Optional future local integration|
 |Great Expectations|Data validation|Candidate|

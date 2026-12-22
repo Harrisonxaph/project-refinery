@@ -48,3 +48,8 @@ Built from merged PR #8. The opening example now teaches prediction, training, h
 Experiment Lab runs paired comparisons from real Python traces. Repeated examples reduced validation MAE in the first batch but increased it in seven of ten batches. Shuffling training answers increased the average miss in all ten. Versioned export, verification and restoration preserve each comparison.
 
 Production build, fixture regeneration, 37 Vitest cases, 23 Python tests, nine Chromium lesson suites and SQL cache recovery passed. Reviewed simulated phone, tablet and desktop screenshots. Physical iOS, VoiceOver and a study with beginner learners remain unverified. M10 is planned.
+
+## M10 · Storage and performance
+Built from merged PR #9. Learners check whether IDs and missing values survive a file round trip, deliberately change one reading rule and repair the result. Python verified all six files. On 12 rows CSV used 347 bytes and Parquet used 1,739. On 20,000 rows CSV used 525,749 bytes and Parquet used 198,225. Loaded buffer sizes were within 1% on the largest sample.
+
+Production build, deterministic file regeneration, 41 Vitest cases, 25 Python tests and 11 Chromium suites including SQL recovery passed. Reviewed simulated phone, tablet and desktop screenshots. Storage tests include offline worker cancellation, downloads, restoration, progress, seven viewport widths and automated axe checks. Physical iOS and VoiceOver remain unverified. M11 reproducibility and monitoring are next.
