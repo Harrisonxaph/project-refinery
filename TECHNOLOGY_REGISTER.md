@@ -20,3 +20,5 @@
 A later optional local Python runtime must be labelled live only after executing the operation. Never attribute browser counts to Pandas.
 
 M2 uses File.arrayBuffer, TextDecoder, Papa.parse and JSON.parse live in browser JavaScript. Python csv.reader, json.loads, datetime and re run in reference generation and tests. The Python view displays the actual parser from src/intake/read_delivery.py.
+
+M3 uses Python random.Random.sample for reproducible positions, statistics.median for training-only fitting and the M1 Pandas and Scikit-learn benchmark. JavaScript selects recorded results and computes displayed differences. NumPy verifies the regression scores independently.

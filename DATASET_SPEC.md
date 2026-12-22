@@ -26,3 +26,17 @@ Use UTF-8 with optional BOM, up to 512 KiB. CSV has a unique header, comma separ
 Use ordinary decimal notation for measurements. In JSON use numbers or decimal strings. The source File is immutable. Row provenance uses the one-based CSV record after the header or zero-based JSON array position. Quoted newlines do not create new records.
 
 Proposed boundaries are floor(0.7n) and floor(0.9n). Block commitment below ten records, on repeated IDs, nonchronological dates, shared routes or shared days across groups. Compare IDs and routes after trimming outer whitespace without changing stored values. These are candidate groups for teaching only. No test scores or model results are computed here.
+
+## M3 · Controlled faults
+Source seed 42, 1,400 training deliveries, 400 validation deliveries, 200 sealed final deliveries. Python random.Random(73).sample chooses the same 70 training positions without replacement in each scenario. Only one fault is present. Each run begins from fresh dictionaries.
+
+|Fault|Injection|Available responses beyond flagging and dropping|
+|---|---|---|
+|Missing|Set km to None|Training median|
+|Invalid|Negate km|Training median|
+|Duplicate|Append a copy and mark only the appended occurrence|Drop copies|
+|Incorrect label|Increase minutes by 60|Subtract verified offset|
+|Outlier|Increase km by 300|Training median|
+|Mixed units|Store metres in km|Divide confirmed metre readings by 1,000|
+
+The trace log stores one-based affected occurrence positions, IDs and source and damaged field values. Output values follow log order. Drop produces an empty affected-value list. Flag attaches metadata excluded from fitting. Missing distances cannot pass unchanged to LinearRegression. Their flag-only metrics are null. No learned repair uses validation or final rows.

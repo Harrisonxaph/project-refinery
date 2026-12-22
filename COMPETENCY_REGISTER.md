@@ -13,3 +13,5 @@
 M1 tracks partition recognition, duplicate identification, weighting and leakage separately by station index 0–3. Each learning1 entry records station, mode, answer, correct flag, prediction and ISO date. Only automatically marked recognition is credited, capped at 1 even on repeated success. Guided and independent refer to help settings. A prediction is collected without awarding credit for guessing. Simulation, self-report, practical performance, guided task completion and independent implementation remain unassessed and must have separate evidence types before later awards. Imported JSON replaces local answers after structural checks. It is learner-controlled evidence, not certification.
 
 Station 4 records file ingestion recognition. Predicting the effect of numeric ID conversion earns at most recognition. Writing and verifying an independent parser remains unassessed.
+
+Station 5 tracks cleaning recognition. Credit requires both a correct retained-count prediction and correct identification of the statistic fitting population. This does not assess writing an imputer, finding real faults or independent implementation.

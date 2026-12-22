@@ -1,0 +1,3567 @@
+{
+ "seed": 73,
+ "sourceSeed": 42,
+ "baseline": {
+  "count": 1400,
+  "MAE": 5.550033280368218,
+  "RMSE": 6.897326008760195,
+  "R2": 0.9364449665535826
+ },
+ "validation": 400,
+ "cases": [
+  {
+   "problem": "Missing",
+   "key": "km",
+   "log": [
+    {
+     "id": "PX-1574",
+     "position": 574,
+     "before": 30.4,
+     "damaged": null
+    },
+    {
+     "id": "PX-1251",
+     "position": 251,
+     "before": 31.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-2029",
+     "position": 1029,
+     "before": 13.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-1984",
+     "position": 984,
+     "before": 25.3,
+     "damaged": null
+    },
+    {
+     "id": "PX-2156",
+     "position": 1156,
+     "before": 36.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-1376",
+     "position": 376,
+     "before": 39.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-1945",
+     "position": 945,
+     "before": 8.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-1610",
+     "position": 610,
+     "before": 24.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-2202",
+     "position": 1202,
+     "before": 36.3,
+     "damaged": null
+    },
+    {
+     "id": "PX-1151",
+     "position": 151,
+     "before": 49.4,
+     "damaged": null
+    },
+    {
+     "id": "PX-1998",
+     "position": 998,
+     "before": 38.3,
+     "damaged": null
+    },
+    {
+     "id": "PX-1828",
+     "position": 828,
+     "before": 25.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-2061",
+     "position": 1061,
+     "before": 49.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-2026",
+     "position": 1026,
+     "before": 43.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-1415",
+     "position": 415,
+     "before": 25.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-1924",
+     "position": 924,
+     "before": 44.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-1227",
+     "position": 227,
+     "before": 36.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-1046",
+     "position": 46,
+     "before": 47.4,
+     "damaged": null
+    },
+    {
+     "id": "PX-1523",
+     "position": 523,
+     "before": 12.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-1843",
+     "position": 843,
+     "before": 44.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-1053",
+     "position": 53,
+     "before": 18.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1852",
+     "position": 852,
+     "before": 33.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1722",
+     "position": 722,
+     "before": 3.7,
+     "damaged": null
+    },
+    {
+     "id": "PX-2143",
+     "position": 1143,
+     "before": 26.4,
+     "damaged": null
+    },
+    {
+     "id": "PX-1865",
+     "position": 865,
+     "before": 10.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-2021",
+     "position": 1021,
+     "before": 26.3,
+     "damaged": null
+    },
+    {
+     "id": "PX-2133",
+     "position": 1133,
+     "before": 48.0,
+     "damaged": null
+    },
+    {
+     "id": "PX-1888",
+     "position": 888,
+     "before": 7.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1370",
+     "position": 370,
+     "before": 9.6,
+     "damaged": null
+    },
+    {
+     "id": "PX-1115",
+     "position": 115,
+     "before": 12.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-1543",
+     "position": 543,
+     "before": 42.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-2165",
+     "position": 1165,
+     "before": 34.3,
+     "damaged": null
+    },
+    {
+     "id": "PX-2219",
+     "position": 1219,
+     "before": 2.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-1186",
+     "position": 186,
+     "before": 13.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1951",
+     "position": 951,
+     "before": 14.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-1716",
+     "position": 716,
+     "before": 8.3,
+     "damaged": null
+    },
+    {
+     "id": "PX-1606",
+     "position": 606,
+     "before": 46.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-1267",
+     "position": 267,
+     "before": 24.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1469",
+     "position": 469,
+     "before": 2.4,
+     "damaged": null
+    },
+    {
+     "id": "PX-1050",
+     "position": 50,
+     "before": 34.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-1446",
+     "position": 446,
+     "before": 29.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-1555",
+     "position": 555,
+     "before": 6.7,
+     "damaged": null
+    },
+    {
+     "id": "PX-1562",
+     "position": 562,
+     "before": 3.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-1101",
+     "position": 101,
+     "before": 13.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-1486",
+     "position": 486,
+     "before": 18.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-2034",
+     "position": 1034,
+     "before": 23.0,
+     "damaged": null
+    },
+    {
+     "id": "PX-1349",
+     "position": 349,
+     "before": 19.6,
+     "damaged": null
+    },
+    {
+     "id": "PX-2257",
+     "position": 1257,
+     "before": 32.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-1881",
+     "position": 881,
+     "before": 38.4,
+     "damaged": null
+    },
+    {
+     "id": "PX-1173",
+     "position": 173,
+     "before": 7.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-1170",
+     "position": 170,
+     "before": 23.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-2392",
+     "position": 1392,
+     "before": 12.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1168",
+     "position": 168,
+     "before": 19.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-2335",
+     "position": 1335,
+     "before": 42.6,
+     "damaged": null
+    },
+    {
+     "id": "PX-1392",
+     "position": 392,
+     "before": 36.2,
+     "damaged": null
+    },
+    {
+     "id": "PX-1271",
+     "position": 271,
+     "before": 42.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-2140",
+     "position": 1140,
+     "before": 18.5,
+     "damaged": null
+    },
+    {
+     "id": "PX-1292",
+     "position": 292,
+     "before": 17.3,
+     "damaged": null
+    },
+    {
+     "id": "PX-1900",
+     "position": 900,
+     "before": 7.7,
+     "damaged": null
+    },
+    {
+     "id": "PX-1947",
+     "position": 947,
+     "before": 30.0,
+     "damaged": null
+    },
+    {
+     "id": "PX-2148",
+     "position": 1148,
+     "before": 23.8,
+     "damaged": null
+    },
+    {
+     "id": "PX-1496",
+     "position": 496,
+     "before": 5.6,
+     "damaged": null
+    },
+    {
+     "id": "PX-1717",
+     "position": 717,
+     "before": 43.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-1623",
+     "position": 623,
+     "before": 37.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1416",
+     "position": 416,
+     "before": 9.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-1840",
+     "position": 840,
+     "before": 17.4,
+     "damaged": null
+    },
+    {
+     "id": "PX-1223",
+     "position": 223,
+     "before": 19.9,
+     "damaged": null
+    },
+    {
+     "id": "PX-1877",
+     "position": 877,
+     "before": 24.1,
+     "damaged": null
+    },
+    {
+     "id": "PX-1805",
+     "position": 805,
+     "before": 37.6,
+     "damaged": null
+    },
+    {
+     "id": "PX-1121",
+     "position": 121,
+     "before": 37.7,
+     "damaged": null
+    }
+   ],
+   "count": 1400,
+   "runs": [
+    {
+     "method": "Flag",
+     "count": 1400,
+     "fill": null,
+     "values": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "metrics": null
+    },
+    {
+     "method": "Drop",
+     "count": 1330,
+     "fill": null,
+     "values": [],
+     "metrics": {
+      "count": 1330,
+      "MAE": 5.5494428736352965,
+      "RMSE": 6.897758273150449,
+      "R2": 0.9364370001507718
+     }
+    },
+    {
+     "method": "Median",
+     "count": 1400,
+     "fill": 26.1,
+     "values": [
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 5.589962867466373,
+      "RMSE": 6.937473795509473,
+      "R2": 0.9357029340458518
+     }
+    }
+   ]
+  },
+  {
+   "problem": "Invalid",
+   "key": "km",
+   "log": [
+    {
+     "id": "PX-1574",
+     "position": 574,
+     "before": 30.4,
+     "damaged": -30.4
+    },
+    {
+     "id": "PX-1251",
+     "position": 251,
+     "before": 31.1,
+     "damaged": -31.1
+    },
+    {
+     "id": "PX-2029",
+     "position": 1029,
+     "before": 13.2,
+     "damaged": -13.2
+    },
+    {
+     "id": "PX-1984",
+     "position": 984,
+     "before": 25.3,
+     "damaged": -25.3
+    },
+    {
+     "id": "PX-2156",
+     "position": 1156,
+     "before": 36.2,
+     "damaged": -36.2
+    },
+    {
+     "id": "PX-1376",
+     "position": 376,
+     "before": 39.1,
+     "damaged": -39.1
+    },
+    {
+     "id": "PX-1945",
+     "position": 945,
+     "before": 8.2,
+     "damaged": -8.2
+    },
+    {
+     "id": "PX-1610",
+     "position": 610,
+     "before": 24.1,
+     "damaged": -24.1
+    },
+    {
+     "id": "PX-2202",
+     "position": 1202,
+     "before": 36.3,
+     "damaged": -36.3
+    },
+    {
+     "id": "PX-1151",
+     "position": 151,
+     "before": 49.4,
+     "damaged": -49.4
+    },
+    {
+     "id": "PX-1998",
+     "position": 998,
+     "before": 38.3,
+     "damaged": -38.3
+    },
+    {
+     "id": "PX-1828",
+     "position": 828,
+     "before": 25.5,
+     "damaged": -25.5
+    },
+    {
+     "id": "PX-2061",
+     "position": 1061,
+     "before": 49.5,
+     "damaged": -49.5
+    },
+    {
+     "id": "PX-2026",
+     "position": 1026,
+     "before": 43.8,
+     "damaged": -43.8
+    },
+    {
+     "id": "PX-1415",
+     "position": 415,
+     "before": 25.8,
+     "damaged": -25.8
+    },
+    {
+     "id": "PX-1924",
+     "position": 924,
+     "before": 44.5,
+     "damaged": -44.5
+    },
+    {
+     "id": "PX-1227",
+     "position": 227,
+     "before": 36.1,
+     "damaged": -36.1
+    },
+    {
+     "id": "PX-1046",
+     "position": 46,
+     "before": 47.4,
+     "damaged": -47.4
+    },
+    {
+     "id": "PX-1523",
+     "position": 523,
+     "before": 12.1,
+     "damaged": -12.1
+    },
+    {
+     "id": "PX-1843",
+     "position": 843,
+     "before": 44.8,
+     "damaged": -44.8
+    },
+    {
+     "id": "PX-1053",
+     "position": 53,
+     "before": 18.9,
+     "damaged": -18.9
+    },
+    {
+     "id": "PX-1852",
+     "position": 852,
+     "before": 33.9,
+     "damaged": -33.9
+    },
+    {
+     "id": "PX-1722",
+     "position": 722,
+     "before": 3.7,
+     "damaged": -3.7
+    },
+    {
+     "id": "PX-2143",
+     "position": 1143,
+     "before": 26.4,
+     "damaged": -26.4
+    },
+    {
+     "id": "PX-1865",
+     "position": 865,
+     "before": 10.9,
+     "damaged": -10.9
+    },
+    {
+     "id": "PX-2021",
+     "position": 1021,
+     "before": 26.3,
+     "damaged": -26.3
+    },
+    {
+     "id": "PX-2133",
+     "position": 1133,
+     "before": 48.0,
+     "damaged": -48.0
+    },
+    {
+     "id": "PX-1888",
+     "position": 888,
+     "before": 7.9,
+     "damaged": -7.9
+    },
+    {
+     "id": "PX-1370",
+     "position": 370,
+     "before": 9.6,
+     "damaged": -9.6
+    },
+    {
+     "id": "PX-1115",
+     "position": 115,
+     "before": 12.8,
+     "damaged": -12.8
+    },
+    {
+     "id": "PX-1543",
+     "position": 543,
+     "before": 42.1,
+     "damaged": -42.1
+    },
+    {
+     "id": "PX-2165",
+     "position": 1165,
+     "before": 34.3,
+     "damaged": -34.3
+    },
+    {
+     "id": "PX-2219",
+     "position": 1219,
+     "before": 2.5,
+     "damaged": -2.5
+    },
+    {
+     "id": "PX-1186",
+     "position": 186,
+     "before": 13.9,
+     "damaged": -13.9
+    },
+    {
+     "id": "PX-1951",
+     "position": 951,
+     "before": 14.5,
+     "damaged": -14.5
+    },
+    {
+     "id": "PX-1716",
+     "position": 716,
+     "before": 8.3,
+     "damaged": -8.3
+    },
+    {
+     "id": "PX-1606",
+     "position": 606,
+     "before": 46.2,
+     "damaged": -46.2
+    },
+    {
+     "id": "PX-1267",
+     "position": 267,
+     "before": 24.9,
+     "damaged": -24.9
+    },
+    {
+     "id": "PX-1469",
+     "position": 469,
+     "before": 2.4,
+     "damaged": -2.4
+    },
+    {
+     "id": "PX-1050",
+     "position": 50,
+     "before": 34.2,
+     "damaged": -34.2
+    },
+    {
+     "id": "PX-1446",
+     "position": 446,
+     "before": 29.1,
+     "damaged": -29.1
+    },
+    {
+     "id": "PX-1555",
+     "position": 555,
+     "before": 6.7,
+     "damaged": -6.7
+    },
+    {
+     "id": "PX-1562",
+     "position": 562,
+     "before": 3.8,
+     "damaged": -3.8
+    },
+    {
+     "id": "PX-1101",
+     "position": 101,
+     "before": 13.5,
+     "damaged": -13.5
+    },
+    {
+     "id": "PX-1486",
+     "position": 486,
+     "before": 18.5,
+     "damaged": -18.5
+    },
+    {
+     "id": "PX-2034",
+     "position": 1034,
+     "before": 23.0,
+     "damaged": -23.0
+    },
+    {
+     "id": "PX-1349",
+     "position": 349,
+     "before": 19.6,
+     "damaged": -19.6
+    },
+    {
+     "id": "PX-2257",
+     "position": 1257,
+     "before": 32.2,
+     "damaged": -32.2
+    },
+    {
+     "id": "PX-1881",
+     "position": 881,
+     "before": 38.4,
+     "damaged": -38.4
+    },
+    {
+     "id": "PX-1173",
+     "position": 173,
+     "before": 7.8,
+     "damaged": -7.8
+    },
+    {
+     "id": "PX-1170",
+     "position": 170,
+     "before": 23.2,
+     "damaged": -23.2
+    },
+    {
+     "id": "PX-2392",
+     "position": 1392,
+     "before": 12.9,
+     "damaged": -12.9
+    },
+    {
+     "id": "PX-1168",
+     "position": 168,
+     "before": 19.8,
+     "damaged": -19.8
+    },
+    {
+     "id": "PX-2335",
+     "position": 1335,
+     "before": 42.6,
+     "damaged": -42.6
+    },
+    {
+     "id": "PX-1392",
+     "position": 392,
+     "before": 36.2,
+     "damaged": -36.2
+    },
+    {
+     "id": "PX-1271",
+     "position": 271,
+     "before": 42.9,
+     "damaged": -42.9
+    },
+    {
+     "id": "PX-2140",
+     "position": 1140,
+     "before": 18.5,
+     "damaged": -18.5
+    },
+    {
+     "id": "PX-1292",
+     "position": 292,
+     "before": 17.3,
+     "damaged": -17.3
+    },
+    {
+     "id": "PX-1900",
+     "position": 900,
+     "before": 7.7,
+     "damaged": -7.7
+    },
+    {
+     "id": "PX-1947",
+     "position": 947,
+     "before": 30.0,
+     "damaged": -30.0
+    },
+    {
+     "id": "PX-2148",
+     "position": 1148,
+     "before": 23.8,
+     "damaged": -23.8
+    },
+    {
+     "id": "PX-1496",
+     "position": 496,
+     "before": 5.6,
+     "damaged": -5.6
+    },
+    {
+     "id": "PX-1717",
+     "position": 717,
+     "before": 43.1,
+     "damaged": -43.1
+    },
+    {
+     "id": "PX-1623",
+     "position": 623,
+     "before": 37.9,
+     "damaged": -37.9
+    },
+    {
+     "id": "PX-1416",
+     "position": 416,
+     "before": 9.1,
+     "damaged": -9.1
+    },
+    {
+     "id": "PX-1840",
+     "position": 840,
+     "before": 17.4,
+     "damaged": -17.4
+    },
+    {
+     "id": "PX-1223",
+     "position": 223,
+     "before": 19.9,
+     "damaged": -19.9
+    },
+    {
+     "id": "PX-1877",
+     "position": 877,
+     "before": 24.1,
+     "damaged": -24.1
+    },
+    {
+     "id": "PX-1805",
+     "position": 805,
+     "before": 37.6,
+     "damaged": -37.6
+    },
+    {
+     "id": "PX-1121",
+     "position": 121,
+     "before": 37.7,
+     "damaged": -37.7
+    }
+   ],
+   "count": 1400,
+   "runs": [
+    {
+     "method": "Flag",
+     "count": 1400,
+     "fill": null,
+     "values": [
+      -30.4,
+      -31.1,
+      -13.2,
+      -25.3,
+      -36.2,
+      -39.1,
+      -8.2,
+      -24.1,
+      -36.3,
+      -49.4,
+      -38.3,
+      -25.5,
+      -49.5,
+      -43.8,
+      -25.8,
+      -44.5,
+      -36.1,
+      -47.4,
+      -12.1,
+      -44.8,
+      -18.9,
+      -33.9,
+      -3.7,
+      -26.4,
+      -10.9,
+      -26.3,
+      -48.0,
+      -7.9,
+      -9.6,
+      -12.8,
+      -42.1,
+      -34.3,
+      -2.5,
+      -13.9,
+      -14.5,
+      -8.3,
+      -46.2,
+      -24.9,
+      -2.4,
+      -34.2,
+      -29.1,
+      -6.7,
+      -3.8,
+      -13.5,
+      -18.5,
+      -23.0,
+      -19.6,
+      -32.2,
+      -38.4,
+      -7.8,
+      -23.2,
+      -12.9,
+      -19.8,
+      -42.6,
+      -36.2,
+      -42.9,
+      -18.5,
+      -17.3,
+      -7.7,
+      -30.0,
+      -23.8,
+      -5.6,
+      -43.1,
+      -37.9,
+      -9.1,
+      -17.4,
+      -19.9,
+      -24.1,
+      -37.6,
+      -37.7
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 10.41752346012991,
+      "RMSE": 12.962463260428722,
+      "R2": 0.7755273048864303
+     }
+    },
+    {
+     "method": "Drop",
+     "count": 1330,
+     "fill": null,
+     "values": [],
+     "metrics": {
+      "count": 1330,
+      "MAE": 5.5494428736352965,
+      "RMSE": 6.897758273150449,
+      "R2": 0.9364370001507718
+     }
+    },
+    {
+     "method": "Median",
+     "count": 1400,
+     "fill": 26.1,
+     "values": [
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 5.589962867466373,
+      "RMSE": 6.937473795509473,
+      "R2": 0.9357029340458518
+     }
+    }
+   ]
+  },
+  {
+   "problem": "Duplicate",
+   "key": "km",
+   "log": [
+    {
+     "id": "PX-1574",
+     "position": 1401,
+     "before": 30.4,
+     "damaged": 30.4
+    },
+    {
+     "id": "PX-1251",
+     "position": 1402,
+     "before": 31.1,
+     "damaged": 31.1
+    },
+    {
+     "id": "PX-2029",
+     "position": 1403,
+     "before": 13.2,
+     "damaged": 13.2
+    },
+    {
+     "id": "PX-1984",
+     "position": 1404,
+     "before": 25.3,
+     "damaged": 25.3
+    },
+    {
+     "id": "PX-2156",
+     "position": 1405,
+     "before": 36.2,
+     "damaged": 36.2
+    },
+    {
+     "id": "PX-1376",
+     "position": 1406,
+     "before": 39.1,
+     "damaged": 39.1
+    },
+    {
+     "id": "PX-1945",
+     "position": 1407,
+     "before": 8.2,
+     "damaged": 8.2
+    },
+    {
+     "id": "PX-1610",
+     "position": 1408,
+     "before": 24.1,
+     "damaged": 24.1
+    },
+    {
+     "id": "PX-2202",
+     "position": 1409,
+     "before": 36.3,
+     "damaged": 36.3
+    },
+    {
+     "id": "PX-1151",
+     "position": 1410,
+     "before": 49.4,
+     "damaged": 49.4
+    },
+    {
+     "id": "PX-1998",
+     "position": 1411,
+     "before": 38.3,
+     "damaged": 38.3
+    },
+    {
+     "id": "PX-1828",
+     "position": 1412,
+     "before": 25.5,
+     "damaged": 25.5
+    },
+    {
+     "id": "PX-2061",
+     "position": 1413,
+     "before": 49.5,
+     "damaged": 49.5
+    },
+    {
+     "id": "PX-2026",
+     "position": 1414,
+     "before": 43.8,
+     "damaged": 43.8
+    },
+    {
+     "id": "PX-1415",
+     "position": 1415,
+     "before": 25.8,
+     "damaged": 25.8
+    },
+    {
+     "id": "PX-1924",
+     "position": 1416,
+     "before": 44.5,
+     "damaged": 44.5
+    },
+    {
+     "id": "PX-1227",
+     "position": 1417,
+     "before": 36.1,
+     "damaged": 36.1
+    },
+    {
+     "id": "PX-1046",
+     "position": 1418,
+     "before": 47.4,
+     "damaged": 47.4
+    },
+    {
+     "id": "PX-1523",
+     "position": 1419,
+     "before": 12.1,
+     "damaged": 12.1
+    },
+    {
+     "id": "PX-1843",
+     "position": 1420,
+     "before": 44.8,
+     "damaged": 44.8
+    },
+    {
+     "id": "PX-1053",
+     "position": 1421,
+     "before": 18.9,
+     "damaged": 18.9
+    },
+    {
+     "id": "PX-1852",
+     "position": 1422,
+     "before": 33.9,
+     "damaged": 33.9
+    },
+    {
+     "id": "PX-1722",
+     "position": 1423,
+     "before": 3.7,
+     "damaged": 3.7
+    },
+    {
+     "id": "PX-2143",
+     "position": 1424,
+     "before": 26.4,
+     "damaged": 26.4
+    },
+    {
+     "id": "PX-1865",
+     "position": 1425,
+     "before": 10.9,
+     "damaged": 10.9
+    },
+    {
+     "id": "PX-2021",
+     "position": 1426,
+     "before": 26.3,
+     "damaged": 26.3
+    },
+    {
+     "id": "PX-2133",
+     "position": 1427,
+     "before": 48.0,
+     "damaged": 48.0
+    },
+    {
+     "id": "PX-1888",
+     "position": 1428,
+     "before": 7.9,
+     "damaged": 7.9
+    },
+    {
+     "id": "PX-1370",
+     "position": 1429,
+     "before": 9.6,
+     "damaged": 9.6
+    },
+    {
+     "id": "PX-1115",
+     "position": 1430,
+     "before": 12.8,
+     "damaged": 12.8
+    },
+    {
+     "id": "PX-1543",
+     "position": 1431,
+     "before": 42.1,
+     "damaged": 42.1
+    },
+    {
+     "id": "PX-2165",
+     "position": 1432,
+     "before": 34.3,
+     "damaged": 34.3
+    },
+    {
+     "id": "PX-2219",
+     "position": 1433,
+     "before": 2.5,
+     "damaged": 2.5
+    },
+    {
+     "id": "PX-1186",
+     "position": 1434,
+     "before": 13.9,
+     "damaged": 13.9
+    },
+    {
+     "id": "PX-1951",
+     "position": 1435,
+     "before": 14.5,
+     "damaged": 14.5
+    },
+    {
+     "id": "PX-1716",
+     "position": 1436,
+     "before": 8.3,
+     "damaged": 8.3
+    },
+    {
+     "id": "PX-1606",
+     "position": 1437,
+     "before": 46.2,
+     "damaged": 46.2
+    },
+    {
+     "id": "PX-1267",
+     "position": 1438,
+     "before": 24.9,
+     "damaged": 24.9
+    },
+    {
+     "id": "PX-1469",
+     "position": 1439,
+     "before": 2.4,
+     "damaged": 2.4
+    },
+    {
+     "id": "PX-1050",
+     "position": 1440,
+     "before": 34.2,
+     "damaged": 34.2
+    },
+    {
+     "id": "PX-1446",
+     "position": 1441,
+     "before": 29.1,
+     "damaged": 29.1
+    },
+    {
+     "id": "PX-1555",
+     "position": 1442,
+     "before": 6.7,
+     "damaged": 6.7
+    },
+    {
+     "id": "PX-1562",
+     "position": 1443,
+     "before": 3.8,
+     "damaged": 3.8
+    },
+    {
+     "id": "PX-1101",
+     "position": 1444,
+     "before": 13.5,
+     "damaged": 13.5
+    },
+    {
+     "id": "PX-1486",
+     "position": 1445,
+     "before": 18.5,
+     "damaged": 18.5
+    },
+    {
+     "id": "PX-2034",
+     "position": 1446,
+     "before": 23.0,
+     "damaged": 23.0
+    },
+    {
+     "id": "PX-1349",
+     "position": 1447,
+     "before": 19.6,
+     "damaged": 19.6
+    },
+    {
+     "id": "PX-2257",
+     "position": 1448,
+     "before": 32.2,
+     "damaged": 32.2
+    },
+    {
+     "id": "PX-1881",
+     "position": 1449,
+     "before": 38.4,
+     "damaged": 38.4
+    },
+    {
+     "id": "PX-1173",
+     "position": 1450,
+     "before": 7.8,
+     "damaged": 7.8
+    },
+    {
+     "id": "PX-1170",
+     "position": 1451,
+     "before": 23.2,
+     "damaged": 23.2
+    },
+    {
+     "id": "PX-2392",
+     "position": 1452,
+     "before": 12.9,
+     "damaged": 12.9
+    },
+    {
+     "id": "PX-1168",
+     "position": 1453,
+     "before": 19.8,
+     "damaged": 19.8
+    },
+    {
+     "id": "PX-2335",
+     "position": 1454,
+     "before": 42.6,
+     "damaged": 42.6
+    },
+    {
+     "id": "PX-1392",
+     "position": 1455,
+     "before": 36.2,
+     "damaged": 36.2
+    },
+    {
+     "id": "PX-1271",
+     "position": 1456,
+     "before": 42.9,
+     "damaged": 42.9
+    },
+    {
+     "id": "PX-2140",
+     "position": 1457,
+     "before": 18.5,
+     "damaged": 18.5
+    },
+    {
+     "id": "PX-1292",
+     "position": 1458,
+     "before": 17.3,
+     "damaged": 17.3
+    },
+    {
+     "id": "PX-1900",
+     "position": 1459,
+     "before": 7.7,
+     "damaged": 7.7
+    },
+    {
+     "id": "PX-1947",
+     "position": 1460,
+     "before": 30.0,
+     "damaged": 30.0
+    },
+    {
+     "id": "PX-2148",
+     "position": 1461,
+     "before": 23.8,
+     "damaged": 23.8
+    },
+    {
+     "id": "PX-1496",
+     "position": 1462,
+     "before": 5.6,
+     "damaged": 5.6
+    },
+    {
+     "id": "PX-1717",
+     "position": 1463,
+     "before": 43.1,
+     "damaged": 43.1
+    },
+    {
+     "id": "PX-1623",
+     "position": 1464,
+     "before": 37.9,
+     "damaged": 37.9
+    },
+    {
+     "id": "PX-1416",
+     "position": 1465,
+     "before": 9.1,
+     "damaged": 9.1
+    },
+    {
+     "id": "PX-1840",
+     "position": 1466,
+     "before": 17.4,
+     "damaged": 17.4
+    },
+    {
+     "id": "PX-1223",
+     "position": 1467,
+     "before": 19.9,
+     "damaged": 19.9
+    },
+    {
+     "id": "PX-1877",
+     "position": 1468,
+     "before": 24.1,
+     "damaged": 24.1
+    },
+    {
+     "id": "PX-1805",
+     "position": 1469,
+     "before": 37.6,
+     "damaged": 37.6
+    },
+    {
+     "id": "PX-1121",
+     "position": 1470,
+     "before": 37.7,
+     "damaged": 37.7
+    }
+   ],
+   "count": 1470,
+   "runs": [
+    {
+     "method": "Flag",
+     "count": 1470,
+     "fill": null,
+     "values": [
+      30.4,
+      31.1,
+      13.2,
+      25.3,
+      36.2,
+      39.1,
+      8.2,
+      24.1,
+      36.3,
+      49.4,
+      38.3,
+      25.5,
+      49.5,
+      43.8,
+      25.8,
+      44.5,
+      36.1,
+      47.4,
+      12.1,
+      44.8,
+      18.9,
+      33.9,
+      3.7,
+      26.4,
+      10.9,
+      26.3,
+      48.0,
+      7.9,
+      9.6,
+      12.8,
+      42.1,
+      34.3,
+      2.5,
+      13.9,
+      14.5,
+      8.3,
+      46.2,
+      24.9,
+      2.4,
+      34.2,
+      29.1,
+      6.7,
+      3.8,
+      13.5,
+      18.5,
+      23.0,
+      19.6,
+      32.2,
+      38.4,
+      7.8,
+      23.2,
+      12.9,
+      19.8,
+      42.6,
+      36.2,
+      42.9,
+      18.5,
+      17.3,
+      7.7,
+      30.0,
+      23.8,
+      5.6,
+      43.1,
+      37.9,
+      9.1,
+      17.4,
+      19.9,
+      24.1,
+      37.6,
+      37.7
+     ],
+     "metrics": {
+      "count": 1470,
+      "MAE": 5.550579694065825,
+      "RMSE": 6.897044356295605,
+      "R2": 0.9364501569900799
+     }
+    },
+    {
+     "method": "Drop",
+     "count": 1400,
+     "fill": null,
+     "values": [],
+     "metrics": {
+      "count": 1400,
+      "MAE": 5.550033280368218,
+      "RMSE": 6.897326008760195,
+      "R2": 0.9364449665535826
+     }
+    }
+   ]
+  },
+  {
+   "problem": "Incorrect label",
+   "key": "minutes",
+   "log": [
+    {
+     "id": "PX-1574",
+     "position": 574,
+     "before": 72.2,
+     "damaged": 132.2
+    },
+    {
+     "id": "PX-1251",
+     "position": 251,
+     "before": 93.1,
+     "damaged": 153.1
+    },
+    {
+     "id": "PX-2029",
+     "position": 1029,
+     "before": 60.6,
+     "damaged": 120.6
+    },
+    {
+     "id": "PX-1984",
+     "position": 984,
+     "before": 62.1,
+     "damaged": 122.1
+    },
+    {
+     "id": "PX-2156",
+     "position": 1156,
+     "before": 89.4,
+     "damaged": 149.4
+    },
+    {
+     "id": "PX-1376",
+     "position": 376,
+     "before": 80.4,
+     "damaged": 140.4
+    },
+    {
+     "id": "PX-1945",
+     "position": 945,
+     "before": 42.1,
+     "damaged": 102.1
+    },
+    {
+     "id": "PX-1610",
+     "position": 610,
+     "before": 73.6,
+     "damaged": 133.6
+    },
+    {
+     "id": "PX-2202",
+     "position": 1202,
+     "before": 89.9,
+     "damaged": 149.9
+    },
+    {
+     "id": "PX-1151",
+     "position": 151,
+     "before": 106.2,
+     "damaged": 166.2
+    },
+    {
+     "id": "PX-1998",
+     "position": 998,
+     "before": 107.3,
+     "damaged": 167.3
+    },
+    {
+     "id": "PX-1828",
+     "position": 828,
+     "before": 81.1,
+     "damaged": 141.1
+    },
+    {
+     "id": "PX-2061",
+     "position": 1061,
+     "before": 107.5,
+     "damaged": 167.5
+    },
+    {
+     "id": "PX-2026",
+     "position": 1026,
+     "before": 113.8,
+     "damaged": 173.8
+    },
+    {
+     "id": "PX-1415",
+     "position": 415,
+     "before": 58.0,
+     "damaged": 118.0
+    },
+    {
+     "id": "PX-1924",
+     "position": 924,
+     "before": 101.1,
+     "damaged": 161.1
+    },
+    {
+     "id": "PX-1227",
+     "position": 227,
+     "before": 70.4,
+     "damaged": 130.4
+    },
+    {
+     "id": "PX-1046",
+     "position": 46,
+     "before": 103.7,
+     "damaged": 163.7
+    },
+    {
+     "id": "PX-1523",
+     "position": 523,
+     "before": 54.5,
+     "damaged": 114.5
+    },
+    {
+     "id": "PX-1843",
+     "position": 843,
+     "before": 89.2,
+     "damaged": 149.2
+    },
+    {
+     "id": "PX-1053",
+     "position": 53,
+     "before": 61.5,
+     "damaged": 121.5
+    },
+    {
+     "id": "PX-1852",
+     "position": 852,
+     "before": 106.0,
+     "damaged": 166.0
+    },
+    {
+     "id": "PX-1722",
+     "position": 722,
+     "before": 35.7,
+     "damaged": 95.7
+    },
+    {
+     "id": "PX-2143",
+     "position": 1143,
+     "before": 50.3,
+     "damaged": 110.3
+    },
+    {
+     "id": "PX-1865",
+     "position": 865,
+     "before": 25.6,
+     "damaged": 85.6
+    },
+    {
+     "id": "PX-2021",
+     "position": 1021,
+     "before": 75.3,
+     "damaged": 135.3
+    },
+    {
+     "id": "PX-2133",
+     "position": 1133,
+     "before": 129.2,
+     "damaged": 189.2
+    },
+    {
+     "id": "PX-1888",
+     "position": 888,
+     "before": 47.2,
+     "damaged": 107.2
+    },
+    {
+     "id": "PX-1370",
+     "position": 370,
+     "before": 60.7,
+     "damaged": 120.7
+    },
+    {
+     "id": "PX-1115",
+     "position": 115,
+     "before": 43.2,
+     "damaged": 103.2
+    },
+    {
+     "id": "PX-1543",
+     "position": 543,
+     "before": 131.7,
+     "damaged": 191.7
+    },
+    {
+     "id": "PX-2165",
+     "position": 1165,
+     "before": 58.9,
+     "damaged": 118.9
+    },
+    {
+     "id": "PX-2219",
+     "position": 1219,
+     "before": 37.9,
+     "damaged": 97.9
+    },
+    {
+     "id": "PX-1186",
+     "position": 186,
+     "before": 62.1,
+     "damaged": 122.1
+    },
+    {
+     "id": "PX-1951",
+     "position": 951,
+     "before": 52.0,
+     "damaged": 112.0
+    },
+    {
+     "id": "PX-1716",
+     "position": 716,
+     "before": 30.0,
+     "damaged": 90.0
+    },
+    {
+     "id": "PX-1606",
+     "position": 606,
+     "before": 118.6,
+     "damaged": 178.6
+    },
+    {
+     "id": "PX-1267",
+     "position": 267,
+     "before": 56.7,
+     "damaged": 116.7
+    },
+    {
+     "id": "PX-1469",
+     "position": 469,
+     "before": 42.8,
+     "damaged": 102.8
+    },
+    {
+     "id": "PX-1050",
+     "position": 50,
+     "before": 78.2,
+     "damaged": 138.2
+    },
+    {
+     "id": "PX-1446",
+     "position": 446,
+     "before": 71.7,
+     "damaged": 131.7
+    },
+    {
+     "id": "PX-1555",
+     "position": 555,
+     "before": 42.0,
+     "damaged": 102.0
+    },
+    {
+     "id": "PX-1562",
+     "position": 562,
+     "before": 38.2,
+     "damaged": 98.2
+    },
+    {
+     "id": "PX-1101",
+     "position": 101,
+     "before": 60.6,
+     "damaged": 120.6
+    },
+    {
+     "id": "PX-1486",
+     "position": 486,
+     "before": 41.9,
+     "damaged": 101.9
+    },
+    {
+     "id": "PX-2034",
+     "position": 1034,
+     "before": 75.0,
+     "damaged": 135.0
+    },
+    {
+     "id": "PX-1349",
+     "position": 349,
+     "before": 72.6,
+     "damaged": 132.6
+    },
+    {
+     "id": "PX-2257",
+     "position": 1257,
+     "before": 75.6,
+     "damaged": 135.6
+    },
+    {
+     "id": "PX-1881",
+     "position": 881,
+     "before": 86.4,
+     "damaged": 146.4
+    },
+    {
+     "id": "PX-1173",
+     "position": 173,
+     "before": 26.8,
+     "damaged": 86.8
+    },
+    {
+     "id": "PX-1170",
+     "position": 170,
+     "before": 57.0,
+     "damaged": 117.0
+    },
+    {
+     "id": "PX-2392",
+     "position": 1392,
+     "before": 61.7,
+     "damaged": 121.7
+    },
+    {
+     "id": "PX-1168",
+     "position": 168,
+     "before": 80.2,
+     "damaged": 140.2
+    },
+    {
+     "id": "PX-2335",
+     "position": 1335,
+     "before": 104.3,
+     "damaged": 164.3
+    },
+    {
+     "id": "PX-1392",
+     "position": 392,
+     "before": 95.2,
+     "damaged": 155.2
+    },
+    {
+     "id": "PX-1271",
+     "position": 271,
+     "before": 97.2,
+     "damaged": 157.2
+    },
+    {
+     "id": "PX-2140",
+     "position": 1140,
+     "before": 63.7,
+     "damaged": 123.7
+    },
+    {
+     "id": "PX-1292",
+     "position": 292,
+     "before": 40.3,
+     "damaged": 100.3
+    },
+    {
+     "id": "PX-1900",
+     "position": 900,
+     "before": 50.6,
+     "damaged": 110.6
+    },
+    {
+     "id": "PX-1947",
+     "position": 947,
+     "before": 72.0,
+     "damaged": 132.0
+    },
+    {
+     "id": "PX-2148",
+     "position": 1148,
+     "before": 57.9,
+     "damaged": 117.9
+    },
+    {
+     "id": "PX-1496",
+     "position": 496,
+     "before": 51.1,
+     "damaged": 111.1
+    },
+    {
+     "id": "PX-1717",
+     "position": 717,
+     "before": 107.3,
+     "damaged": 167.3
+    },
+    {
+     "id": "PX-1623",
+     "position": 623,
+     "before": 79.2,
+     "damaged": 139.2
+    },
+    {
+     "id": "PX-1416",
+     "position": 416,
+     "before": 61.7,
+     "damaged": 121.7
+    },
+    {
+     "id": "PX-1840",
+     "position": 840,
+     "before": 58.1,
+     "damaged": 118.1
+    },
+    {
+     "id": "PX-1223",
+     "position": 223,
+     "before": 62.8,
+     "damaged": 122.8
+    },
+    {
+     "id": "PX-1877",
+     "position": 877,
+     "before": 47.1,
+     "damaged": 107.1
+    },
+    {
+     "id": "PX-1805",
+     "position": 805,
+     "before": 84.6,
+     "damaged": 144.6
+    },
+    {
+     "id": "PX-1121",
+     "position": 121,
+     "before": 104.9,
+     "damaged": 164.9
+    }
+   ],
+   "count": 1400,
+   "runs": [
+    {
+     "method": "Flag",
+     "count": 1400,
+     "fill": null,
+     "values": [
+      132.2,
+      153.1,
+      120.6,
+      122.1,
+      149.4,
+      140.4,
+      102.1,
+      133.6,
+      149.9,
+      166.2,
+      167.3,
+      141.1,
+      167.5,
+      173.8,
+      118.0,
+      161.1,
+      130.4,
+      163.7,
+      114.5,
+      149.2,
+      121.5,
+      166.0,
+      95.7,
+      110.3,
+      85.6,
+      135.3,
+      189.2,
+      107.2,
+      120.7,
+      103.2,
+      191.7,
+      118.9,
+      97.9,
+      122.1,
+      112.0,
+      90.0,
+      178.6,
+      116.7,
+      102.8,
+      138.2,
+      131.7,
+      102.0,
+      98.2,
+      120.6,
+      101.9,
+      135.0,
+      132.6,
+      135.6,
+      146.4,
+      86.8,
+      117.0,
+      121.7,
+      140.2,
+      164.3,
+      155.2,
+      157.2,
+      123.7,
+      100.3,
+      110.6,
+      132.0,
+      117.9,
+      111.1,
+      167.3,
+      139.2,
+      121.7,
+      118.1,
+      122.8,
+      107.1,
+      144.6,
+      164.9
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 5.871499403895309,
+      "RMSE": 7.368456644571493,
+      "R2": 0.9274660198721287
+     }
+    },
+    {
+     "method": "Drop",
+     "count": 1330,
+     "fill": null,
+     "values": [],
+     "metrics": {
+      "count": 1330,
+      "MAE": 5.5494428736352965,
+      "RMSE": 6.897758273150449,
+      "R2": 0.9364370001507718
+     }
+    },
+    {
+     "method": "Correct label",
+     "count": 1400,
+     "fill": null,
+     "values": [
+      72.19999999999999,
+      93.1,
+      60.599999999999994,
+      62.099999999999994,
+      89.4,
+      80.4,
+      42.099999999999994,
+      73.6,
+      89.9,
+      106.19999999999999,
+      107.30000000000001,
+      81.1,
+      107.5,
+      113.80000000000001,
+      58.0,
+      101.1,
+      70.4,
+      103.69999999999999,
+      54.5,
+      89.19999999999999,
+      61.5,
+      106.0,
+      35.7,
+      50.3,
+      25.599999999999994,
+      75.30000000000001,
+      129.2,
+      47.2,
+      60.7,
+      43.2,
+      131.7,
+      58.900000000000006,
+      37.900000000000006,
+      62.099999999999994,
+      52.0,
+      30.0,
+      118.6,
+      56.7,
+      42.8,
+      78.19999999999999,
+      71.69999999999999,
+      42.0,
+      38.2,
+      60.599999999999994,
+      41.900000000000006,
+      75.0,
+      72.6,
+      75.6,
+      86.4,
+      26.799999999999997,
+      57.0,
+      61.7,
+      80.19999999999999,
+      104.30000000000001,
+      95.19999999999999,
+      97.19999999999999,
+      63.7,
+      40.3,
+      50.599999999999994,
+      72.0,
+      57.900000000000006,
+      51.099999999999994,
+      107.30000000000001,
+      79.19999999999999,
+      61.7,
+      58.099999999999994,
+      62.8,
+      47.099999999999994,
+      84.6,
+      104.9
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 5.550033280368218,
+      "RMSE": 6.897326008760196,
+      "R2": 0.9364449665535826
+     }
+    }
+   ]
+  },
+  {
+   "problem": "Outlier",
+   "key": "km",
+   "log": [
+    {
+     "id": "PX-1574",
+     "position": 574,
+     "before": 30.4,
+     "damaged": 330.4
+    },
+    {
+     "id": "PX-1251",
+     "position": 251,
+     "before": 31.1,
+     "damaged": 331.1
+    },
+    {
+     "id": "PX-2029",
+     "position": 1029,
+     "before": 13.2,
+     "damaged": 313.2
+    },
+    {
+     "id": "PX-1984",
+     "position": 984,
+     "before": 25.3,
+     "damaged": 325.3
+    },
+    {
+     "id": "PX-2156",
+     "position": 1156,
+     "before": 36.2,
+     "damaged": 336.2
+    },
+    {
+     "id": "PX-1376",
+     "position": 376,
+     "before": 39.1,
+     "damaged": 339.1
+    },
+    {
+     "id": "PX-1945",
+     "position": 945,
+     "before": 8.2,
+     "damaged": 308.2
+    },
+    {
+     "id": "PX-1610",
+     "position": 610,
+     "before": 24.1,
+     "damaged": 324.1
+    },
+    {
+     "id": "PX-2202",
+     "position": 1202,
+     "before": 36.3,
+     "damaged": 336.3
+    },
+    {
+     "id": "PX-1151",
+     "position": 151,
+     "before": 49.4,
+     "damaged": 349.4
+    },
+    {
+     "id": "PX-1998",
+     "position": 998,
+     "before": 38.3,
+     "damaged": 338.3
+    },
+    {
+     "id": "PX-1828",
+     "position": 828,
+     "before": 25.5,
+     "damaged": 325.5
+    },
+    {
+     "id": "PX-2061",
+     "position": 1061,
+     "before": 49.5,
+     "damaged": 349.5
+    },
+    {
+     "id": "PX-2026",
+     "position": 1026,
+     "before": 43.8,
+     "damaged": 343.8
+    },
+    {
+     "id": "PX-1415",
+     "position": 415,
+     "before": 25.8,
+     "damaged": 325.8
+    },
+    {
+     "id": "PX-1924",
+     "position": 924,
+     "before": 44.5,
+     "damaged": 344.5
+    },
+    {
+     "id": "PX-1227",
+     "position": 227,
+     "before": 36.1,
+     "damaged": 336.1
+    },
+    {
+     "id": "PX-1046",
+     "position": 46,
+     "before": 47.4,
+     "damaged": 347.4
+    },
+    {
+     "id": "PX-1523",
+     "position": 523,
+     "before": 12.1,
+     "damaged": 312.1
+    },
+    {
+     "id": "PX-1843",
+     "position": 843,
+     "before": 44.8,
+     "damaged": 344.8
+    },
+    {
+     "id": "PX-1053",
+     "position": 53,
+     "before": 18.9,
+     "damaged": 318.9
+    },
+    {
+     "id": "PX-1852",
+     "position": 852,
+     "before": 33.9,
+     "damaged": 333.9
+    },
+    {
+     "id": "PX-1722",
+     "position": 722,
+     "before": 3.7,
+     "damaged": 303.7
+    },
+    {
+     "id": "PX-2143",
+     "position": 1143,
+     "before": 26.4,
+     "damaged": 326.4
+    },
+    {
+     "id": "PX-1865",
+     "position": 865,
+     "before": 10.9,
+     "damaged": 310.9
+    },
+    {
+     "id": "PX-2021",
+     "position": 1021,
+     "before": 26.3,
+     "damaged": 326.3
+    },
+    {
+     "id": "PX-2133",
+     "position": 1133,
+     "before": 48.0,
+     "damaged": 348.0
+    },
+    {
+     "id": "PX-1888",
+     "position": 888,
+     "before": 7.9,
+     "damaged": 307.9
+    },
+    {
+     "id": "PX-1370",
+     "position": 370,
+     "before": 9.6,
+     "damaged": 309.6
+    },
+    {
+     "id": "PX-1115",
+     "position": 115,
+     "before": 12.8,
+     "damaged": 312.8
+    },
+    {
+     "id": "PX-1543",
+     "position": 543,
+     "before": 42.1,
+     "damaged": 342.1
+    },
+    {
+     "id": "PX-2165",
+     "position": 1165,
+     "before": 34.3,
+     "damaged": 334.3
+    },
+    {
+     "id": "PX-2219",
+     "position": 1219,
+     "before": 2.5,
+     "damaged": 302.5
+    },
+    {
+     "id": "PX-1186",
+     "position": 186,
+     "before": 13.9,
+     "damaged": 313.9
+    },
+    {
+     "id": "PX-1951",
+     "position": 951,
+     "before": 14.5,
+     "damaged": 314.5
+    },
+    {
+     "id": "PX-1716",
+     "position": 716,
+     "before": 8.3,
+     "damaged": 308.3
+    },
+    {
+     "id": "PX-1606",
+     "position": 606,
+     "before": 46.2,
+     "damaged": 346.2
+    },
+    {
+     "id": "PX-1267",
+     "position": 267,
+     "before": 24.9,
+     "damaged": 324.9
+    },
+    {
+     "id": "PX-1469",
+     "position": 469,
+     "before": 2.4,
+     "damaged": 302.4
+    },
+    {
+     "id": "PX-1050",
+     "position": 50,
+     "before": 34.2,
+     "damaged": 334.2
+    },
+    {
+     "id": "PX-1446",
+     "position": 446,
+     "before": 29.1,
+     "damaged": 329.1
+    },
+    {
+     "id": "PX-1555",
+     "position": 555,
+     "before": 6.7,
+     "damaged": 306.7
+    },
+    {
+     "id": "PX-1562",
+     "position": 562,
+     "before": 3.8,
+     "damaged": 303.8
+    },
+    {
+     "id": "PX-1101",
+     "position": 101,
+     "before": 13.5,
+     "damaged": 313.5
+    },
+    {
+     "id": "PX-1486",
+     "position": 486,
+     "before": 18.5,
+     "damaged": 318.5
+    },
+    {
+     "id": "PX-2034",
+     "position": 1034,
+     "before": 23.0,
+     "damaged": 323.0
+    },
+    {
+     "id": "PX-1349",
+     "position": 349,
+     "before": 19.6,
+     "damaged": 319.6
+    },
+    {
+     "id": "PX-2257",
+     "position": 1257,
+     "before": 32.2,
+     "damaged": 332.2
+    },
+    {
+     "id": "PX-1881",
+     "position": 881,
+     "before": 38.4,
+     "damaged": 338.4
+    },
+    {
+     "id": "PX-1173",
+     "position": 173,
+     "before": 7.8,
+     "damaged": 307.8
+    },
+    {
+     "id": "PX-1170",
+     "position": 170,
+     "before": 23.2,
+     "damaged": 323.2
+    },
+    {
+     "id": "PX-2392",
+     "position": 1392,
+     "before": 12.9,
+     "damaged": 312.9
+    },
+    {
+     "id": "PX-1168",
+     "position": 168,
+     "before": 19.8,
+     "damaged": 319.8
+    },
+    {
+     "id": "PX-2335",
+     "position": 1335,
+     "before": 42.6,
+     "damaged": 342.6
+    },
+    {
+     "id": "PX-1392",
+     "position": 392,
+     "before": 36.2,
+     "damaged": 336.2
+    },
+    {
+     "id": "PX-1271",
+     "position": 271,
+     "before": 42.9,
+     "damaged": 342.9
+    },
+    {
+     "id": "PX-2140",
+     "position": 1140,
+     "before": 18.5,
+     "damaged": 318.5
+    },
+    {
+     "id": "PX-1292",
+     "position": 292,
+     "before": 17.3,
+     "damaged": 317.3
+    },
+    {
+     "id": "PX-1900",
+     "position": 900,
+     "before": 7.7,
+     "damaged": 307.7
+    },
+    {
+     "id": "PX-1947",
+     "position": 947,
+     "before": 30.0,
+     "damaged": 330.0
+    },
+    {
+     "id": "PX-2148",
+     "position": 1148,
+     "before": 23.8,
+     "damaged": 323.8
+    },
+    {
+     "id": "PX-1496",
+     "position": 496,
+     "before": 5.6,
+     "damaged": 305.6
+    },
+    {
+     "id": "PX-1717",
+     "position": 717,
+     "before": 43.1,
+     "damaged": 343.1
+    },
+    {
+     "id": "PX-1623",
+     "position": 623,
+     "before": 37.9,
+     "damaged": 337.9
+    },
+    {
+     "id": "PX-1416",
+     "position": 416,
+     "before": 9.1,
+     "damaged": 309.1
+    },
+    {
+     "id": "PX-1840",
+     "position": 840,
+     "before": 17.4,
+     "damaged": 317.4
+    },
+    {
+     "id": "PX-1223",
+     "position": 223,
+     "before": 19.9,
+     "damaged": 319.9
+    },
+    {
+     "id": "PX-1877",
+     "position": 877,
+     "before": 24.1,
+     "damaged": 324.1
+    },
+    {
+     "id": "PX-1805",
+     "position": 805,
+     "before": 37.6,
+     "damaged": 337.6
+    },
+    {
+     "id": "PX-1121",
+     "position": 121,
+     "before": 37.7,
+     "damaged": 337.7
+    }
+   ],
+   "count": 1400,
+   "runs": [
+    {
+     "method": "Flag",
+     "count": 1400,
+     "fill": null,
+     "values": [
+      330.4,
+      331.1,
+      313.2,
+      325.3,
+      336.2,
+      339.1,
+      308.2,
+      324.1,
+      336.3,
+      349.4,
+      338.3,
+      325.5,
+      349.5,
+      343.8,
+      325.8,
+      344.5,
+      336.1,
+      347.4,
+      312.1,
+      344.8,
+      318.9,
+      333.9,
+      303.7,
+      326.4,
+      310.9,
+      326.3,
+      348.0,
+      307.9,
+      309.6,
+      312.8,
+      342.1,
+      334.3,
+      302.5,
+      313.9,
+      314.5,
+      308.3,
+      346.2,
+      324.9,
+      302.4,
+      334.2,
+      329.1,
+      306.7,
+      303.8,
+      313.5,
+      318.5,
+      323.0,
+      319.6,
+      332.2,
+      338.4,
+      307.8,
+      323.2,
+      312.9,
+      319.8,
+      342.6,
+      336.2,
+      342.9,
+      318.5,
+      317.3,
+      307.7,
+      330.0,
+      323.8,
+      305.6,
+      343.1,
+      337.9,
+      309.1,
+      317.4,
+      319.9,
+      324.1,
+      337.6,
+      337.7
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 19.535884918217015,
+      "RMSE": 23.039276807998146,
+      "R2": 0.290869558234625
+     }
+    },
+    {
+     "method": "Drop",
+     "count": 1330,
+     "fill": null,
+     "values": [],
+     "metrics": {
+      "count": 1330,
+      "MAE": 5.5494428736352965,
+      "RMSE": 6.897758273150449,
+      "R2": 0.9364370001507718
+     }
+    },
+    {
+     "method": "Median",
+     "count": 1400,
+     "fill": 26.1,
+     "values": [
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1,
+      26.1
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 5.589962867466373,
+      "RMSE": 6.937473795509473,
+      "R2": 0.9357029340458518
+     }
+    }
+   ]
+  },
+  {
+   "problem": "Mixed units",
+   "key": "km",
+   "log": [
+    {
+     "id": "PX-1574",
+     "position": 574,
+     "before": 30.4,
+     "damaged": 30400.0
+    },
+    {
+     "id": "PX-1251",
+     "position": 251,
+     "before": 31.1,
+     "damaged": 31100.0
+    },
+    {
+     "id": "PX-2029",
+     "position": 1029,
+     "before": 13.2,
+     "damaged": 13200.0
+    },
+    {
+     "id": "PX-1984",
+     "position": 984,
+     "before": 25.3,
+     "damaged": 25300.0
+    },
+    {
+     "id": "PX-2156",
+     "position": 1156,
+     "before": 36.2,
+     "damaged": 36200.0
+    },
+    {
+     "id": "PX-1376",
+     "position": 376,
+     "before": 39.1,
+     "damaged": 39100.0
+    },
+    {
+     "id": "PX-1945",
+     "position": 945,
+     "before": 8.2,
+     "damaged": 8200.0
+    },
+    {
+     "id": "PX-1610",
+     "position": 610,
+     "before": 24.1,
+     "damaged": 24100.0
+    },
+    {
+     "id": "PX-2202",
+     "position": 1202,
+     "before": 36.3,
+     "damaged": 36300.0
+    },
+    {
+     "id": "PX-1151",
+     "position": 151,
+     "before": 49.4,
+     "damaged": 49400.0
+    },
+    {
+     "id": "PX-1998",
+     "position": 998,
+     "before": 38.3,
+     "damaged": 38300.0
+    },
+    {
+     "id": "PX-1828",
+     "position": 828,
+     "before": 25.5,
+     "damaged": 25500.0
+    },
+    {
+     "id": "PX-2061",
+     "position": 1061,
+     "before": 49.5,
+     "damaged": 49500.0
+    },
+    {
+     "id": "PX-2026",
+     "position": 1026,
+     "before": 43.8,
+     "damaged": 43800.0
+    },
+    {
+     "id": "PX-1415",
+     "position": 415,
+     "before": 25.8,
+     "damaged": 25800.0
+    },
+    {
+     "id": "PX-1924",
+     "position": 924,
+     "before": 44.5,
+     "damaged": 44500.0
+    },
+    {
+     "id": "PX-1227",
+     "position": 227,
+     "before": 36.1,
+     "damaged": 36100.0
+    },
+    {
+     "id": "PX-1046",
+     "position": 46,
+     "before": 47.4,
+     "damaged": 47400.0
+    },
+    {
+     "id": "PX-1523",
+     "position": 523,
+     "before": 12.1,
+     "damaged": 12100.0
+    },
+    {
+     "id": "PX-1843",
+     "position": 843,
+     "before": 44.8,
+     "damaged": 44800.0
+    },
+    {
+     "id": "PX-1053",
+     "position": 53,
+     "before": 18.9,
+     "damaged": 18900.0
+    },
+    {
+     "id": "PX-1852",
+     "position": 852,
+     "before": 33.9,
+     "damaged": 33900.0
+    },
+    {
+     "id": "PX-1722",
+     "position": 722,
+     "before": 3.7,
+     "damaged": 3700.0
+    },
+    {
+     "id": "PX-2143",
+     "position": 1143,
+     "before": 26.4,
+     "damaged": 26400.0
+    },
+    {
+     "id": "PX-1865",
+     "position": 865,
+     "before": 10.9,
+     "damaged": 10900.0
+    },
+    {
+     "id": "PX-2021",
+     "position": 1021,
+     "before": 26.3,
+     "damaged": 26300.0
+    },
+    {
+     "id": "PX-2133",
+     "position": 1133,
+     "before": 48.0,
+     "damaged": 48000.0
+    },
+    {
+     "id": "PX-1888",
+     "position": 888,
+     "before": 7.9,
+     "damaged": 7900.0
+    },
+    {
+     "id": "PX-1370",
+     "position": 370,
+     "before": 9.6,
+     "damaged": 9600.0
+    },
+    {
+     "id": "PX-1115",
+     "position": 115,
+     "before": 12.8,
+     "damaged": 12800.0
+    },
+    {
+     "id": "PX-1543",
+     "position": 543,
+     "before": 42.1,
+     "damaged": 42100.0
+    },
+    {
+     "id": "PX-2165",
+     "position": 1165,
+     "before": 34.3,
+     "damaged": 34300.0
+    },
+    {
+     "id": "PX-2219",
+     "position": 1219,
+     "before": 2.5,
+     "damaged": 2500.0
+    },
+    {
+     "id": "PX-1186",
+     "position": 186,
+     "before": 13.9,
+     "damaged": 13900.0
+    },
+    {
+     "id": "PX-1951",
+     "position": 951,
+     "before": 14.5,
+     "damaged": 14500.0
+    },
+    {
+     "id": "PX-1716",
+     "position": 716,
+     "before": 8.3,
+     "damaged": 8300.0
+    },
+    {
+     "id": "PX-1606",
+     "position": 606,
+     "before": 46.2,
+     "damaged": 46200.0
+    },
+    {
+     "id": "PX-1267",
+     "position": 267,
+     "before": 24.9,
+     "damaged": 24900.0
+    },
+    {
+     "id": "PX-1469",
+     "position": 469,
+     "before": 2.4,
+     "damaged": 2400.0
+    },
+    {
+     "id": "PX-1050",
+     "position": 50,
+     "before": 34.2,
+     "damaged": 34200.0
+    },
+    {
+     "id": "PX-1446",
+     "position": 446,
+     "before": 29.1,
+     "damaged": 29100.0
+    },
+    {
+     "id": "PX-1555",
+     "position": 555,
+     "before": 6.7,
+     "damaged": 6700.0
+    },
+    {
+     "id": "PX-1562",
+     "position": 562,
+     "before": 3.8,
+     "damaged": 3800.0
+    },
+    {
+     "id": "PX-1101",
+     "position": 101,
+     "before": 13.5,
+     "damaged": 13500.0
+    },
+    {
+     "id": "PX-1486",
+     "position": 486,
+     "before": 18.5,
+     "damaged": 18500.0
+    },
+    {
+     "id": "PX-2034",
+     "position": 1034,
+     "before": 23.0,
+     "damaged": 23000.0
+    },
+    {
+     "id": "PX-1349",
+     "position": 349,
+     "before": 19.6,
+     "damaged": 19600.0
+    },
+    {
+     "id": "PX-2257",
+     "position": 1257,
+     "before": 32.2,
+     "damaged": 32200.000000000004
+    },
+    {
+     "id": "PX-1881",
+     "position": 881,
+     "before": 38.4,
+     "damaged": 38400.0
+    },
+    {
+     "id": "PX-1173",
+     "position": 173,
+     "before": 7.8,
+     "damaged": 7800.0
+    },
+    {
+     "id": "PX-1170",
+     "position": 170,
+     "before": 23.2,
+     "damaged": 23200.0
+    },
+    {
+     "id": "PX-2392",
+     "position": 1392,
+     "before": 12.9,
+     "damaged": 12900.0
+    },
+    {
+     "id": "PX-1168",
+     "position": 168,
+     "before": 19.8,
+     "damaged": 19800.0
+    },
+    {
+     "id": "PX-2335",
+     "position": 1335,
+     "before": 42.6,
+     "damaged": 42600.0
+    },
+    {
+     "id": "PX-1392",
+     "position": 392,
+     "before": 36.2,
+     "damaged": 36200.0
+    },
+    {
+     "id": "PX-1271",
+     "position": 271,
+     "before": 42.9,
+     "damaged": 42900.0
+    },
+    {
+     "id": "PX-2140",
+     "position": 1140,
+     "before": 18.5,
+     "damaged": 18500.0
+    },
+    {
+     "id": "PX-1292",
+     "position": 292,
+     "before": 17.3,
+     "damaged": 17300.0
+    },
+    {
+     "id": "PX-1900",
+     "position": 900,
+     "before": 7.7,
+     "damaged": 7700.0
+    },
+    {
+     "id": "PX-1947",
+     "position": 947,
+     "before": 30.0,
+     "damaged": 30000.0
+    },
+    {
+     "id": "PX-2148",
+     "position": 1148,
+     "before": 23.8,
+     "damaged": 23800.0
+    },
+    {
+     "id": "PX-1496",
+     "position": 496,
+     "before": 5.6,
+     "damaged": 5600.0
+    },
+    {
+     "id": "PX-1717",
+     "position": 717,
+     "before": 43.1,
+     "damaged": 43100.0
+    },
+    {
+     "id": "PX-1623",
+     "position": 623,
+     "before": 37.9,
+     "damaged": 37900.0
+    },
+    {
+     "id": "PX-1416",
+     "position": 416,
+     "before": 9.1,
+     "damaged": 9100.0
+    },
+    {
+     "id": "PX-1840",
+     "position": 840,
+     "before": 17.4,
+     "damaged": 17400.0
+    },
+    {
+     "id": "PX-1223",
+     "position": 223,
+     "before": 19.9,
+     "damaged": 19900.0
+    },
+    {
+     "id": "PX-1877",
+     "position": 877,
+     "before": 24.1,
+     "damaged": 24100.0
+    },
+    {
+     "id": "PX-1805",
+     "position": 805,
+     "before": 37.6,
+     "damaged": 37600.0
+    },
+    {
+     "id": "PX-1121",
+     "position": 121,
+     "before": 37.7,
+     "damaged": 37700.0
+    }
+   ],
+   "count": 1400,
+   "runs": [
+    {
+     "method": "Flag",
+     "count": 1400,
+     "fill": null,
+     "values": [
+      30400.0,
+      31100.0,
+      13200.0,
+      25300.0,
+      36200.0,
+      39100.0,
+      8200.0,
+      24100.0,
+      36300.0,
+      49400.0,
+      38300.0,
+      25500.0,
+      49500.0,
+      43800.0,
+      25800.0,
+      44500.0,
+      36100.0,
+      47400.0,
+      12100.0,
+      44800.0,
+      18900.0,
+      33900.0,
+      3700.0,
+      26400.0,
+      10900.0,
+      26300.0,
+      48000.0,
+      7900.0,
+      9600.0,
+      12800.0,
+      42100.0,
+      34300.0,
+      2500.0,
+      13900.0,
+      14500.0,
+      8300.0,
+      46200.0,
+      24900.0,
+      2400.0,
+      34200.0,
+      29100.0,
+      6700.0,
+      3800.0,
+      13500.0,
+      18500.0,
+      23000.0,
+      19600.0,
+      32200.000000000004,
+      38400.0,
+      7800.0,
+      23200.0,
+      12900.0,
+      19800.0,
+      42600.0,
+      36200.0,
+      42900.0,
+      18500.0,
+      17300.0,
+      7700.0,
+      30000.0,
+      23800.0,
+      5600.0,
+      43100.0,
+      37900.0,
+      9100.0,
+      17400.0,
+      19900.0,
+      24100.0,
+      37600.0,
+      37700.0
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 20.294006468144843,
+      "RMSE": 23.881177802133074,
+      "R2": 0.23809657107790905
+     }
+    },
+    {
+     "method": "Drop",
+     "count": 1330,
+     "fill": null,
+     "values": [],
+     "metrics": {
+      "count": 1330,
+      "MAE": 5.5494428736352965,
+      "RMSE": 6.897758273150449,
+      "R2": 0.9364370001507718
+     }
+    },
+    {
+     "method": "Convert",
+     "count": 1400,
+     "fill": null,
+     "values": [
+      30.4,
+      31.1,
+      13.2,
+      25.3,
+      36.2,
+      39.1,
+      8.2,
+      24.1,
+      36.3,
+      49.4,
+      38.3,
+      25.5,
+      49.5,
+      43.8,
+      25.8,
+      44.5,
+      36.1,
+      47.4,
+      12.1,
+      44.8,
+      18.9,
+      33.9,
+      3.7,
+      26.4,
+      10.9,
+      26.3,
+      48.0,
+      7.9,
+      9.6,
+      12.8,
+      42.1,
+      34.3,
+      2.5,
+      13.9,
+      14.5,
+      8.3,
+      46.2,
+      24.9,
+      2.4,
+      34.2,
+      29.1,
+      6.7,
+      3.8,
+      13.5,
+      18.5,
+      23.0,
+      19.6,
+      32.2,
+      38.4,
+      7.8,
+      23.2,
+      12.9,
+      19.8,
+      42.6,
+      36.2,
+      42.9,
+      18.5,
+      17.3,
+      7.7,
+      30.0,
+      23.8,
+      5.6,
+      43.1,
+      37.9,
+      9.1,
+      17.4,
+      19.9,
+      24.1,
+      37.6,
+      37.7
+     ],
+     "metrics": {
+      "count": 1400,
+      "MAE": 5.550033280368218,
+      "RMSE": 6.897326008760195,
+      "R2": 0.9364449665535826
+     }
+    }
+   ]
+  }
+ ]
+}

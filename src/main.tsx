@@ -1,4 +1,5 @@
 import { lazy, Suspense } from "react";
+const Cleaning = lazy(() => import("./cleaning/Station"));
 const Explorer = lazy(() =>
   import("./intake/Explorer").then((m) => ({ default: m.Explorer })),
 );
@@ -27,6 +28,7 @@ const pages = [
   "Learning Progress",
   "Reference Library",
   "Settings",
+  "Cleaning station",
 ];
 const metrics = ["MAE", "RMSE", "R2"] as const;
 const fmt = (n: number) => n.toLocaleString("en-US");
@@ -464,7 +466,21 @@ function App() {
           <article>
             <button onClick={() => go(0)}>← Factory</button>
             <h1>{pages[page]}</h1>
-            {page === 2 ? (
+            {page === 8 ? (
+              <Suspense fallback={<p>Opening station…</p>}>
+                <Cleaning
+                  assess={(e) => {
+                    const next = [...records, e];
+                    record(next);
+                    persist(
+                      "learning1",
+                      next,
+                      "Answer recorded · Learning Progress",
+                    );
+                  }}
+                />
+              </Suspense>
+            ) : page === 2 ? (
               <>
                 <p>
                   Local snapshots · full comparison workspace planned for M9
@@ -496,7 +512,7 @@ function App() {
                   Automatically marked recognition only. Higher skills remain
                   unassessed.
                 </p>
-                {[...names, "File ingestion"].map((n, i) => {
+                {[...names, "File ingestion", "Cleaning"].map((n, i) => {
                   const attempts = records.filter((r) => r.station === i);
                   return (
                     <p key={n}>
@@ -553,6 +569,14 @@ function App() {
                 <h1>Parcel delivery</h1>
               </div>
               <span className="spacer" />
+              <button
+                onClick={() => {
+                  say("");
+                  go(8);
+                }}
+              >
+                Cleaning station →
+              </button>
               <select
                 aria-label="Dataset"
                 value={dataset}
