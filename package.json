@@ -12,7 +12,9 @@
     "transform": "python transform.py",
     "sql": "python sql_lab.py",
     "features": "python features.py",
-    "quality": "python quality.py"
+    "quality": "python quality.py",
+    "training": "python training.py",
+    "timing": "python training.py --timing"
   },
   "repository": {
     "type": "git",

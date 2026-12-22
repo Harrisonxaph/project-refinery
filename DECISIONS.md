@@ -24,3 +24,8 @@ Introduce the sine and cosine columns together to preserve a full clock position
 
 ## M7
 Keep sample sizes equal across conditions. Change only training composition for sampling bias, validation composition for a distribution shift, or the input list for an irrelevant feature. Report group sizes alongside errors because pooled MAE weights each observation equally. One fixed draw teaches the mechanism but cannot quantify uncertainty. Use isolated fictional fixtures to exercise leakage checks without exposing evaluation scores to contamination.
+
+## M8
+Use a mean reference, ordinary least squares and three depths of the same regression tree. These support inspecting individual predictions without an expensive live training loop. Depths were chosen after exploring validation behaviour to illustrate underfitting and overfitting. This is exploratory evidence. No final test score is reported.
+
+Separate the deterministic trace from runtime observations. Profile eleven calls to fit per configuration, each with a new estimator, and record the median elapsed milliseconds. Exclude preparation, prediction, scoring and browser rendering. Treat timing as machine-specific context, especially for sub-millisecond fits.

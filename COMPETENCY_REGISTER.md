@@ -23,3 +23,5 @@ Station 7 tracks recognition of join multiplication. A correct predicted count d
 Station 8 records recognition of the interaction effect on this fixed sample. A correct directional prediction does not establish the ability to construct a periodic feature, detect leakage generally or implement a feature independently.
 
 Station 9 tracks sampling bias recognition. A correct direction on the fixed sample can earn recognition only. Interacting with leakage switches does not award independent diagnosis or implementation.
+
+Station 10 tracks recognition of a training and validation gap. A correct directional answer does not establish independent model selection, fitting or evaluation.

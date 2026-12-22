@@ -36,3 +36,8 @@ Production build, 27 Vitest cases, 14 Python tests, six Chromium lesson suites a
 Built from merged PR #6. Four recorded scenarios and an isolated four-check sandbox are available from Quality. Underrepresenting rainy trips raised rain MAE by 0.98187 minutes while overall MAE rose by 0.08928. The shift experiment changes evaluation membership and cannot rank models.
 
 Production build and deterministic regeneration passed. 30 Vitest and 17 Python cases passed, including all 16 leakage combinations. All seven Chromium lesson suites and SQL recovery passed. The first recovery run stalled during a rebuild and passed on the stable build. Reviewed phone, tablet and desktop screenshots, corrected the sandbox live heading and reran accessibility checks. Physical Apple devices and VoiceOver remain unverified. M8 is planned.
+
+## M8 · Training Facility
+Built from merged PR #7. Compare five model configurations on the original clean split. Linear validation MAE was 5.550 minutes versus 22.311 for the mean. Increasing tree depth from 7 to 10 lowered training MAE from 4.199 to 1.401 but raised validation MAE from 6.232 to 6.407. Depth choices were informed by exploratory validation comparisons. Final scoring remains locked.
+
+Production build, deterministic regeneration, 35 Vitest tests, 20 Python tests, all eight Chromium lesson suites and SQL recovery passed. Browser inference matched all 2,000 recorded predictions to within 1e-9 minutes. Reviewed phone, tablet and desktop screenshots. Axe found no violations on the tested Training Observe screens. Physical iOS and VoiceOver remain unverified. M9 is planned.

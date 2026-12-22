@@ -45,3 +45,8 @@ Run `npm run features` to regenerate the recorded comparisons. [Phone](evidence/
 Open **Quality** on the Factory toolbar. Compare sampling bias, a wetter validation population and a random input against a fixed reference. Inspect group counts before interpreting overall error. Use the isolated Leakage sandbox to trigger and repair four kinds of boundary failure.
 
 Run `npm run quality` to regenerate the recorded measurements. [Phone](evidence/quality-390.png) · [Tablet](evidence/quality-820.png) · [Desktop](evidence/quality-1440.png) · [Leakage sandbox](evidence/leakage.png)
+
+## M8 · Training Facility
+Select **Training** on the Factory toolbar. Compare the mean, linear regression and three decision trees. Look for changes in the gap between training and validation MAE. Pick a validation delivery to locate it on the residual plot. Expand the prediction to inspect the fitted mean, weighted contributions or individual tree decisions.
+
+Run `npm run training` to regenerate deterministic model traces. Use `npm run timing` only when intentionally refreshing the machine-dependent timing record. [Phone](evidence/training-390.png) · [Tablet](evidence/training-820.png) · [Desktop](evidence/training-1440.png)
